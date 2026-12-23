@@ -1,6 +1,6 @@
 ---
 title: Overview, status and terms
-description: What Enna is and is not, the status of this draft and what changed in it, how to read its requirements, and the terms it uses.
+description: What Enna is and is not, the status of this specification and what changed in it, how to read its requirements, and the terms it uses.
 order: 1
 status: normative
 ---
@@ -9,7 +9,7 @@ status: normative
 
 ## 1.1 What Enna is
 
-Enna, the Business Agent Protocol, is a draft, vendor-neutral standard for the record of agent work done for organizations. The record lets a person who was not there see what was wanted, who answered for it, how done was judged, and whether that person accepted it.
+Enna, the Business Agent Protocol, is a vendor-neutral specification for the record of agent work done for organizations. The record lets a person who was not there see what was wanted, who answered for it, how done was judged, and whether that person accepted it.
 
 Five portable objects make up the record:
 
@@ -23,13 +23,13 @@ Five portable objects make up the record:
 
 The work contract and the evaluation result come first. Together they say what the work was for and whether the owner accepted it, and they are enough to start with. The other three say which context the work used, by what authority each action ran, and what each action did. Authority and actions are often recorded already, by an identity provider, a payment system or an agent runtime. A record can hold Enna's own bindings and receipts, or an evaluation can refer to the record of an action in another format, by its address and its digest ([section 7.9](evaluation-result.md)). What that format says about authority stays in that format.
 
-Around these objects the draft defines shared conventions ([section 2](conventions.md)), an envelope and an error format ([section 8](envelope-and-errors.md)), cross-object invariants ([section 9](invariants.md)), a business lifecycle ([section 10](lifecycle.md)), execution semantics for retries, failures and recovery ([section 11](execution-semantics.md)), a discovery document ([section 12](discovery.md)), conformance classes and assurance levels ([section 13](conformance.md)), one domain profile for software delivery ([section 14](software-delivery-profile.md)), and mappings to the standards and formats it meets ([section 15](relationships-and-mappings.md)).
+Around these objects the specification defines shared conventions ([section 2](conventions.md)), an envelope and an error format ([section 8](envelope-and-errors.md)), cross-object invariants ([section 9](invariants.md)), a business lifecycle ([section 10](lifecycle.md)), execution semantics for retries, failures and recovery ([section 11](execution-semantics.md)), a discovery document ([section 12](discovery.md)), conformance classes and assurance levels ([section 13](conformance.md)), one domain profile for software delivery ([section 14](software-delivery-profile.md)), and mappings to the standards and formats it meets ([section 15](relationships-and-mappings.md)).
 
 Enna is not a transport, an identity system, a policy engine, a telemetry system or a token format. It describes business meaning that travels through those systems; [section 17](non-goals-and-open-questions.md) lists what it does not attempt.
 
 ## 1.2 The hypothesis
 
-When agents work for an organization, the work is easier to hand off, inspect, evaluate and accept if five things travel with it in a portable form: the intent, the context, the authority, the evidence of what was done, and the accountable outcome. This draft makes that hypothesis testable. It does not claim that the five objects already make agent work portable across tools and runtimes; that is what implementations of this draft are meant to find out.
+When agents work for an organization, the work is easier to hand off, inspect, evaluate and accept if five things travel with it in a portable form: the intent, the context, the authority, the evidence of what was done, and the accountable outcome. This specification makes that hypothesis testable. It does not claim that the five objects already make agent work portable across tools and runtimes; that is what implementations of this specification are meant to find out.
 
 A two-person company and a global enterprise need the same five things. What differs is how strongly each is controlled, and that depends on the risk of the work more than on the size of the organization. [Section 13](conformance.md) defines three assurance levels chosen by risk.
 
@@ -37,25 +37,26 @@ A two-person company and a global enterprise need the same five things. What dif
 
 The Personal Agent Protocol (Poppy) covers one person's agent working with one company (personalagentprotocol.org, version 1.0, checked 2026-12-22). Enna covers the work that organizations' agents do, inside a business and between businesses. The two meet where a person's agent hands work to a business.
 
-That meeting point is an optional bridge. It maps Poppy 1.0, with version 3 of its operations extension, to a work contract and an approval. Enna stands without it: every rule of this draft is stated in this draft's own text, and an implementation that has nothing to do with Poppy loses nothing. The bridge consists of the `poppy` extension ([section 3.7](work-contract.md)), the approval method `poppy_approval` with its `external` member ([section 5.3](authority-binding.md)), the credential kind `poppy_account`, the trace member `poppy_operation_id` and the discovery member `poppy`. [Section 15.1](relationships-and-mappings.md) describes it step by step.
+That meeting point is an optional bridge. It maps Poppy 1.0, with version 3 of its operations extension, to a work contract and an approval. Enna stands without it: every rule of this specification is stated in its own text, and an implementation that has nothing to do with Poppy loses nothing. The bridge consists of the `poppy` extension ([section 3.7](work-contract.md)), the approval method `poppy_approval` with its `external` member ([section 5.3](authority-binding.md)), the credential kind `poppy_account`, the trace member `poppy_operation_id` and the discovery member `poppy`. [Section 15.1](relationships-and-mappings.md) describes it step by step.
 
-This draft is written independently of Poppy's authors and implies no affiliation with them or endorsement by them. It names Poppy only to say what the bridge maps.
+This specification is written independently of Poppy's authors and implies no affiliation with them or endorsement by them. It names Poppy only to say what the bridge maps.
 
 ## 1.4 Status of this document
 
-- This is draft 0.2, dated 2026-12-22: a proposal for discussion and implementation experiments. Any part of it may change before version 1.0, including in incompatible ways.
-- Draft 0.2 is incompatible with draft 0.1: a document of one is refused by a Consumer that supports only the other ([section 2.14](conventions.md)). [Draft 0.1](https://businessagentprotocol.org/spec/v0.1/) stays at its own address, unchanged.
-- From 0.2 on, the text published at a versioned address never changes in a way that affects an implementer. A fix that does is a new version.
-- The draft is founder-led. Further Machines started it and intends to implement it. The protocol is vendor-neutral: implementing it needs nothing from Further Machines, and no product is required to use it. The repository's `GOVERNANCE.md` describes how decisions are made.
-- No standards body has reviewed or ratified it. The discovery document's path is not registered with IANA. Nothing is certified against it, and no adoption is claimed. The only implementation this draft knows of is the reference implementation, in the project's private build repository.
+- This is version 0.2 of the specification, released 2026-12-22. It is open for discussion, contributions and implementation experiments. Versions before 1.0 may change incompatibly, in any part.
+- Version 0.2 is incompatible with version 0.1: a document of one is refused by a Consumer that supports only the other ([section 2.14](conventions.md)). [Version 0.1](https://businessagentprotocol.org/spec/v0.1/) stays at its own address, unchanged.
+- Each published version stays at its own address. From 0.2 on, the text published at a versioned address never changes in a way that affects an implementer. A fix that does is a new version. One exception is on record: on 2026-12-23, the day after it was released, version 0.2 was reissued with the word "draft" replaced and one member of the conformance kit's files renamed (the document history below says which).
+- The specification is founder-led. Further Machines started it and intends to implement it. The protocol is vendor-neutral: implementing it needs nothing from Further Machines, and no product is required to use it. The repository's `GOVERNANCE.md` describes how decisions are made.
+- No standards body has reviewed or ratified it. The discovery document's path is not registered with IANA. Nothing is certified against it, and no adoption is claimed. The only implementation this specification knows of is the reference implementation, in the project's private build repository.
 - This text is licensed under CC BY 4.0, and the schemas, the fixtures and the code under the Apache License 2.0; see `LICENSING.md` in the repository. The names Enna and Business Agent Protocol are not licensed.
 
 ### Document history
 
 | Version | Date | Change |
 | --- | --- | --- |
-| 0.1 | 2026-10-10, revised 2026-10-11 | First draft. Its own history is in its [section 1.4](https://businessagentprotocol.org/spec/v0.1/overview/). |
-| 0.2 | 2026-12-22 | Second draft, incompatible with 0.1. The list below gives every rule that changed. |
+| 0.1 | 2026-10-10, revised 2026-10-11 | First version. Its own history is in its [section 1.4](https://businessagentprotocol.org/spec/v0.1/overview/). |
+| 0.2 | 2026-12-22 | Second version, incompatible with 0.1. The list below gives every rule that changed. |
+| 0.2 | 2026-12-22, reissued 2026-12-23 | The word "draft" is replaced throughout, and in the conformance kit's vector, catalog and manifest files the member `draft` is renamed `version`. No rule changed, no schema validates differently, and no fixture's verdict changed. |
 
 What changed from 0.1 to 0.2, by section:
 
@@ -65,7 +66,7 @@ What changed from 0.1 to 0.2, by section:
 - **5, authority binding.** 5.2: the caller names the binding; a grant can name one payload with `conditions.payload_digest`; a grant can be `irreversible`; a limit counts across the revisions of a binding that keep its digest, and across everything delegated from it; an action counts once, at its last stated cost. 5.3: an approval is an act of the approver; evidence has three named kinds, and a `verified` approval needs a signed approval or a step-up record; `external` has the members of a Poppy 1.0 approval, and an approval carrying it counts only from the requester, and only for the Poppy operation and revision the contract mirrors. 5.4: a denial stands in every revision of a binding that keeps its digest. 5.5: the format of the revocation status, and no answer means refuse. 5.6: `delegation.delegated_by`, and what a child grant keeps from its parent.
 - **6, execution receipt.** 6.3: a permit receipt is issued only for an action that was gated. 6.6: one chain runs across all of a contract's revisions; an attestation is detached and signs a receipt statement; at the Assured level the last receipt of the chain is attested, which covers every one before it.
 - **7, evaluation result.** 7.2: `model_assessment`, `judged_by` and `model`; an `unknown` states a limitation; a `pass` cannot rest on a report in which nothing passed, and explains failures. 7.5: acceptance needs an effect or a succeeded action record, at most one evaluation of a contract is accepted, a decision is final, every revision of an evaluation is of one contract revision, and a contract that is closed is not evaluated again. 7.7: independence applies to each criterion. New: 7.8, `subject`; 7.9, `action_records`; 7.10, choosing among candidates.
-- **8, envelope and errors.** 8.3: the error `conflict`, and the two HTTP status codes this draft names. 8.4: the codes `revision_conflict` and `signature_invalid`, and changed meanings or places of `schema_violation`, `unsupported_version`, `timestamp_in_future`, `reference_unresolved`, `revision_mismatch`, `tenant_mismatch`, `approval_stale`, `separation_of_duties`, `authority_insufficient`, `attenuation_violated`, `idempotency_conflict`, `illegal_transition`, `digest_mismatch`, `chain_broken`, `evidence_missing`, `acceptance_premature` and `domain_mismatch`.
+- **8, envelope and errors.** 8.3: the error `conflict`, and the two HTTP status codes this specification names. 8.4: the codes `revision_conflict` and `signature_invalid`, and changed meanings or places of `schema_violation`, `unsupported_version`, `timestamp_in_future`, `reference_unresolved`, `revision_mismatch`, `tenant_mismatch`, `approval_stale`, `separation_of_duties`, `authority_insufficient`, `attenuation_violated`, `idempotency_conflict`, `illegal_transition`, `digest_mismatch`, `chain_broken`, `evidence_missing`, `acceptance_premature` and `domain_mismatch`.
 - **9, invariants.** A record is every object of one contract, in all its revisions. The receipt chain, idempotency keys, spending, acceptance and cancellation are checked across the whole contract, and everything else against the contract revision each object names. The result lists external records it did not check. 9.1: the order of receipts created at one instant. 9.3: the last revision stands in for a contract revision the record does not hold, and an evaluation stays with one contract revision. 9.4: the grantor's organization is the contract's. 9.7: revoking a binding also revokes what was delegated from it when the record does not hold it. 9.9: the limits of 5.2. 9.11: a replay needs an action to replay. New: 9.17, work that has ended stays ended, cancellation included; the sections after it move by one.
 - **10, lifecycle.** The state of a contract is derived from its record and never carried. The owner may cancel until the work is accepted or rejected, and the requester until the first effect, and neither while an action is running or its outcome is unknown. Evaluation can start without a new action when an earlier revision had an effect, or when the actions are recorded in another format. A denial that is to be answered does not end the contract. The mapping of operation states (10.7) is removed, since Poppy 1.0 has no such states.
 - **11, execution semantics.** At the Controlled level and above, checking a limit, reserving against it and reserving the idempotency key are one atomic step, and an unknown outcome keeps its reservation. A request under a key whose outcome is unknown gets no receipt until the outcome is known. The gate also refuses an action when the record shows an `illegal_transition` or a `revision_conflict` anywhere, or breaks any rule at the binding, at one it was delegated from or at the context the action cites.
@@ -78,7 +79,7 @@ What changed from 0.1 to 0.2, by section:
 
 ## 1.5 How to read the requirements
 
-The words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY are used as BCP 14 (RFC 2119 and RFC 8174) describes, and only when they appear in capitals. This draft uses no other keywords.
+The words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY are used as BCP 14 (RFC 2119 and RFC 8174) describes, and only when they appear in capitals. This specification uses no other keywords.
 
 Every requirement has an explicit scope. It names the party it binds, which is one of the conformance classes defined in [section 13](conformance.md) (a Producer, a Consumer, an Enforcement point or an Evaluator), a publisher of a discovery document, or a definer: anyone who defines an action name, an extension or a profile. Requirements on the reference implementation are stated as such in [section 13.6](conformance.md).
 
@@ -118,5 +119,5 @@ JSON examples use Harbor & Pine, a fictional software company at `harborpine.exa
 | Signed statement | A small signed document that ties a signer to one approval, one receipt or one revocation status ([section 2.18](conventions.md)). |
 | Trusted anchor | A digest or signature the verifier obtained from a source it trusts independently of the record being checked, such as a counterparty's stored copy or a signed statement. |
 | Profile | A named, versioned set of additional rules and vocabulary for one domain of work ([section 14](software-delivery-profile.md)). |
-| Extension | Data under an `extensions` member, defined by this draft or by a party that controls a domain ([section 2.12](conventions.md)). |
+| Extension | Data under an `extensions` member, defined by this specification or by a party that controls a domain ([section 2.12](conventions.md)). |
 | Operation | In the `poppy` extension and [section 15.1](relationships-and-mappings.md), an operation as Poppy defines it. |

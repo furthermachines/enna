@@ -1,15 +1,15 @@
 ---
 title: Conformance kit
-description: What the fixtures, test vectors and catalogs published with draft 0.2 hold, how to run them against an implementation in any language, and how to check a download against the manifest.
+description: What the fixtures, test vectors and catalogs published with version 0.2 hold, how to run them against an implementation in any language, and how to check a download against the manifest.
 order: 20
 status: informative
 ---
 
 # Conformance kit
 
-The conformance kit is the set of files that tests an implementation of this draft, in any language: the conformance fixtures of [section 13.1](conformance.md), test vectors for canonical forms, digests and signatures, and catalogs of the draft's tables in JSON. The site publishes each file byte for byte as the protocol package of the reference implementation holds it, with a manifest that gives the SHA-256 of every file.
+The conformance kit is the set of files that tests an implementation of this specification, in any language: the conformance fixtures of [section 13.1](conformance.md), test vectors for canonical forms, digests and signatures, and catalogs of the specification's tables in JSON. The site publishes each file byte for byte as the protocol package of the reference implementation holds it, with a manifest that gives the SHA-256 of every file.
 
-The kit's files are licensed under the Apache License 2.0. This page, like the rest of the specification, is licensed under CC BY 4.0. The kit belongs to draft 0.2. As [section 1.4](overview.md) says of the draft, nothing published at these addresses changes in a way that affects an implementer; such a change gets a new version and new addresses. Where a file is corrected without that effect, the manifest's hashes show which one.
+The kit's files are licensed under the Apache License 2.0. This page, like the rest of the specification, is licensed under CC BY 4.0. The kit belongs to version 0.2. As [section 1.4](overview.md) says of the specification, nothing published at these addresses changes in a way that affects an implementer; such a change gets a new version and new addresses. Section 1.4 records the one exception: on 2026-12-23 the member `draft` of the vector, catalog and manifest files was renamed `version`. Where a file is corrected without that effect, the manifest's hashes show which one.
 
 ## The files
 
@@ -25,8 +25,8 @@ Every address is on `https://businessagentprotocol.org`.
 | `/spec/v0.2/catalogs/error-codes.json` | The error catalog ([section 8.4](envelope-and-errors.md)). |
 | `/spec/v0.2/catalogs/lifecycle.json` | The business lifecycle and its mapping to A2A states ([section 10](lifecycle.md)). |
 | `/spec/v0.2/catalogs/identifiers.json` | The prefix of each kind of identifier ([section 2.3](conventions.md)). |
-| `/spec/v0.2/catalogs/profiles.json` | The profiles this draft defines ([section 2.14](conventions.md)). |
-| `/spec/v0.2/catalogs/extensions.json` | The extensions this draft defines ([section 2.12](conventions.md)). |
+| `/spec/v0.2/catalogs/profiles.json` | The profiles this specification defines ([section 2.14](conventions.md)). |
+| `/spec/v0.2/catalogs/extensions.json` | The extensions this specification defines ([section 2.12](conventions.md)). |
 | `/spec/v0.2/schemas/` | The JSON Schemas ([section 2.14](conventions.md)): one for each object, and `envelope.schema.json`, `discovery.schema.json`, `error.schema.json`, `statement.schema.json` ([section 2.18](conventions.md)), `revocation-status.schema.json` ([section 5.5](authority-binding.md)), the profile's, and `common.schema.json`, which they share. |
 | `/spec/v0.2/manifest.json` | Every file under `/spec/v0.2/` but the pages and the manifest itself, with its media type, SHA-256 and license. |
 
@@ -88,7 +88,7 @@ Each file in `invalid/` is one case:
 | Member | Meaning |
 | --- | --- |
 | `description` | What is wrong, in a sentence. |
-| `section` | The section of this draft whose rule the case exercises. |
+| `section` | The section of this specification whose rule the case exercises. |
 | `validate` | The check, as above, or `json` for text or bytes that decoding alone refuses. |
 | `base` | The name of a valid fixture the case starts from. |
 | `input_text` | Instead of `base`, the exact text to check, for `json` cases. |
@@ -175,7 +175,7 @@ Every object's schema lists all of the object's members and closes it with `addi
 
 ## Formats and text
 
-- `format` is an assertion in this draft, with the rules of [section 2.14](conventions.md): `date-time` is the timestamp rule of [section 2.7](conventions.md), and `uri` is the `URI` of RFC 3986 with a hierarchical part that is not empty. A library's own checks may differ. Its `date-time` check may refuse `23:59:60`, or accept a sixtieth second at another time of day, and its time arithmetic may not treat `23:59:60` as the same instant as `00:00:00` of the next day, as section 2.7 does. Its `uri` check may accept a value with nothing after its scheme, a port that is not digits, or a bracket in a path; fixtures hold each. Apply the draft's rules.
+- `format` is an assertion in this specification, with the rules of [section 2.14](conventions.md): `date-time` is the timestamp rule of [section 2.7](conventions.md), and `uri` is the `URI` of RFC 3986 with a hierarchical part that is not empty. A library's own checks may differ. Its `date-time` check may refuse `23:59:60`, or accept a sixtieth second at another time of day, and its time arithmetic may not treat `23:59:60` as the same instant as `00:00:00` of the next day, as section 2.7 does. Its `uri` check may accept a value with nothing after its scheme, a port that is not digits, or a bracket in a path; fixtures hold each. Apply the specification's rules.
 - Patterns keep to the subset of regular expressions that JSON Schema recommends ([section 2.14](conventions.md)), and `$` matches only at the very end of a value, as in ECMA-262. In PCRE, Python, Java and .NET, `$` also matches before a final line break unless the engine is told otherwise, for example with PCRE's `PCRE2_DOLLAR_ENDONLY` option, or by ending the pattern with `\z` instead (`\Z` in Python). A fixture holds a domain that ends with a line break.
 - A lone surrogate in a string or a member name is `invalid_json` at `""`, found at decoding ([section 2.1](conventions.md)). Many JSON parsers replace a lone surrogate or drop it without a word, so check the text itself. Decoding is strict UTF-8 too: an overlong form, a truncated sequence, a continuation byte with no lead byte and an encoded surrogate are all refused, where a lenient decoder would replace them.
 - A record is decoded as one document before its objects are checked ([section 9.1](invariants.md)), so a lone surrogate anywhere in it is `invalid_json` at `""`, not an error at one object's path.
@@ -184,7 +184,7 @@ Every object's schema lists all of the object's members and closes it with `addi
 
 ### Canonicalization
 
-`fixtures/vectors/canonicalization.json` tests the canonical form of [section 2.15](conventions.md), the JSON Canonicalization Scheme of RFC 8785. Besides `draft` and `defined_in`, it holds `cases`, each with:
+`fixtures/vectors/canonicalization.json` tests the canonical form of [section 2.15](conventions.md), the JSON Canonicalization Scheme of RFC 8785. Besides `version` and `defined_in`, it holds `cases`, each with:
 
 | Member | Meaning |
 | --- | --- |
@@ -207,7 +207,7 @@ Parse `input_text`, canonicalize the value, and compare the result with `canonic
 
 ### Digests
 
-`fixtures/vectors/digests.json` gives the two digests this draft defines over Enna data for the execution receipts and authority bindings in the valid fixtures, once for each distinct digest, with the canonical form each is computed over. Besides `draft`, it holds `receipts` and `bindings`, each with its own `defined_in` and its `cases`. Each case is the first receipt or binding found with its digest, taking the fixtures in the order of their file names and the objects of each in record order.
+`fixtures/vectors/digests.json` gives the two digests this specification defines over Enna data for the execution receipts and authority bindings in the valid fixtures, once for each distinct digest, with the canonical form each is computed over. Besides `version`, it holds `receipts` and `bindings`, each with its own `defined_in` and its `cases`. Each case is the first receipt or binding found with its digest, taking the fixtures in the order of their file names and the objects of each in record order.
 
 | Member | Meaning |
 | --- | --- |
@@ -221,7 +221,7 @@ Parse `input_text`, canonicalize the value, and compare the result with `canonic
 
 ### Signatures
 
-`fixtures/vectors/signatures.json` tests the verification of [section 2.18](conventions.md). Besides `draft` and `defined_in`, it holds `cases`, each with:
+`fixtures/vectors/signatures.json` tests the verification of [section 2.18](conventions.md). Besides `version` and `defined_in`, it holds `cases`, each with:
 
 | Member | Meaning |
 | --- | --- |
@@ -238,11 +238,11 @@ Parse `input_text`, canonicalize the value, and compare the result with `canonic
 - for a receipt, `fixture` and `pointer` name the receipt, and `position` is its place in the contract's chain;
 - for a revocation status, `revocation_status` holds the options of that check, `binding` and `now`.
 
-The cases that fail include a changed payload, the algorithms `none` and `HS256`, each header member that would let a statement bring its own key, a payload that is not in its RFC 8785 form, a key that speaks for somebody else, two keys with one `kid`, and a good signature about another object. An implementation that accepts any of them does not verify signatures as this draft requires.
+The cases that fail include a changed payload, the algorithms `none` and `HS256`, each header member that would let a statement bring its own key, a payload that is not in its RFC 8785 form, a key that speaks for somebody else, two keys with one `kid`, and a good signature about another object. An implementation that accepts any of them does not verify signatures as this specification requires.
 
 ## The catalogs
 
-Each file in `/spec/v0.2/catalogs/` starts with `draft`, which is `"0.2"`, and `defined_in`: the `section` that defines what the file lists, and the `url` of that section's page. Entries keep the order of the protocol package's own data.
+Each file in `/spec/v0.2/catalogs/` starts with `version`, which is `"0.2"`, and `defined_in`: the `section` that defines what the file lists, and the `url` of that section's page. Entries keep the order of the protocol package's own data.
 
 - `error-codes.json`: `codes`, each with its `code`, the `area` of [section 8.4](envelope-and-errors.md) it is listed under, and its `description`.
 - `lifecycle.json`: `states`, `terminal_states`, `events`, `transitions` (each a `from` state, an `event` and a `to` state) and `block_reasons`, from [sections 10.1 to 10.4](lifecycle.md). Then `a2a`, the mapping of [section 10.6](lifecycle.md): `task_states`, the A2A task states; `states`, giving each business state its task state `a2a`, a `match` of `exact` or `approximate`, and a `note`; and `unmapped`, the task states that stand for no business state, each with the reason. A `note` is empty where an exact match needs none.
@@ -252,7 +252,7 @@ Each file in `/spec/v0.2/catalogs/` starts with `draft`, which is `"0.2"`, and `
 
 ## The manifest
 
-`/spec/v0.2/manifest.json` lists every file under `/spec/v0.2/` but the pages and the manifest itself: the Markdown of each page of the specification, the schemas, the fixtures, the vectors and the catalogs. Besides `draft`, it holds `files`, sorted by `path`, each with:
+`/spec/v0.2/manifest.json` lists every file under `/spec/v0.2/` but the pages and the manifest itself: the Markdown of each page of the specification, the schemas, the fixtures, the vectors and the catalogs. Besides `version`, it holds `files`, sorted by `path`, each with:
 
 | Member | Meaning |
 | --- | --- |

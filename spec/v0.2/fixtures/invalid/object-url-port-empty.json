@@ -1,5 +1,5 @@
 {
-  "description": "A URL with a colon after the host and no port, which RFC 3986 allows and this draft does not.",
+  "description": "A URL with a colon after the host and no port, which RFC 3986 allows and this specification does not.",
   "section": "2.14",
   "validate": "object",
   "base": "work-contract.json",

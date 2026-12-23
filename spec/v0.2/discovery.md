@@ -7,11 +7,11 @@ status: normative
 
 # Discovery document
 
-An organization that does agent work under this draft can say so in one public document: who it is, which of its agents accept work and through which transports, which issuer vouches for it, which approvals and delegation it supports, where the keys that sign its statements are, and what it claims about its conformance. Its schema is `discovery.schema.json`.
+An organization that does agent work under this specification can say so in one public document: who it is, which of its agents accept work and through which transports, which issuer vouches for it, which approvals and delegation it supports, where the keys that sign its statements are, and what it claims about its conformance. Its schema is `discovery.schema.json`.
 
 ## 12.1 Status of the path
 
-`/.well-known/enna.json` is a convention proposed by this draft. It is **not registered with IANA**, and neither is the media type `application/enna+json`. RFC 8615 requires that a new well-known URI be registered, under the Specification Required policy with expert review.
+`/.well-known/enna.json` is a convention proposed by this specification. It is **not registered with IANA**, and neither is the media type `application/enna+json`. RFC 8615 requires that a new well-known URI be registered, under the Specification Required policy with expert review.
 
 The registry's own guidance changed on 2026-12-15 (its repository's README and checklist, read 2026-12-22). In short:
 
@@ -21,7 +21,7 @@ The registry's own guidance changed on 2026-12-15 (its repository's README and c
 - a name that is a single common word, or starts with `ai` or `agent`, is likely to be refused;
 - a specification that is not a standard is registered as provisional.
 
-This draft meets some of these and not others: no outside use of it is known, and it has one maintainer. The project will ask for a provisional registration once there is outside use and a second maintainer. Until then, an organization can make its document easy to find through an AI Catalog ([12.8](discovery.md)).
+This specification meets some of these and not others: no outside use of it is known, and it has one maintainer. The project will ask for a provisional registration once there is outside use and a second maintainer. Until then, an organization can make its document easy to find through an AI Catalog ([12.8](discovery.md)).
 
 Using this path claims no recognition, no registered namespace and no interoperability. It is distinct from the paths of other protocols: A2A 1.0 publishes agent cards at `/.well-known/agent-card.json`, which is registered; the Personal Agent Protocol (Poppy) publishes `/.well-known/poppy.json`, which was not in the registry on 2026-12-22 (registry last updated 2026-12-10).
 
@@ -32,14 +32,14 @@ Using this path claims no recognition, no registered namespace and no interopera
 - The last URL MUST be exactly `https://{organization.domain}/.well-known/enna.json`, with no port, userinfo, query or fragment. The scheme and the host compare without regard to ASCII case, and everything else exactly. No URL parser is involved, so an address that a parser would silently repair, such as one with `:443` or a trailing dot on the host, fails. A Consumer MUST reject a document that fails this rule, with `domain_mismatch` at `/organization/domain`.
 - `www.` gets no special treatment. `www.harborpine.example` and `harborpine.example` are two hosts. An organization that uses both serves the document at one and redirects the other to it.
 - An organization that uses a hosting provider has the provider serve the document on the organization's own domain. A redirect to the provider's domain would make the document speak for the provider, and fail.
-- A Consumer SHOULD cache the document as its HTTP caching headers allow. It SHOULD also bound the cache's lifetime, the number of redirects, the response size (100 KB is enough for any document this draft has seen) and the time it waits; send no credentials when fetching; and refuse to fetch from loopback, private and link-local addresses, at every hop.
+- A Consumer SHOULD cache the document as its HTTP caching headers allow. It SHOULD also bound the cache's lifetime, the number of redirects, the response size (100 KB is enough for any document the project has seen) and the time it waits; send no credentials when fetching; and refuse to fetch from loopback, private and link-local addresses, at every hop.
 - The document is public. A publisher MUST NOT put in it anything that should not be public: internal policy decision points, private systems, credentials or personal data.
 
 ## 12.3 Members
 
 | Member | Type | Required | Meaning |
 | --- | --- | --- | --- |
-| `protocol_version` | `"0.2"` | Yes | The version of this draft. |
+| `protocol_version` | `"0.2"` | Yes | The version of this specification. |
 | `description` | text, 1 to 500 characters | No | What this document covers, in plain words: for example, which part of the organization it speaks for, or that it publishes a specification and runs no agents. It is for people and tools to read; nothing is decided from it. |
 | `organization` | object | Yes | `name` and `domain` (a domain, [section 2.10](conventions.md)), required; `legal_name`, `jurisdiction` (a two-letter country code, optionally followed by a hyphen and a subdivision code of up to three characters, such as `GB` or `US-DE`) and `registration_ids` (each with a `scheme` token and a `value`), optional. |
 | `auth` | object | When `agents` is present | `issuer`: the HTTPS URL of the OAuth authorization server that vouches for the organization ([12.4](discovery.md)). |
@@ -72,7 +72,7 @@ A domain must not be able to claim another organization's issuer and collect wha
 
 - When `auth` is present and a Consumer relies on it, the Consumer MUST fetch the issuer's OAuth authorization server metadata (RFC 8414) and check that its `issuer` equals `auth.issuer` exactly and that its `enna_domains`, an array of domains, contains `organization.domain` exactly. Otherwise it reports `issuer_mismatch` at `/auth/issuer`, and MUST NOT trust that issuer for this domain.
 - An issuer lists in `enna_domains` every domain whose `enna.json` names it. One issuer can serve other protocols too: Poppy 1.0 makes the same check with `protected_resources` (RFC 9728), which lists web origins and is not a substitute for `enna_domains`.
-- `enna_domains` is a metadata member proposed by this draft. It is not registered in IANA's OAuth Authorization Server Metadata registry (registry last updated 2026-11-10, checked 2026-12-22).
+- `enna_domains` is a metadata member proposed by this specification. It is not registered in IANA's OAuth Authorization Server Metadata registry (registry last updated 2026-11-10, checked 2026-12-22).
 
 ```jsonc
 {
@@ -104,7 +104,7 @@ A Consumer that has fetched both MUST check the link. When the first check fails
 | The list has an entry whose `version` is `"0.2"`. | `unsupported_version` at `/poppy/poppy_json` |
 | That entry's `url` is `https://{organization.domain}/.well-known/enna.json`, compared as in [12.2](discovery.md). | `reference_unresolved` at `/poppy/poppy_json` |
 
-Poppy requires an extension that is not defined with the protocol to be named after a domain its definer controls. This draft uses its canonical domain, `businessagentprotocol.org`, and the project controls that domain (decision 5 of the repository's `GOVERNANCE.md`).
+Poppy requires an extension that is not defined with the protocol to be named after a domain its definer controls. This specification uses its canonical domain, `businessagentprotocol.org`, and the project controls that domain (decision 5 of the repository's `GOVERNANCE.md`).
 
 Harbor & Pine's `poppy.json`, with the link to its `enna.json`:
 
@@ -143,7 +143,7 @@ Harbor & Pine's `poppy.json`, with the link to its `enna.json`:
 | `self_declared` | `true` | Yes | Always `true`: every claim is the organization's own. |
 | `statement_url` | HTTPS URL | Yes | A statement that explains the claim, its scope and its evidence. |
 
-Enna has no certification, no certifying body and no registry of conforming implementations. A claim in `enna.json` is the publisher's statement and nothing more. The statement gives the values this draft asks an implementation to state, such as its clock tolerance ([section 13.4](conformance.md)). A Consumer SHOULD read the statement before relying on a claim, and MUST NOT treat a claim as proof that any particular action was authorized.
+Enna has no certification, no certifying body and no registry of conforming implementations. A claim in `enna.json` is the publisher's statement and nothing more. The statement gives the values this specification asks an implementation to state, such as its clock tolerance ([section 13.4](conformance.md)). A Consumer SHOULD read the statement before relying on a claim, and MUST NOT treat a claim as proof that any particular action was authorized.
 
 ## 12.7 Order of checks
 
@@ -257,7 +257,7 @@ The specification's own site serves a discovery document about itself. It publis
 ```json
 {
   "protocol_version": "0.2",
-  "description": "Publishes the Enna specification, draft 0.2. Runs no agents and claims no conformance.",
+  "description": "Publishes the Enna specification, version 0.2. Runs no agents and claims no conformance.",
   "organization": {
     "name": "Enna: the Business Agent Protocol",
     "domain": "businessagentprotocol.org"

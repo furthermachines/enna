@@ -124,7 +124,7 @@ No object has a member that holds the lifecycle state. Whoever holds the record 
 - On line 7, the approvals that count for a grant are current, `approved` and not revoked, by approvers in scope and in a role the grant asks for ([section 5.4](authority-binding.md)). They come from as many distinct people as its `conditions.min_approvals` states, or from one. Whether they have expired is left to the gate: an approval that expired makes the next action wait, and does not take the contract back.
 - A denial on record does not say whether it was the approver's last word. Only the party that manages the contract knows, so a denial it means to answer reads as `rejected` to everyone else until the answer is on record. An approval by somebody else is not an answer: a current denial blocks every effect under the binding, whatever approvals it also holds ([section 5.4](authority-binding.md)). The answer is a later revision of the contract, a later revision of the binding with another digest, or the revocation of the denial, and a reader MUST NOT treat it as a fault in the record.
 - A party that holds a contract and its evaluation, and no bindings or receipts, derives the state from those two alone ([section 7.9](evaluation-result.md)): line 1, 2 or 4 applies, or line 8.
-- The state is only as complete as the record. A reader that needs the current state asks the party that manages the contract, through a transport of their choice; this draft defines no endpoint for it.
+- The state is only as complete as the record. A reader that needs the current state asks the party that manages the contract, through a transport of their choice; this specification defines no endpoint for it.
 
 ## 10.6 Mapping to A2A 1.0 task states
 

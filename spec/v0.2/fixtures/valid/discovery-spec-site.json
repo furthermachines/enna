@@ -1,6 +1,6 @@
 {
   "protocol_version": "0.2",
-  "description": "Publishes the Enna specification, draft 0.2. Runs no agents and claims no conformance.",
+  "description": "Publishes the Enna specification, version 0.2. Runs no agents and claims no conformance.",
   "organization": {
     "name": "Enna: the Business Agent Protocol",
     "domain": "businessagentprotocol.org"

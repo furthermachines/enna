@@ -1,6 +1,6 @@
 ---
 title: Non-goals, limitations, open questions and alternatives
-description: What Enna does not attempt, the known limitations of draft 0.2 and its reference implementation, the questions only use can answer, and the alternatives it considered.
+description: What Enna does not attempt, the known limitations of version 0.2 and its reference implementation, the questions only use can answer, and the alternatives it considered.
 order: 17
 status: informative
 ---
@@ -26,7 +26,7 @@ Enna does not promise exactly-once execution ([section 11.12](execution-semantic
 
 ## 17.2 Limitations
 
-Of the draft:
+Of the specification:
 
 - Records describe and bind; only implementations enforce. Everything an Enforcement point does not check is a claim.
 - A digest shows a record is unchanged only against a digest the reader already trusts, and an edited record can be resealed. A signed receipt statement is such a digest, for the receipt it names and every one before it, and only for a reader who verifies it. A record check does not.
@@ -54,7 +54,7 @@ Of the reference implementation:
 
 ## 17.3 Open questions
 
-Draft 0.1 left 23 questions open. Two were answered during 0.1, and this draft answers the others. [Section 1.4](overview.md) lists the rules that changed.
+Version 0.1 left 23 questions open. Two were answered during 0.1, and this version answers the others. [Section 1.4](overview.md) lists the rules that changed.
 
 What is left are questions that more design cannot settle. Each needs implementations and real work, and what would settle it is said beside it.
 
@@ -74,7 +74,7 @@ An answer that changes a rule goes into a later version. Questions and experienc
 
 ## 17.4 Alternatives considered
 
-| Alternative | Why this draft chose otherwise |
+| Alternative | Why this specification chose otherwise |
 | --- | --- |
 | Add Enna's members to `poppy.json` instead of publishing `enna.json` | `poppy.json` describes a company to personal agents and follows the versions of the Personal Agent Protocol (Poppy). A separate document, linked both ways, lets each evolve on its own while one fetcher can read both ([section 12](discovery.md)). |
 | Use A2A's task states as the business lifecycle | Task states describe a transport exchange; approval, acceptance and business blocks have no task state of their own. Enna keeps its own lifecycle and maps it, saying where the match is approximate ([section 10.6](lifecycle.md)). |

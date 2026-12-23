@@ -24,7 +24,7 @@ The specification site's `/.well-known/enna.json` names the GitHub reporting for
 
 ## What is in scope
 
-- **The draft specification** in `spec/v0.2/`: a rule that, followed as written, would let authority be forged, widened or used after it should have stopped; let one tenant reach another; let a record be changed without detection against a digest the reader already trusts; or let an unknown result count as a pass or an approval.
+- **The specification** in `spec/v0.2/`: a rule that, followed as written, would let authority be forged, widened or used after it should have stopped; let one tenant reach another; let a record be changed without detection against a digest the reader already trusts; or let an unknown result count as a pass or an approval.
 - **The reference implementation**: a validator that accepts what the specification says to refuse, or a check that passes when it should fail.
 - **The specification site**, `businessagentprotocol.org`: anything that runs script it should not, loads from third parties, or leaks data about visitors.
 
@@ -32,7 +32,7 @@ The deterministic demonstration uses fictional organizations, mock agents and si
 
 ## Supported versions
 
-Only the current draft, 0.2, is maintained. Draft 0.1 stays readable at its own address and gets no fixes. The draft is a proposal for discussion and implementation experiments, not production infrastructure, and nothing about it is certified.
+Only the current version, 0.2, is maintained. Version 0.1 stays readable at its own address and gets no fixes. The specification is open for discussion and implementation experiments. It is not production infrastructure, and nothing about it is certified.
 
 ## Security model
 

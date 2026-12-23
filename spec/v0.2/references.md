@@ -1,13 +1,13 @@
 ---
 title: References
-description: The normative and informative references of draft 0.2, each with the version cited and the date it was checked.
+description: The normative and informative references of version 0.2, each with the version cited and the date it was checked.
 order: 18
 status: normative
 ---
 
 # References
 
-Each reference gives the version this draft cites. A date in the Checked column is the day the source, or its publisher's record of its status and date, was read for this draft. "Not rechecked" marks long-stable references cited without being read again for this draft.
+Each reference gives the version this specification cites. A date in the Checked column is the day the source, or its publisher's record of its status and date, was read for this version. "Not rechecked" marks long-stable references cited without being read again for this version.
 
 ## 18.1 Normative references
 
@@ -25,8 +25,8 @@ Each reference gives the version this draft cites. A date in the Checked column 
 | RFC 7515, JSON Web Signature | Proposed Standard, May 2015 | 2026-12-22 |
 | RFC 7517, JSON Web Key | Proposed Standard, May 2015 | 2026-12-22 |
 | RFC 7518, JSON Web Algorithms, for `ES256` | Proposed Standard, May 2015, as updated by RFC 9864 | 2026-12-22 |
-| RFC 8037, Ed25519 in JOSE, for `EdDSA` | Proposed Standard, January 2017, as updated by RFC 9864 (October 2025). RFC 9864 deprecates the name `EdDSA` in favor of `Ed25519`; this draft keeps `EdDSA`, limited to that curve | 2026-12-22 |
-| RFC 9110, HTTP semantics, for the status codes this draft names | Internet Standard, June 2022 | 2026-12-22 |
+| RFC 8037, Ed25519 in JOSE, for `EdDSA` | Proposed Standard, January 2017, as updated by RFC 9864 (October 2025). RFC 9864 deprecates the name `EdDSA` in favor of `Ed25519`; this specification keeps `EdDSA`, limited to that curve | 2026-12-22 |
+| RFC 9110, HTTP semantics, for the status codes this specification names | Internet Standard, June 2022 | 2026-12-22 |
 | RFC 6749, the OAuth 2.0 authorization framework, for the shape of the error response | Proposed Standard, October 2012 | 2026-12-22 |
 | JSON Schema 2020-12, Core and Validation | draft-bhutton-json-schema-01 and draft-bhutton-json-schema-validation-01, 2022-06-10 | 2026-10-10; its meta-schema was fetched on 2026-12-22 |
 | ECMA-262, ECMAScript language specification, for the regular expressions of section 2.14, in which `$` matches only at the end of the input when the `m` flag is not set. 262.ecma-international.org/17.0 | 17th edition, June 2026 | 2026-12-22 |
@@ -39,7 +39,7 @@ Each reference gives the version this draft cites. A date in the Checked column 
 | Personal Agent Protocol (Poppy), specification, for the optional bridge of section 15.1 only. personalagentprotocol.org/docs/1.0/spec | Version 1.0, published 2026-11-14 | 2026-12-22 |
 | Poppy, operations extension, for the same bridge only. personalagentprotocol.org/docs/1.0/extensions/operations | Version 3, with Poppy 1.0 | 2026-12-22 |
 
-Poppy publishes each version at its own address and keeps a changelog. These are the SHA-256 digests of the Markdown form of its pages, as served on 2026-12-22, so that a reader can tell whether the text this draft read has changed:
+Poppy publishes each version at its own address and keeps a changelog. These are the SHA-256 digests of the Markdown form of its pages, as served on 2026-12-22, so that a reader can tell whether the text this specification read has changed:
 
 | Page | Bytes | SHA-256 |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ Poppy publishes each version at its own address and keeps a changelog. These are
 | personalagentprotocol.org/docs/1.0/extensions/operations.md | 38581 | `01c861db59f3693ff1a798558b0fb75347c3d6adbed18a6f254c7cd66fdf5221` |
 | personalagentprotocol.org/docs/changelog.md | 134998 | `c7cf07a58b1a60d563f051fe00294d56be7d2e7458d7b9ddc40b9e0405c87464` |
 
-Every rule of this draft is stated in this draft's own text. Only the bridge of [section 15.1](relationships-and-mappings.md) depends on Poppy's.
+Every rule of this specification is stated in its own text. Only the bridge of [section 15.1](relationships-and-mappings.md) depends on Poppy's.
 
 ## 18.2 Informative references
 

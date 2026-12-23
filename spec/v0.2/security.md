@@ -1,6 +1,6 @@
 ---
 title: Security and privacy
-description: The security principles of the draft, its threat model for business agent work, what a signature, a revocation status and an external record do and do not show, and its rules on secrets and privacy.
+description: The security principles of the specification, its threat model for business agent work, what a signature, a revocation status and an external record do and do not show, and its rules on secrets and privacy.
 order: 16
 status: normative
 ---
@@ -25,7 +25,7 @@ The parties are organizations, the people who own, request, approve and accept w
 
 The attacker may be an outsider, a misbehaving or manipulated agent, a compromised tool or data source, a dishonest insider, or a counterparty. Enna assumes that transports authenticate their parties, that identity providers and policy decision points work as specified, and that the Enforcement point itself is trusted by the organization that runs it. It does not defend against a compromised Enforcement point, except by making its records checkable afterwards and, at the Assured level, attributable through attestation.
 
-| Threat | What this draft requires | What remains, and who handles it |
+| Threat | What this specification requires | What remains, and who handles it |
 | --- | --- | --- |
 | An agent or a model writes itself a binding or an approval | Authority comes from the Enforcement point's own state, the live status and provider credentials, never from a document an agent presents. At the Assured level, only `verified` approvals authorize an effect, and a party that relies on one checks the evidence behind it. | At the Essential and Controlled levels, approvals are asserted: the record is only as trustworthy as the system that issued it. |
 | Injected text gets something approved | An approval is an act of its approver, tied to the binding by the system that collected it; a model's reading of a message is not one ([16.7](security.md)). | A person who is shown a misleading account and approves it. |
@@ -43,7 +43,7 @@ The attacker may be an outsider, a misbehaving or manipulated agent, a compromis
 | Context misleads an agent, or carries instructions | Provenance, freshness, minimal fields and classification are recorded; provenance is not proof of truth; content never grants authority ([16.1](security.md)). | An agent can still be manipulated into proposing a harmful action; the gate limits what it can do. |
 | Context is stale | Freshness is checked before each effect; unknown age is never fresh ([section 4.3](context-manifest.md)). | Sources that misstate their own `as_of`. |
 | Too much data is collected or disclosed | References instead of copies, `minimal`, disclosure, retention and residency ([section 4](context-manifest.md)). | Enforcement by the systems that hold the data; required at the Assured level. |
-| A domain impersonates a business in discovery | HTTPS, the domain rule, the issuer cross-check with `enna_domains`, and the two-way link with `poppy.json` ([section 12](discovery.md)). | Control of a domain is weak evidence of identity. A stronger identity, such as a legal-entity credential, can be referred to beside it; this draft defines none ([section 12](discovery.md)). |
+| A domain impersonates a business in discovery | HTTPS, the domain rule, the issuer cross-check with `enna_domains`, and the two-way link with `poppy.json` ([section 12](discovery.md)). | Control of a domain is weak evidence of identity. A stronger identity, such as a legal-entity credential, can be referred to beside it; this specification defines none ([section 12](discovery.md)). |
 | A discovery fetch is turned against the fetcher | Fetch only HTTPS, bound redirects, size and time, send no credentials, and refuse loopback, private and link-local addresses ([section 12.2](discovery.md)). | |
 | An old or unknown version, or an unknown extension, slips through | Unsupported versions are refused first; critical extensions are refused when unsupported, and every extension of a binding counts as critical; objects are closed ([section 2](conventions.md)). | |
 | Timestamps are manipulated | Time is an explicit input; records that describe the future are refused, with a tolerance of at most 60 seconds that the party states; every other comparison is exact, and windows exclude their end ([section 2.7](conventions.md)). | A producer controls its own timestamps; attestation adds a signer's statement, not a trusted clock. |
@@ -89,7 +89,7 @@ A revocation answer is a snapshot. An Enforcement point MAY keep one until its `
 
 ## 16.7 Prompt injection and approvals
 
-Text that an agent reads can carry instructions: a ticket, a page, a file, a message, a tool's description, or a summary written by another agent. No filter removes them all, so this draft keeps them from having effect:
+Text that an agent reads can carry instructions: a ticket, a page, a file, a message, a tool's description, or a summary written by another agent. No filter removes them all, so this specification keeps them from having effect:
 
 - An Enforcement point decides from its own checks, never from text produced or retrieved during the work ([16.1](security.md)). Injected text can make an agent ask for something; it cannot widen a grant.
 - A Producer MUST NOT record an approval that its approver did not make ([section 5.3](authority-binding.md)). A sentence that says "approved" in a message, a comment or a document is not an approval, and neither is a model's conclusion that someone agreed.

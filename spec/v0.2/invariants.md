@@ -294,7 +294,7 @@ This section is informative. The invariants check consistency and authority on r
 - that an effect cites a context manifest at all;
 - that the caller named the right binding, when another would also have covered the action ([section 5.2](authority-binding.md)).
 
-[Section 17](non-goals-and-open-questions.md) lists the limitations of this draft.
+[Section 17](non-goals-and-open-questions.md) lists the limitations of this specification.
 
 ## 9.19 Examples
 

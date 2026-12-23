@@ -1,5 +1,5 @@
 {
-  "draft": "0.2",
+  "version": "0.2",
   "defined_in": {
     "section": "2.18",
     "url": "https://businessagentprotocol.org/spec/v0.2/conventions/"
@@ -1713,7 +1713,7 @@
       "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xyPS5sdkuPqkX0KclRdGZ2nKvbHrEvunMYbPpcxNSqFBgK0C1Aes7RaUH3qal8cO1HlKWcsU4gHhT-S9B0ygSQ"
     },
     {
-      "description": "A key that states the algorithm Ed25519, another name for the EdDSA this draft allows.",
+      "description": "A key that states the algorithm Ed25519, another name for the EdDSA this specification allows.",
       "ok": true,
       "signer": {
         "kind": "organization",

@@ -56,9 +56,9 @@ Criteria and their evaluation judge whether the work was done well. Whether it a
 
 ## 3.4 What the contract enforces, and what it only records
 
-- **Constraints** are statements, recorded for every party to read. This draft does not enforce them. An Enforcement point enforces a constraint only as far as it is expressed in an authority binding: an action no grant covers cannot happen, a workspace no grant names cannot be reached, and a limit caps use. A Producer SHOULD express every constraint that can be enforced in the authority binding as well, for example by granting nothing in a workspace the work must not touch.
+- **Constraints** are statements, recorded for every party to read. This specification does not enforce them. An Enforcement point enforces a constraint only as far as it is expressed in an authority binding: an action no grant covers cannot happen, a workspace no grant names cannot be reached, and a limit caps use. A Producer SHOULD express every constraint that can be enforced in the authority binding as well, for example by granting nothing in a workspace the work must not touch.
 - **`limits.cost`** is enforced across the whole contract: a new revision does not reset the budget. The cumulative cost of the contract's receipts, in every revision, may not pass the current revision's limit, and no grant may allow more than it. The record check adds up the receipts of every revision, and compares each receipt with the limit of its own revision ([section 9.9](invariants.md)), and the Enforcement point counts them before each action ([section 11.1](execution-semantics.md)). The limit counts the costs that receipts record, and nothing else. Model usage outside a receipt is not counted, and neither is an action recorded only in another format ([section 7.9](evaluation-result.md)).
-- **`limits.risk.max_level`** is recorded for approvers to weigh. This draft assigns no risk level to individual actions, so nothing checks it.
+- **`limits.risk.max_level`** is recorded for approvers to weigh. This specification assigns no risk level to individual actions, so nothing checks it.
 - **`deadline_at`** is recorded. A contract does not expire on its own; authority and approvals expire instead ([section 5](authority-binding.md)).
 - **`outputs`** list what the work is meant to produce. A profile may define their kinds, such as `pull_request` and `preview_url` ([section 14](software-delivery-profile.md)).
 
@@ -90,7 +90,7 @@ The core extension `poppy` links a contract revision to an operation of the Pers
 | `critical` | `false` | No | If present, it is `false`. |
 | `operation_id` | string, 1 to 256 characters from `A-Z`, `a-z`, `0-9`, `-` and `_` | Yes | The Poppy operation this contract revision mirrors. |
 | `revision` | string, 1 to 256 characters from the same alphabet | Yes | The operation revision this contract revision mirrors. It is opaque: two values are equal or they are not, and no order can be read from them. |
-| `terms` | object | Yes | The operation's terms as Poppy carries them. This draft does not define their members. |
+| `terms` | object | Yes | The operation's terms as Poppy carries them. This specification does not define their members. |
 | `expires_at` | timestamp | Yes | The last moment the operation revision can be approved, converted to UTC. |
 | `account` | string | No | The account at the business that the person's agent was signed in to. |
 

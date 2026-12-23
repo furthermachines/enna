@@ -82,7 +82,7 @@ An approval records one decision by one person about this binding, for one contr
 | `evidence` | array, at least one | Required when `assurance` is `verified` | Each entry has a `kind` (a token) and a `ref` (text), both required, and an optional `digest`: what the evidence is, where it is and what it hashes to. |
 | `external` | object | When `method` is `poppy_approval` | The Poppy approval this approval records: `operation_id`, `revision` and `approver` (`user` or `agent`), required, and `approved_at` (timestamp) and `reference`, optional. `operation_id`, `revision` and `reference` are opaque strings of the form [section 3.7](work-contract.md) gives. |
 
-This draft names three kinds of evidence. A Producer may use others:
+This specification names three kinds of evidence. A Producer may use others:
 
 | `kind` | What it is | Enough for `verified` |
 | --- | --- | --- |
@@ -141,7 +141,7 @@ The document at `status_ref` is a revocation status. Its schema is `revocation-s
 
 | Member | Type | Required | Meaning |
 | --- | --- | --- | --- |
-| `protocol_version` | `"0.2"` | Yes | The version of this draft. |
+| `protocol_version` | `"0.2"` | Yes | The version of this specification. |
 | `type` | `"revocation_status"` | Yes | |
 | `subject` | object | Yes | `id`, required: the identifier of the binding the answer is about, in every revision. |
 | `status` | enum | Yes | `active` or `revoked`. |

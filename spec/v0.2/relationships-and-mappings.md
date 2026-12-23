@@ -40,7 +40,7 @@ Every mapping is optional. An implementation conforms without using any of them,
 
 Sources: Poppy 1.0, published 2026-11-14 (personalagentprotocol.org/docs/1.0/spec), and version 3 of its operations extension (personalagentprotocol.org/docs/1.0/extensions/operations), read on 2026-12-22. The field shapes below come from its field tables.
 
-Poppy covers one person's agent working with one company. Enna covers the work inside and between organizations. They meet when a person's agent asks a business for something that the business carries out with Enna, and this bridge says how the two then fit together. It is optional: an implementation that never meets a personal agent ignores it, and no rule elsewhere in this draft depends on it.
+Poppy covers one person's agent working with one company. Enna covers the work inside and between organizations. They meet when a person's agent asks a business for something that the business carries out with Enna, and this bridge says how the two then fit together. It is optional: an implementation that never meets a personal agent ignores it, and no rule elsewhere in this specification depends on it.
 
 ### What the bridge maps
 
@@ -398,7 +398,7 @@ Harbor & Pine then answers the agent's second request as its API always answers 
 
 ### Limits of the bridge
 
-- The mapping is for Poppy 1.0 and version 3 of its operations extension. Poppy publishes each version at its own address, and the digests in [section 18.1](references.md) identify the text this draft read. A new Poppy version gets a new mapping, and this one stays as it is.
+- The mapping is for Poppy 1.0 and version 3 of its operations extension. Poppy publishes each version at its own address, and the digests in [section 18.1](references.md) identify the text this specification read. A new Poppy version gets a new mapping, and this one stays as it is.
 - A Poppy approval is the agent's own statement. Poppy says that a company relies on the agent for how the approval was given, and that a company which wants to see the person approve asks them on its own website or in its app. Enna therefore records every such approval as `asserted`, and at the Assured level it does not authorize an effect alone ([section 13.2](conformance.md)).
 - Poppy is ahead of Enna on everything between a person and a company: sessions, sign-in, browsers and conversations. Enna adds the business side that Poppy leaves open: who owns the work, which agent may do what, who else had to approve, what was done and how it was judged.
 - Enna's text is original. It adapts no Poppy text, so neither of the project's repositories carries a NOTICE for Poppy. It names Poppy only to describe the bridge, uses none of Poppy's logo or site design, and implies no affiliation or endorsement.
@@ -468,7 +468,7 @@ A2A supplies agent discovery and task, message and artifact exchange; Enna propo
 Sources: RFC 8707 (Resource Indicators for OAuth 2.0, Proposed Standard, February 2020) and RFC 9396 (OAuth 2.0 Rich Authorization Requests, Proposed Standard, May 2023), checked 2026-12-22. Status: **proposed**. Referring to these building blocks is not a complete authorization design; it shows where Enna's records meet them.
 
 - **Audience (RFC 8707).** A grant's resource is a business resource, not a token audience. When an Enforcement point obtains a token to reach a service, it SHOULD request it with `resource` naming that service, so the token works there and nowhere else. MCP requires its clients to send `resource`, naming the MCP server, in every authorization and token request.
-- **Grants as authorization details (RFC 9396).** A grant can be requested as one `authorization_details` entry of a type this draft proposes, `https://businessagentprotocol.org/spec/v0.2/grant`: `actions` holds the action name, `identifier` the resource `id`, and the type-specific members `resource_type`, `scope`, `limits`, `conditions` and `irreversible` hold the rest. RFC 9396 requires an authorization server to reject unknown types and unknown members, which fits Enna's closed objects, and its payment example writes amounts as strings, as Enna does.
+- **Grants as authorization details (RFC 9396).** A grant can be requested as one `authorization_details` entry of a type this specification proposes, `https://businessagentprotocol.org/spec/v0.2/grant`: `actions` holds the action name, `identifier` the resource `id`, and the type-specific members `resource_type`, `scope`, `limits`, `conditions` and `irreversible` hold the rest. RFC 9396 requires an authorization server to reject unknown types and unknown members, which fits Enna's closed objects, and its payment example writes amounts as strings, as Enna does.
 
 ```jsonc
 {
@@ -545,7 +545,7 @@ A receipt's `integrity.attestation` says where a signature by the runtime's work
 
 - The attestation is an in-toto Statement in a DSSE envelope, with the payload type `application/vnd.in-toto+json`, and `attestation.ref` says where the envelope is.
 - `subject` names the receipt: `name` is its `id`, and `digest.sha256` is its `integrity.digest` without the `sha256:` prefix. It MAY also name the receipt's artifacts by their digests, so that a tool that looks up a build finds the receipt.
-- `predicateType` is a type this draft proposes, `https://businessagentprotocol.org/spec/v0.2/receipt`, and `predicate` is the `receipt_statement` of [section 2.18](conventions.md).
+- `predicateType` is a type this specification proposes, `https://businessagentprotocol.org/spec/v0.2/receipt`, and `predicate` is the `receipt_statement` of [section 2.18](conventions.md).
 - A verifier checks the DSSE signature with a key found as section 2.18 says, taking the envelope's `keyid` for the `kid`, and then makes that section's checks on the statement. DSSE signs the payload bytes as they are, so the rule that a payload is in its RFC 8785 form does not apply.
 - In the software-delivery profile, a Producer MAY attach SLSA provenance for the build to a `build` artifact.
 

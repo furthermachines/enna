@@ -1,13 +1,13 @@
 ---
 title: Conformance checklist
-description: Every requirement of draft 0.2 by conformance class and assurance level, with the section that states it, for implementers to assess themselves against.
+description: Every requirement of version 0.2 by conformance class and assurance level, with the section that states it, for implementers to assess themselves against.
 order: 19
 status: informative
 ---
 
 # Conformance checklist
 
-This checklist restates the requirements of draft 0.2 so that an implementer can assess a claim ([section 13](conformance.md)). The sections it cites are normative; where this list and a section differ, the section wins. Requirements marked SHOULD are recommendations; every other item is a MUST.
+This checklist restates the requirements of version 0.2 so that an implementer can assess a claim ([section 13](conformance.md)). The sections it cites are normative; where this list and a section differ, the section wins. Requirements marked SHOULD are recommendations; every other item is a MUST.
 
 Use the items for the classes you claim, at the level you claim and every level below it. Record the evidence for each item in your conformance statement.
 
@@ -22,7 +22,7 @@ Use the items for the classes you claim, at the level you claim and every level 
 | P-5 | Amounts are non-negative decimal strings with current ISO 4217 codes, and are compared and added exactly. A refund is an action of its own. | [2.8](conventions.md) |
 | P-6 | No member is `null`; nothing whose result is unknown is reported as `failed` or `fail`. | [2.9](conventions.md) |
 | P-7 | Action names, extension names and profile identifiers it defines are prefixed with a domain it controls, and so are the artifact and evidence kinds it defines for objects that follow the software-delivery profile. | [2.2](conventions.md), [14.3](software-delivery-profile.md) |
-| P-8 | Extension data is only under `extensions`, and no extension relaxes a requirement of the draft. | [2.12](conventions.md) |
+| P-8 | Extension data is only under `extensions`, and no extension relaxes a requirement of the specification. | [2.12](conventions.md) |
 | P-9 | No token, key, password or other secret appears in any member; credentials are referenced in `credential_refs`, and a published key set holds public keys only. | [5.7](authority-binding.md), [16.3](security.md) |
 | P-10 | Context is referenced, never copied, and `source.ref` is never a `data:` URI. | [4.2](context-manifest.md) |
 | P-11 | Each criterion can be decided by its method. SHOULD: at least one criterion is required. | [3.2](work-contract.md) |
@@ -58,7 +58,7 @@ Use the items for the classes you claim, at the level you claim and every level 
 | C-13 | A held revision is never replaced by different content under the same `id` and `revision`: the conflict is `revision_conflict`, and over HTTP status 409 with the error `conflict`. Identical content succeeds. | [2.5](conventions.md), [8.3](envelope-and-errors.md) |
 | C-14 | A `traceparent` whose trace or parent identifier is all zeros is ignored. | [6.5](execution-receipt.md) |
 | C-15 | A discovery document's `organization.domain` is the host of the last URL after redirects, compared by the rule of section 12.2, every hop being HTTPS. When relied on, the document is checked against its issuer's `enna_domains` and its `poppy.json` link. SHOULD: fetches are bounded and never reach loopback, private or link-local addresses. | [12.2](discovery.md) to [12.5](discovery.md) |
-| C-16 | Formats are assertions, checked with the draft's rules (sections 2.7 and 2.14), never with a validator's own, and patterns match as ECMA-262 matches them, `$` only at the very end of a value. | [2.14](conventions.md) |
+| C-16 | Formats are assertions, checked with the specification's rules (sections 2.7 and 2.14), never with a validator's own, and patterns match as ECMA-262 matches them, `$` only at the very end of a value. | [2.14](conventions.md) |
 | C-17 | Documents up to the sizes of section 2.19 are accepted. A larger one may be refused, over HTTP with status 413. | [2.19](conventions.md) |
 | C-18 | A record check reports every external record whose content it was not given as unchecked, checks the digest of the others, and never reports an external record's content as verified. | [2.17](conventions.md), [9.1](invariants.md) |
 | C-19 | A signed statement that is relied on is verified with every check of section 2.18: allowed algorithms only, no header member that brings or points to a key, the one key of that `kid` in the set, which speaks for the signer and does not say it is for another use or algorithm, the exact RFC 8785 form, and the object at hand. A failure is `signature_invalid`, also when the key is no longer in the set, and nothing new rests on that statement. | [2.18](conventions.md) |

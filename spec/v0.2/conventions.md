@@ -9,7 +9,7 @@ status: normative
 
 These conventions apply to the five objects (sections 3 to 7), the envelope ([section 8](envelope-and-errors.md)), the discovery document ([section 12](discovery.md)), signed statements ([2.18](conventions.md)) and the revocation status ([section 5.5](authority-binding.md)) unless a section says otherwise.
 
-The JSON Schemas, published with this draft under `/spec/v0.2/schemas/`, express the parts of these rules that a schema can check. Where this text and a schema disagree, that is a defect in the draft, to be reported and fixed.
+The JSON Schemas, published with this specification under `/spec/v0.2/schemas/`, express the parts of these rules that a schema can check. Where this text and a schema disagree, that is a defect in the specification, to be reported and fixed.
 
 ## 2.1 Encoding
 
@@ -22,7 +22,7 @@ An Enna document is JSON encoded in UTF-8. Its media type is `application/enna+j
 
 ## 2.2 Names and vocabulary
 
-- Member names and enumeration values defined by this draft are lowercase snake_case.
+- Member names and enumeration values defined by this specification are lowercase snake_case.
 - Some values have their own syntax, defined where they appear: identifiers ([2.3](conventions.md)), action names ([2.4](conventions.md)), currency codes ([2.8](conventions.md)), domains ([2.10](conventions.md)), media types, extension names ([2.12](conventions.md)) and profile identifiers ([2.14](conventions.md)).
 - A token is a vocabulary word chosen by whoever issues the object: a resource `type`, an item `kind`, an `approver_role`, a provenance `method` and the like. A token is a snake_case word of at most 128 characters, optionally prefixed by a domain ([2.10](conventions.md)) and a slash:
 
@@ -30,8 +30,8 @@ An Enna document is JSON encoded in UTF-8. Its media type is `application/enna+j
   ^([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?(\.[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?)+/)?[a-z][a-z0-9_]*$
   ```
 
-  Tokens are meaningful within the organization that issues the object, unless this draft or a profile defines them. A Producer MAY prefix a token with a domain it controls to make the token's origin explicit.
-- Unprefixed action names, extension names and profile identifiers are reserved for this draft and its profiles. Any other definer MUST prefix it with a domain they control. A validator cannot tell who defined a name, so this rule is not machine-checked.
+  Tokens are meaningful within the organization that issues the object, unless this specification or a profile defines them. A Producer MAY prefix a token with a domain it controls to make the token's origin explicit.
+- Unprefixed action names, extension names and profile identifiers are reserved for this specification and its profiles. Any other definer MUST prefix it with a domain they control. A validator cannot tell who defined a name, so this rule is not machine-checked.
 - A profile may reserve the unprefixed tokens of a vocabulary it defines. The software-delivery profile reserves the unprefixed artifact and evidence kinds: in an object that follows it, any unprefixed kind it does not define is a `schema_violation` ([section 14.3](software-delivery-profile.md)).
 
 ## 2.3 Identifiers
@@ -65,7 +65,7 @@ An action name is at least two snake_case segments joined by dots, optionally pr
 ^([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?(\.[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?)+/)?[a-z][a-z0-9_]*(\.[a-z][a-z0-9_]*)+$
 ```
 
-- This draft defines one action, `acceptance.decide`, which delegates the acceptance decision ([section 7.5](evaluation-result.md)).
+- This specification defines one action, `acceptance.decide`, which delegates the acceptance decision ([section 7.5](evaluation-result.md)).
 - Profiles define the actions of their domain; `software-delivery/0.2` defines seven ([section 14](software-delivery-profile.md)).
 - An organization names its own actions under its domain, for example `harborpine.example/provisioning.retry`.
 
@@ -113,7 +113,7 @@ A reference to a revisable object names exactly one revision. A receipt referenc
 - Members that hold a timestamp end in `_at`. Durations are non-negative integer seconds, in members that end in `_seconds`, within the bound of every integer ([2.15](conventions.md)). A Consumer compares a time plus a duration without forming a new timestamp, so a large duration or a time near the year 9999 is never an error.
 - Timestamps compare by instant. Fractions of a second compare exactly, digit by digit, never as floating-point numbers. A leap second, `23:59:60`, is the same instant as `00:00:00` of the next day, fraction included, as in POSIX time: `2026-06-30T23:59:60.5Z` and `2026-07-01T00:00:00.5Z` are equal.
 - A window from `a` to `b` includes `a` and excludes `b`: an instant `t` is inside it when `a <= t < b`. This applies to an authority binding's `valid_from` and `expires_at`, to an approval's `decided_at` and `expires_at`, and to the end of a revocation status, its `valid_until` ([section 5.5](authority-binding.md)). A revocation takes effect at its `revoked_at`: an action that starts at that instant or later is revoked. A context item is fresh at `t` while `t <= as_of + max_age_seconds` ([section 4.3](context-manifest.md)).
-- Every time-dependent rule in this draft is stated relative to an explicit current time. The reference implementation takes the current time as an input and never reads a clock inside a check, so its results are reproducible; other implementations SHOULD do the same.
+- Every time-dependent rule in this specification is stated relative to an explicit current time. The reference implementation takes the current time as an input and never reads a clock inside a check, so its results are reproducible; other implementations SHOULD do the same.
 - A record describes the past. A Consumer that verifies a record MUST reject an event timestamp later than the current time with `timestamp_in_future` ([section 9.15](invariants.md)). Expiries, deadlines and window starts are not events and are exempt.
 - **Clock tolerance.** Clocks differ between parties, so a Consumer or an Enforcement point MAY allow a tolerance of at most 60 seconds when it applies `timestamp_in_future`: a timestamp is then in the future only when it is later than the current time plus the tolerance. Without a stated tolerance it is 0. The party MUST state the value it uses in its conformance statement ([section 13.4](conformance.md)). Every other comparison stays exact.
 - A timestamp that arrives from another format with an offset is converted to UTC with `Z` when it is mapped.
@@ -125,7 +125,7 @@ A reference to a revisable object names exactly one revision. A receipt referenc
 ```
 
 - Money is a closed object with two members, both required.
-- `currency` is three uppercase letters, an ISO 4217 alphabetic code. A Producer MUST use a code from the current ISO 4217 List One (the edition published 2026-09-17 was the latest on 2026-10-10). Validators in this draft check the shape only, not membership in the list, so that they do not carry a dated table.
+- `currency` is three uppercase letters, an ISO 4217 alphabetic code. A Producer MUST use a code from the current ISO 4217 List One (the edition published 2026-09-17 was the latest on 2026-10-10). Validators in this specification check the shape only, not membership in the list, so that they do not carry a dated table.
 - `amount` is a non-negative decimal string: digits with no leading zero unless the integer part is `0`, then optionally a point and 1 to 6 fraction digits. It has no sign, no exponent and no spaces:
 
   ```text
@@ -140,8 +140,8 @@ Amounts are strings because RFC 8785 canonicalization and I-JSON treat numbers a
 
 ## 2.9 Absent, null and unknown
 
-- An absent member is not stated. A Consumer MUST NOT infer a value for it, except where this draft defines what absence means; the section that defines the member says so. For example, an authority binding with no `delegation` member allows no further delegation ([section 5.6](authority-binding.md)).
-- `null` is never a valid value of a member this draft defines; it is a `schema_violation`. Inside extension data and inside the `terms` of the `poppy` extension ([section 3.7](work-contract.md)), which this draft does not define, the defining party's rules apply.
+- An absent member is not stated. A Consumer MUST NOT infer a value for it, except where this specification defines what absence means; the section that defines the member says so. For example, an authority binding with no `delegation` member allows no further delegation ([section 5.6](authority-binding.md)).
+- `null` is never a valid value of a member this specification defines; it is a `schema_violation`. Inside extension data and inside the `terms` of the `poppy` extension ([section 3.7](work-contract.md)), which this specification does not define, the defining party's rules apply.
 - `unknown` is an explicit value wherever a third state matters: a criterion result and the technical result (`pass`, `fail` or `unknown`), a receipt outcome (`unknown`), business impact (`unknown`), and the freshness of a context item, which is computed as `fresh`, `stale` or `unknown`.
 - `unknown` never satisfies a requirement: no Consumer, Enforcement point or Evaluator may treat it as a pass, as fresh or as an approval. Nor is it a failure: a Producer MUST NOT report `failed` or `fail` for something whose result is not known.
 
@@ -189,36 +189,36 @@ A principal reference names a person, agent, service or organization:
 }
 ```
 
-- Extension data lives only under `extensions`, an object keyed by extension name. A name is either plain, for an extension this draft defines, or a domain ([2.10](conventions.md)), a slash and a name: `^([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?(\.[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?)+/)?[a-z][a-z0-9_.-]*$`.
+- Extension data lives only under `extensions`, an object keyed by extension name. A name is either plain, for an extension this specification defines, or a domain ([2.10](conventions.md)), a slash and a name: `^([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?(\.[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?)+/)?[a-z][a-z0-9_.-]*$`.
 - Each value is an object with a required `version` (a major version, optionally with a minor: `1` or `1.2`) and an optional boolean `critical`. The extension defines its other members. An incompatible change to an extension takes a new major version.
-- This draft defines one extension, `poppy`, which links a work contract revision to an operation of the Personal Agent Protocol (Poppy) ([section 3.7](work-contract.md)). It is optional, and defined for work contracts only.
-- The definer of an extension MAY add requirements with it, and MUST NOT relax a requirement of this draft.
+- This specification defines one extension, `poppy`, which links a work contract revision to an operation of the Personal Agent Protocol (Poppy) ([section 3.7](work-contract.md)). It is optional, and defined for work contracts only.
+- The definer of an extension MAY add requirements with it, and MUST NOT relax a requirement of this specification.
 - A Consumer MUST ignore an extension it does not support unless the extension is critical. A Consumer MUST reject an object, an envelope or a discovery document that carries a critical extension it does not support, with `unsupported_critical_extension` at `/extensions/<name>` (with `/` in the name escaped as `~1`). An envelope's own extensions are checked as the envelope's, and each carried object's as that object's ([section 8.2](envelope-and-errors.md)).
 - In an authority binding, every extension counts as critical whatever its `critical` member says: a Consumer MUST reject an authority binding that carries any extension it does not support. Authority the Consumer does not understand never grants anything.
 
 ## 2.13 Closed objects
 
-Every object this draft defines is closed. A Consumer MUST reject a member the schema does not define, at any depth, with `unknown_member` at that member's pointer, except inside the value of an extension this draft does not define, and inside the `terms` of the `poppy` extension. The schemas close every object with `additionalProperties: false`, and each object's own `properties` names every member it can carry, the shared members of [2.16](conventions.md) included; `extensions` names its members by the pattern of [2.12](conventions.md) instead. A member is unknown exactly when that list, or that pattern, does not name it, whatever a validator does with annotations.
+Every object this specification defines is closed. A Consumer MUST reject a member the schema does not define, at any depth, with `unknown_member` at that member's pointer, except inside the value of an extension this specification does not define, and inside the `terms` of the `poppy` extension. The schemas close every object with `additionalProperties: false`, and each object's own `properties` names every member it can carry, the shared members of [2.16](conventions.md) included; `extensions` names its members by the pattern of [2.12](conventions.md) instead. A member is unknown exactly when that list, or that pattern, does not name it, whatever a validator does with annotations.
 
 A misspelled member therefore fails validation instead of being ignored, and new data has one explicit place to go: an extension.
 
 ## 2.14 Versions, profiles and schemas
 
-- Every object, envelope, signed statement, revocation status and discovery document carries `protocol_version`, which is `"0.2"` for this draft.
+- Every object, envelope, signed statement, revocation status and discovery document carries `protocol_version`, which is `"0.2"` for this version.
 - A Consumer MUST reject a document whose `protocol_version` it does not support, with `unsupported_version` at `/protocol_version`. It checks this before anything except decoding ([2.1](conventions.md)) and reports nothing else for that document. A missing or non-string `protocol_version` is a `schema_violation`.
 - Before version 1.0, any two minor versions may be incompatible, so a 0.2 Consumer supports exactly `"0.2"`.
 - After version 1.0, a minor version may only add optional members. A Producer MUST state in `protocol_version` the lowest version that defines everything the document uses. A Consumer MUST refuse a higher minor version than it supports, as it refuses any other version it does not support: objects are closed, so it could not read a member added later.
 - A profile identifier is a name, a slash and a `major.minor` version, optionally prefixed by a domain ([2.10](conventions.md)) and a slash: `^([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?(\.[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?)+/)?[a-z][a-z0-9-]*/[0-9]+\.[0-9]+$`. An object names the profile it follows in `profile`, for example `"software-delivery/0.2"`.
 - A Consumer that knows an object's profile MUST apply the profile's rules on top of the core rules. A Consumer that does not know it MUST still apply the core rules, and MAY otherwise ignore the profile. An Enforcement point, by contrast, MUST refuse every action under a contract, or a binding, whose profile it does not know, with `unsupported_profile` at that object's `/profile`: it cannot enforce rules it does not know.
 - The schemas are JSON Schema 2020-12. Their `$id` values have the form `https://businessagentprotocol.org/spec/v0.2/schemas/<name>.schema.json`. An `$id` is an identifier, not a location to fetch: a Consumer MUST NOT fetch schemas over the network to validate a document, and SHOULD bundle them, as the reference implementation does by compiling them ahead of time. The schema files are `common`, `work-contract`, `context-manifest`, `authority-binding`, `execution-receipt`, `evaluation-result`, `envelope`, `error`, `discovery`, `statement`, `revocation-status` and `profiles/software-delivery-0.2`.
-- In this draft `format` is an assertion, not an annotation: a Consumer MUST apply each format's rule as this draft states it, not whatever its validator's format check does. Two formats are used. `date-time` is the timestamp rule of [2.7](conventions.md). `uri` is the `URI` production of RFC 3986, Appendix A, without the `path-empty` alternative of its `hier-part`: a scheme, a colon and a hierarchical part that is not empty, then an optional query and fragment. The production allows ASCII characters only, each where it names it, so any other character is percent-encoded; a port is digits only, and a bracket appears only around an IP literal in the authority.
-- An HTTPS URL, wherever this draft asks for one, is such a URI in a narrower form. It starts with `https://` in lowercase. A host follows: ASCII letters, digits, dots, hyphens and underscores, or an IPv6 address in brackets. A host in another script is written in its `xn--` form, never percent-encoded. A port, if there is one, has at least one digit, and there is no user information. So `https:///path`, `https://name@example.com`, `https://a%41.example/` and `https://example.com:/` are each a `schema_violation`. It is at most 2048 characters.
+- In this specification `format` is an assertion, not an annotation: a Consumer MUST apply each format's rule as this specification states it, not whatever its validator's format check does. Two formats are used. `date-time` is the timestamp rule of [2.7](conventions.md). `uri` is the `URI` production of RFC 3986, Appendix A, without the `path-empty` alternative of its `hier-part`: a scheme, a colon and a hierarchical part that is not empty, then an optional query and fragment. The production allows ASCII characters only, each where it names it, so any other character is percent-encoded; a port is digits only, and a bracket appears only around an IP literal in the authority.
+- An HTTPS URL, wherever this specification asks for one, is such a URI in a narrower form. It starts with `https://` in lowercase. A host follows: ASCII letters, digits, dots, hyphens and underscores, or an IPv6 address in brackets. A host in another script is written in its `xn--` form, never percent-encoded. A port, if there is one, has at least one digit, and there is no user information. So `https:///path`, `https://name@example.com`, `https://a%41.example/` and `https://example.com:/` are each a `schema_violation`. It is at most 2048 characters.
 - Patterns use only the regular-expression subset that JSON Schema recommends for interoperability (no class escapes such as `\s` or `\d`, no lookaround, no backreferences), so ECMA-262, RE2 and PCRE engines agree on them, provided `$` matches only at the very end of the value, as in ECMA-262. PCRE's `$` also matches before a final line break unless it is told not to.
 
 ## 2.15 Canonical form and digests
 
-- A digest in this draft is `sha256:` followed by 64 lowercase hexadecimal digits: the SHA-256 hash of the UTF-8 bytes of the value's canonical form under the JSON Canonicalization Scheme (JCS, RFC 8785).
-- JCS requires I-JSON input. Every number in a member this draft defines is an integer (money is a string), and every such integer is at most 9007199254740991 (2^53 - 1), and at least -9007199254740991 where it may be negative: the range an IEEE 754 double holds exactly, so every platform reads it exactly and canonical forms are the same everywhere. An integer outside that range is a `schema_violation`. A number is read as such a double, so `1.0` and `1e0` are the integer 1, and their canonical form is `1`. A canonicalizer MUST fail on a lone surrogate, as RFC 8785 requires.
+- A digest in this specification is `sha256:` followed by 64 lowercase hexadecimal digits: the SHA-256 hash of the UTF-8 bytes of the value's canonical form under the JSON Canonicalization Scheme (JCS, RFC 8785).
+- JCS requires I-JSON input. Every number in a member this specification defines is an integer (money is a string), and every such integer is at most 9007199254740991 (2^53 - 1), and at least -9007199254740991 where it may be negative: the range an IEEE 754 double holds exactly, so every platform reads it exactly and canonical forms are the same everywhere. An integer outside that range is a `schema_violation`. A number is read as such a double, so `1.0` and `1e0` are the integer 1, and their canonical form is `1`. A canonicalizer MUST fail on a lone surrogate, as RFC 8785 requires.
 - Two digests are defined over Enna data: the receipt digest ([section 6.6](execution-receipt.md)) and the binding digest that an approval covers ([section 5.3](authority-binding.md)). A signed statement carries one of them, and is itself signed in canonical form ([2.18](conventions.md)).
 - Artifacts and evidence carry digests of their own content as `<algorithm>:<lowercase hex>`, where the algorithm is `sha1`, `sha256`, `sha384` or `sha512`. What the digest is computed over depends on the artifact's kind. SHA-1 appears only where an external system names its objects by SHA-1, such as a git commit ([section 14](software-delivery-profile.md)).
 - A digest shows that data is unchanged only against a digest the reader already trusts: whoever holds the data can change it and compute a new digest. It does not show that an action was authorized or that a history is honest ([section 6.6](execution-receipt.md)).
@@ -229,7 +229,7 @@ Each of the five objects has these members, besides its own:
 
 | Member | Type | Required | Meaning |
 | --- | --- | --- | --- |
-| `protocol_version` | `"0.2"` | Yes | The version of this draft ([2.14](conventions.md)). |
+| `protocol_version` | `"0.2"` | Yes | The version of this specification ([2.14](conventions.md)). |
 | `type` | string | Yes | `work_contract`, `context_manifest`, `authority_binding`, `execution_receipt` or `evaluation_result`. Any other value is a `schema_violation` at `/type`. |
 | `id` | identifier | Yes | With the prefix of the object's kind ([2.3](conventions.md)). |
 | `created_at` | timestamp | Yes | When this object, or this revision of it, was issued. |
@@ -259,14 +259,14 @@ A piece of work often leaves records in formats other than Enna's. An external r
 }
 ```
 
-- In this draft external records hold actions only: an evaluation refers to actions recorded elsewhere ([section 7.9](evaluation-result.md)). No other member takes one, so authority recorded in another format is not referred to on its own.
+- In this specification external records hold actions only: an evaluation refers to actions recorded elsewhere ([section 7.9](evaluation-result.md)). No other member takes one, so authority recorded in another format is not referred to on its own.
 - A record check verifies the digest when it is given the content, and a difference is `digest_mismatch` at the external record's `digest`. When it is not given the content, it lists the external record as unchecked in its result ([section 9.1](invariants.md)).
 - A Consumer MUST NOT report the content of an external record as verified. A matching digest shows that the content is the one the Enna object refers to. It does not show that the content is true, or that it is valid in its own format, and Enna never reads its meaning.
 - `format` identifies a format; it is not an address to fetch.
 
 ## 2.18 Signed statements
 
-One format covers every signature this draft uses: over an approval ([section 5.3](authority-binding.md)), over a receipt ([section 6.6](execution-receipt.md)) and, where a publisher signs it, over a revocation status ([section 5.5](authority-binding.md)). What is signed is not the object itself but a small statement that names it by identifier and digest.
+One format covers every signature this specification uses: over an approval ([section 5.3](authority-binding.md)), over a receipt ([section 6.6](execution-receipt.md)) and, where a publisher signs it, over a revocation status ([section 5.5](authority-binding.md)). What is signed is not the object itself but a small statement that names it by identifier and digest.
 
 A signed statement is a JWS in compact serialization (RFC 7515): the protected header, the payload and the signature, each base64url without padding, joined by dots. The signature is detached from the object it is about: the object says where the signed statement is. Its media type is `application/enna+jws`, which is not registered with IANA.
 
@@ -284,7 +284,7 @@ A Consumer MUST refuse a signed statement whose header lacks one of these member
 
 | Member | Type | Required | Meaning |
 | --- | --- | --- | --- |
-| `protocol_version` | `"0.2"` | Yes | The version of this draft. |
+| `protocol_version` | `"0.2"` | Yes | The version of this specification. |
 | `type` | string | Yes | `approval_statement` or `receipt_statement`. |
 | `signed_by` | principal reference | Yes | Who signed. |
 | `signed_at` | timestamp | Yes | When they signed. |
@@ -314,7 +314,7 @@ A signed revocation status is the same JWS with the document of [section 5.5](au
 | An agent or a service | The one at `jwks_uri` in the `enna.json` of the organization it acts for. For a receipt, that is the organization in the receipt's `scope`. |
 | A person | The one that the person's `issuer` publishes |
 
-**Whose key it is.** One key set can hold the keys of many signers: an organization's holds its own and those of its agents and services, and an issuer's those of many people. So each key says whom it speaks for, in one JWK member this draft defines:
+**Whose key it is.** One key set can hold the keys of many signers: an organization's holds its own and those of its agents and services, and an issuer's those of many people. So each key says whom it speaks for, in one JWK member this specification defines:
 
 | JWK member | Type | Meaning |
 | --- | --- | --- |

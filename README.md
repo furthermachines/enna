@@ -1,14 +1,14 @@
 # Enna: the Business Agent Protocol
 
-**Draft 0.2, open for discussion.** This repository holds the specification as its site, https://businessagentprotocol.org, publishes it: the text, the JSON Schemas and the conformance kit. New here? [Start with one page](https://businessagentprotocol.org/start/), then read [the overview](spec/v0.2/overview.md).
+**Version 0.2, released 2026-12-22. Open for discussion and contributions.** This repository holds the specification as its site, https://businessagentprotocol.org, publishes it: the text, the JSON Schemas and the conformance kit. New here? [Start with one page](https://businessagentprotocol.org/start/), then read [the overview](spec/v0.2/overview.md).
 
 ## What Enna is
 
-Enna, the Business Agent Protocol, is an open draft for recording agent work done for organizations: what was wanted, who answers for it, what the agents were allowed to do and did, how the result was judged, and whether the owner accepted it. It is vendor-neutral, and proposes five JSON objects that can travel with the work across tools and companies: a work contract, a scoped context manifest, an authority binding, an execution receipt and an evaluation result.
+Enna, the Business Agent Protocol, is an open specification for recording agent work done for organizations: what was wanted, who answers for it, what the agents were allowed to do and did, how the result was judged, and whether the owner accepted it. It is vendor-neutral, and proposes five JSON objects that can travel with the work across tools and companies: a work contract, a scoped context manifest, an authority binding, an execution receipt and an evaluation result.
 
-The hypothesis is that these five objects make agent work easier to hand off, inspect, evaluate and accept. This draft makes the hypothesis testable; it does not prove it. A work contract and an evaluation result are enough to start, and actions recorded in other formats can be cited. The specification says how Enna relates to the Personal Agent Protocol (Poppy), MCP, A2A, OAuth, AAuth, AP2 and others without replacing them.
+The hypothesis is that these five objects make agent work easier to hand off, inspect, evaluate and accept. This specification makes the hypothesis testable; it does not prove it. A work contract and an evaluation result are enough to start, and actions recorded in other formats can be cited. The specification says how Enna relates to the Personal Agent Protocol (Poppy), MCP, A2A, OAuth, AAuth, AP2 and others without replacing them.
 
-Enna is a founder-led draft started by Further Machines, which intends to implement it. It is not ratified, registered or certified, it claims no adopters, and implementing it needs nothing from Further Machines. [`GOVERNANCE.md`](GOVERNANCE.md) says who decides and how that could change.
+Enna is a founder-led specification started by [Further Machines](https://furthermachines.ai), which intends to implement it. It is not ratified, registered or certified, it claims no adopters, and implementing it needs nothing from Further Machines. [`GOVERNANCE.md`](GOVERNANCE.md) says who decides and how that could change.
 
 ## What is in this repository
 
@@ -17,16 +17,16 @@ Enna is a founder-led draft started by Further Machines, which intends to implem
 | `spec/v0.2/*.md` | The specification text, one file per page: the same Markdown the site serves beside each page, whose links to other pages work here too |
 | `spec/v0.2/schemas/` | The JSON Schemas (2020-12) |
 | `spec/v0.2/fixtures/` | The conformance fixtures, in `valid/` and `invalid/`, and the test vectors for canonical forms, digests and signatures, in `vectors/` |
-| `spec/v0.2/catalogs/` | The draft's tables in JSON: the error codes, the lifecycle, the identifiers, the profiles and the extensions |
+| `spec/v0.2/catalogs/` | The specification's tables in JSON: the error codes, the lifecycle, the identifiers, the profiles and the extensions |
 | `spec/v0.2/manifest.json` | Every other file under `spec/v0.2/`, with its SHA-256, media type and license |
-| `spec/v0.1/` | The first draft, unchanged since 2026-10-12, laid out the same way. Draft 0.2 supersedes it |
+| `spec/v0.1/` | The first version, unchanged since 2026-10-12, laid out the same way. Version 0.2 supersedes it |
 | [`CHANGELOG.md`](CHANGELOG.md) | Every change to the specification, its schemas, the reference implementation and the site |
 
 The schemas, fixtures, vectors and catalogs are the specification's machine-readable parts. The conformance kit's section, [`spec/v0.2/conformance-kit.md`](spec/v0.2/conformance-kit.md), says how to use them: what each file holds, how to run the fixtures against an implementation in any language, and how to check a download against the manifest.
 
 ## How this repository is made
 
-It is generated from the project's build at each release. Its files under `spec/` are the site's, byte for byte: `spec/v0.2/<path>` here is `https://businessagentprotocol.org/spec/v0.2/<path>` there, and each draft's `manifest.json` gives the SHA-256 of every file, so anyone can check either copy against it. Its `.gitattributes` keeps git from changing line ends, so a clone holds the same bytes on any system. The TypeScript reference implementation and the site's code are not here; they stay in the project's private build repository.
+It is generated from the project's build at each release. Its files under `spec/` are the site's, byte for byte: `spec/v0.2/<path>` here is `https://businessagentprotocol.org/spec/v0.2/<path>` there, and each version's `manifest.json` gives the SHA-256 of every file, so anyone can check either copy against it. Its `.gitattributes` keeps git from changing line ends, so a clone holds the same bytes on any system. The TypeScript reference implementation and the site's code are not here; they stay in the project's private build repository.
 
 ## Taking part
 

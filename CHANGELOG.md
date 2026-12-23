@@ -1,10 +1,26 @@
 # Changelog
 
-Every change to the specification, its schemas, the reference implementation and the site is listed here. Before 1.0, any draft may change incompatibly with the one before.
+Every change to the specification, its schemas, the reference implementation and the site is listed here. Before 1.0, any version may change incompatibly with the one before.
 
-## 0.2: second draft, 2026-12-22
+## 0.2: reissued without the word "draft", 2026-12-23
 
-Draft 0.2 is incompatible with 0.1, which stays at `/spec/v0.1/`, unchanged. Section 1.4 of the specification lists every rule that changed, section by section. In short:
+Version 0.2 is a released specification, open for discussion and contributions, and its text now says so. The day after it was released, it was reissued in place, at the same addresses:
+
+- **Wording.** "Draft" is replaced wherever it described Enna, a version of it or its status: the specification, the conformance kit page and checklist, the repository's documents, and the site. Section 1.4 states the status as "version 0.2 of the specification, released 2026-12-22", open for discussion, contributions and implementation experiments. Other projects' drafts, Internet-Draft names and JSON Schema's "draft 2020-12" keep the word, because it is theirs.
+- **One member renamed.** In the conformance kit's vector, catalog and manifest files, the member `draft` is now `version`, with the same value. A harness that read `draft` from those files reads `version` instead.
+- **Nothing else.** No rule changed, no schema validates differently, and no fixture's verdict changed. The manifest's hashes changed with the files.
+- **The promise, and this exception.** From 0.2 on, published text does not change in a way that affects an implementer. The renamed member is such a change, made the day after the release and recorded here, in section 1.4's document history and in `GOVERNANCE.md`. Later fixes of that kind get a new version.
+- **Version 0.1** is not touched. It stays at `/spec/v0.1/` as it was published.
+
+Also:
+
+- **Site.** The site is redrawn: one typeface, Archivo, in three widths; pale paper and dark ink for every visitor, with no dark scheme; one left edge and one right edge on every page; a drawing of the five records along a line of work. The home page says who publishes Enna and links to Further Machines. The red status stamp is gone. The home page and the footer state the version and that it is open for discussion and contributions.
+- **Fonts.** The site no longer serves Source Serif 4, which settles owner decision 7 (`GOVERNANCE.md`) by a change of font. The third-party notices name Archivo alone.
+- **Public repository.** Its description and release notes no longer call the specification a draft, and the reissue is tagged `v0.2.1`.
+
+## 0.2: second version, 2026-12-22
+
+Version 0.2 is incompatible with 0.1, which stays at `/spec/v0.1/`, unchanged. Section 1.4 of the specification lists every rule that changed, section by section. In short:
 
 - **The record.** A record holds one contract with all its revisions, and one receipt chain runs across them. A work contract and an evaluation result are enough to conform; actions may be recorded in other formats and cited (`action_records`).
 - **Judging.** Each criterion says who or what judged it (`judged_by`). A model's judgment has a method of its own, `model_assessment`, and names the model. `subject` names what was judged. An acceptance decision is final.
@@ -19,8 +35,8 @@ Also new:
 
 - **Protocol package.** The 0.2 schemas, two more of them (signed statements and the revocation answer), signing and verification of statements, and conformance fixtures, signature vectors and catalogs for 0.2.
 - **Reference runtime.** The rules above, both example scenarios moved to them, and `enna validate --url` in place of `--host`.
-- **Site.** A start page with a checker that runs in the page, a comparison with neighboring protocols, and a blog with a feed. Draft 0.1's pages carry a notice that 0.2 supersedes them.
-- **Public repository.** It holds both drafts, and the release is tagged `v0.2.0`.
+- **Site.** A start page with a checker that runs in the page, a comparison with neighboring protocols, and a blog with a feed. Version 0.1's pages carry a notice that 0.2 supersedes them.
+- **Public repository.** It holds both versions, and the release is tagged `v0.2.0`.
 - **Decision records** 0044 to 0048, in the private build repository.
 
 ## 0.1: the reporting addresses, 2026-10-12
@@ -54,7 +70,7 @@ Also new:
   - The footer, the home page, the FAQ, the governance, contributing, security and conduct documents, the notices, the threat model, the runbook and the specification's status no longer say that no license has been granted, or that publication waits on a decision.
 - **Owner decisions.** `GOVERNANCE.md`'s publication blockers are now owner decisions, each with its state. The license is decided, and the Cloudflare account and zone are confirmed. The repository's home, a private reporting channel, counsel's reviews of how PAP is named and of the Source Serif 4 font notice, and the owner's review of all public copy are open, and none of them holds back the site. Whether the site sends HSTS is still open too (the runbook).
 - **The project controls `businessagentprotocol.org`** (decision 5): section 12.5 now says so, open question 13, which waited on it, is answered and its row is gone from section 17.3, and decision record 0022 records the confirmation. A note under the table of 17.3 says that questions 13 and 22 were answered on 2026-10-11, and that the other questions keep their numbers.
-- **The specification says what changed.** Section 1.4 dates draft 0.1 2026-10-10, revised 2026-10-11, and its document history lists this revision's normative changes by section.
+- **The specification says what changed.** Section 1.4 dates version 0.1 2026-10-10, revised 2026-10-11, and its document history lists this revision's normative changes by section.
 - **Portable validation.** An implementation in any language reaches the same (code, path) pairs as the reference implementation:
   - A lone surrogate in a string or a member name is `invalid_json` at `""`, at decoding, before a repeated member name is looked for (spec 2.1, 8.2 and 8.4, checklist C-1). `parseJson` scans the text, so it also finds one that a repeated member name drops. `validateObject`, `validateEnvelope`, `validateBundle` and `validateDiscovery` apply the same check to a value given to them already decoded, so `validateBundle` no longer throws when it digests one. Two fixtures, `json-lone-surrogate.json` and `json-lone-surrogate-name.json`, hold the rule.
   - No validator throws on input of any depth, or on any kind of value. A value given already decoded that holds anything else JSON text cannot produce (a value that contains itself, an object of a class such as a `Date` or a `Map`, a number that is not finite, `undefined`, a hole in an array, a function, a symbol or a bigint) is `invalid_json` at `""` before any check, as decoding would refuse it; an object that two parents share is fine. `canonicalize` keeps its own stack, so any depth `JSON.parse` accepts canonicalizes, to the same output, and it refuses a value that contains itself. The command line looks for a record's latest time the same way, and the generated validators compare `uniqueItems` entries with an equality of their own instead of Ajv's fast-deep-equal, which recursed once per level and is no longer inlined (the third-party notices, and a dated note in decision record 0003). `validateBundle`, `enna validate` and `enna verify` now check a record whose receipt holds an extension nested 100,000 deep, where they threw. A hole in an array is refused where it is found, by the walk and by `canonicalize` alike, so an array's length alone costs nothing: `new Array(2 ** 32 - 1)` is refused at once instead of exhausting the heap. Size stays the caller's to bound, as spec 16.2 leaves it and open question 15 asks: a canonical form longer than the longest string the engine holds, as an object shared at many places can give, still makes `canonicalize`, and so `validateBundle`, throw.
@@ -88,17 +104,17 @@ Also new:
   - The site's tests check that the published files are the package's, byte for byte, and every one of them; that the manifest's hashes, media types and licenses match the build, and that it misses no file; and that every `defined_in` names a page the site builds. The release suite checks the new media types as `wrangler dev` serves them.
   - A new informative page, the conformance kit (`spec/v0.1/conformance-kit.md`, at `/spec/v0.1/conformance-kit/` with its Markdown alternate), follows the checklist. It says what each file holds, how to run the fixtures and check a result against them, how a JSON Schema validator's output maps to (code, path) pairs, and where formats, patterns, lone surrogates and decoding need care, and it describes the vectors, the catalogs and the manifest. The case format moved there in full from the fixtures README, which now points to the page and to the published fixtures.
   - The kit page's mapping from a schema validator's output says to collect every failing assertion of a step, where most validators stop at the first, and to apply a profile's schema only once the object's own schema passes; `object-schema-before-profile.json` holds that stop (spec 8.2, steps 5 and 6).
-  - Section 13.1 says the fixtures are published with the draft under `/spec/v0.1/fixtures/`, names the kit page, and no longer says that no license has been granted. Open question 22, how the fixtures are versioned and published and under which license, is answered: with the draft, under `/spec/v0.1/`, under Apache-2.0. Its row is gone from section 17.3, and the other questions keep their numbers. `GOVERNANCE.md` says a claim by Further Machines would be checkable against the published fixtures, and `CONTRIBUTING.md` says how to rewrite the derived files.
+  - Section 13.1 says the fixtures are published with the specification under `/spec/v0.1/fixtures/`, names the kit page, and no longer says that no license has been granted. Open question 22, how the fixtures are versioned and published and under which license, is answered: with the specification, under `/spec/v0.1/`, under Apache-2.0. Its row is gone from section 17.3, and the other questions keep their numbers. `GOVERNANCE.md` says a claim by Further Machines would be checkable against the published fixtures, and `CONTRIBUTING.md` says how to rewrite the derived files.
   - The kit page's resealing step 2 sets each receipt's `integrity.previous_digest` to the digest of the receipt just before it in the array.
-- **Checklist item C-16** (spec 2.14): formats are assertions, checked with the draft's rules (2.7 and 2.14), never with a validator's own, and patterns match as ECMA-262 matches them, `$` only at the very end of a value.
+- **Checklist item C-16** (spec 2.14): formats are assertions, checked with the specification's rules (2.7 and 2.14), never with a validator's own, and patterns match as ECMA-262 matches them, `$` only at the very end of a value.
 - **References** (spec 18): ECMA-262, 17th edition, a normative reference for the regular expressions of 2.14; and, informative, RFC 4648 and RFC 6902, for the conformance kit's `input_base64` and patches, POSIX (IEEE Std 1003.1-2024, with the address of its base definitions), for the leap second of 2.7, and RE2 and PCRE2, for the `$` of 2.14, identified by what their pages say: RE2's wiki page as last edited on 2023-08-11, and PCRE2 release 10.48, whose page is stamped "Last updated: 25 October 2025". The research notes on standards and tooling record what ECMA-262, POSIX, RE2 and PCRE2 said when they were read on 2026-10-11, and section 18 no longer dates every check 2026-10-10.
 - **Names break before a hyphen, never after it, on every page.** A line that ends on a hyphen reads as hyphenation, so a name in code, an address or a path in running text or a table cell, and an Internet-Draft name may break before a hyphen, and each hyphen stays on one line with the character after it, as the Chicago Manual of Style breaks URLs. So do the names the worked examples and the playground take from the runtime: actions, references, identifiers, idempotency keys, workspaces, resources and the evaluator. Short codes such as `SHA-256` and `C-11`, dates such as 2026-10-11 and other numbers joined by a hyphen, such as FIPS 180-4, and the license identifiers `Apache-2.0`, `CC-BY-4.0`, CC BY 4.0 and CC BY, which the License section of the governance page split, stay whole in running text, in code and in tables. One function, `textParts` in the site's names module, breaks the text of the pages made from Markdown and of the views the examples and the playground share; the pages written by hand use the same markup, and a test holds every built page to the rule. The breaks are markup, so a copied name reads as written; ordinary hyphenated words break as text does, and code blocks wrap as they are.
-- **The Implement page is for any language.** `/implement/`, now "Implement Enna", works from what the site publishes: what the draft publishes and under which license, a Consumer built in the order of section 8.2, digests, the conformance fixtures, an Enforcement point or an Evaluator, and the first profile, each linked to its section and to fixtures that test it. The TypeScript reference comes last, marked optional, with its examples and the command line's own output. The calls to action that lead there say "Implement Enna". Its schema step, as the kit page says, has a validator report every failing assertion and applies a profile's schema only once the object's own schema passes, and a Producer's objects must pass its first four steps.
+- **The Implement page is for any language.** `/implement/`, now "Implement Enna", works from what the site publishes: what the specification publishes and under which license, a Consumer built in the order of section 8.2, digests, the conformance fixtures, an Enforcement point or an Evaluator, and the first profile, each linked to its section and to fixtures that test it. The TypeScript reference comes last, marked optional, with its examples and the command line's own output. The calls to action that lead there say "Implement Enna". Its schema step, as the kit page says, has a validator report every failing assertion and applies a profile's schema only once the object's own schema passes, and a Producer's objects must pass its first four steps.
 - **Tests.** The site's tests check that both license texts are served byte for byte as plain text, that every page's footer names both licenses and links to the License section, that no page says publication waits on a decision, and that none says no license has been granted.
 
-## 0.1: first draft, 2026-10-10
+## 0.1: first version, 2026-10-10
 
-When this draft was written, nothing was published: publication waited on the seven owner decisions then listed in `GOVERNANCE.md`, and no license had been granted (the license proposal). Both changed on 2026-10-11 (above).
+When this version was written, nothing was published: publication waited on the seven owner decisions then listed in `GOVERNANCE.md`, and no license had been granted (the license proposal). Both changed on 2026-10-11 (above).
 
 ### Specification (`spec/v0.1/`)
 
@@ -121,7 +137,7 @@ Eighteen sections, a conformance checklist and a README that states the folder's
 - **Execution semantics.**
   - The gate before each action. It looks up the idempotency key first; a refused attempt reserves nothing. It refuses every action, replays included, unless the contract is `authorized` or `executing`, and it fails closed over a record whose shape, chain, timestamps or level rules fail anywhere in it. Once recorded costs, across every revision, pass the contract's limit, it refuses every further action whatever the action quotes.
   - Idempotent replay and conflicting reuse, unknown outcomes and reconciliation, retries, partial failure, cancellation, stale context, scope changes, approval invalidation and recovery, what is recorded versus enforced, and no promise of exactly-once execution.
-- **Discovery.** The document `/.well-known/enna.json`, a proposed draft convention not registered with IANA, with an optional `description`, the `enna_domains` issuer cross-check and the two-way link with `poppy.json`.
+- **Discovery.** The document `/.well-known/enna.json`, a proposed convention not registered with IANA, with an optional `description`, the `enna_domains` issuer cross-check and the two-way link with `poppy.json`.
 - **Conformance.**
   - The Producer, Consumer, Enforcement point and Evaluator classes, and the Essential, Controlled and Assured levels, chosen by risk, each requirement naming the party it binds.
   - Claims are self-declared, and the conformance fixtures define expected outcomes.
@@ -245,7 +261,7 @@ Eighteen sections, a conformance checklist and a README that states the folder's
 
 ### Final reviews
 
-Three reviews of the branch at `77d455d` found 4 Critical, 29 Important and 48 Minor findings. All of them are fixed in this draft:
+Three reviews of the branch at `77d455d` found 4 Critical, 29 Important and 48 Minor findings. All of them are fixed in this version:
 
 - review A covered the protocol, runtime, adapters, examples and command line;
 - review B covered the site, playground, release gate and deployment package;
@@ -263,7 +279,7 @@ Among the fixes:
 
 ### Final re-review
 
-A re-review of those fixes found one Important and six Minor findings, and three findings only partly fixed. All are fixed in this draft, the receipt view's one in part:
+A re-review of those fixes found one Important and six Minor findings, and three findings only partly fixed. All are fixed in this version, the receipt view's one in part:
 
 - **Context needs approved authority.** An effect may use another workspace's context only through a grant of its own binding with approved authority behind it: approvals that count, the grant's roles held and its quorum met. The quorum now also gates the tenant boundary. Two conformance fixtures hold the role-gated and the quorum-gated grant, and scenario B's Fernhill Health activation is refused for its context as well as its approval until its compliance approver signs.
 - **The gate and the runtime.**

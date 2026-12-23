@@ -20,7 +20,7 @@ Conformance has two dimensions. A **class** says what an implementation is: it p
 
 **The smallest conforming set.** A work contract and an evaluation result are enough. A Producer that issues contracts, and an Evaluator that judges them, conform at the Essential level with those two objects alone, and a record that holds only them passes the record check. They can start with work whose actions are recorded elsewhere, in a format of its own: the evaluation cites those records as `action_records` ([section 7.9](evaluation-result.md)). Context manifests are optional at every level. Authority bindings and Enna receipts come with the Enforcement point class, the class of a party that decides whether an action may start.
 
-**Conformance fixtures.** The conformance fixtures define expected outcomes, and are published with this draft under `/spec/v0.2/fixtures/`: `valid/` holds documents that pass, with the check and the inputs to validate each under (`valid/index.json`), and `invalid/` holds cases, each built from a valid document or given as exact text or bytes, with the exact list of (code, path) pairs expected. The [conformance kit](conformance-kit.md) defines the case format and how to run the cases, and lists them with the test vectors, the catalogs and the manifest published beside them. A Consumer that claims conformance MUST accept every valid fixture, and reject every invalid one, of the kinds it validates (objects, envelopes, records, discovery documents and revocation statuses), reporting at least every expected (code, path) pair; it SHOULD report exactly the expected list.
+**Conformance fixtures.** The conformance fixtures define expected outcomes, and are published with this specification under `/spec/v0.2/fixtures/`: `valid/` holds documents that pass, with the check and the inputs to validate each under (`valid/index.json`), and `invalid/` holds cases, each built from a valid document or given as exact text or bytes, with the exact list of (code, path) pairs expected. The [conformance kit](conformance-kit.md) defines the case format and how to run the cases, and lists them with the test vectors, the catalogs and the manifest published beside them. A Consumer that claims conformance MUST accept every valid fixture, and reject every invalid one, of the kinds it validates (objects, envelopes, records, discovery documents and revocation statuses), reporting at least every expected (code, path) pair; it SHOULD report exactly the expected list.
 
 ## 13.2 Assurance levels
 
@@ -82,11 +82,11 @@ An organization may run different work at different levels. The `level` in its d
 
 ## 13.5 Conformance checklist
 
-The [conformance checklist](conformance-checklist.md) lists every requirement of this draft by class and level, with the section that states it, for implementers to assess themselves against.
+The [conformance checklist](conformance-checklist.md) lists every requirement of this specification by class and level, with the section that states it, for implementers to assess themselves against.
 
 ## 13.6 What the reference implementation claims
 
-The reference implementation, in the project's private build repository, claims the **Producer, Consumer, Enforcement point and Evaluator** classes at the **Essential** level, with the profile `software-delivery/0.2`, for its own draft contract. To make that claim, it MUST:
+The reference implementation, in the project's private build repository, claims the **Producer, Consumer, Enforcement point and Evaluator** classes at the **Essential** level, with the profile `software-delivery/0.2`, for its own demonstration contracts. To make that claim, it MUST:
 
 1. emit only objects that pass `validateObject`, and records that pass `validateBundle` at the level it runs at, `controlled` by default. The one exception is a record that the `tampered_receipt` fault corrupts on purpose, after sealing, to show that verification catches it;
 2. accept every valid conformance fixture and reject every invalid one with exactly the expected (code, path) list (its conformance tests);

@@ -30,7 +30,7 @@ A JSON example in the specification is part of its text, under CC BY 4.0. Many e
 
 ## Third-party material
 
-Code and fonts from other projects that the build ships keep their own licenses, listed with their notices in [the site's third-party notices](https://businessagentprotocol.org/notices/). The fonts, Archivo and Source Serif 4, are under the SIL Open Font License 1.1.
+Code and fonts from other projects that the build ships keep their own licenses, listed with their notices in [the site's third-party notices](https://businessagentprotocol.org/notices/). The font, Archivo, is under the SIL Open Font License 1.1.
 
 ## The license texts
 

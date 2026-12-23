@@ -7,7 +7,7 @@ status: normative
 
 # Software-delivery profile
 
-The profile `software-delivery/0.2` adds the vocabulary and rules of software delivery to the core: branches, commits, pull requests, CI runs, preview and production deploys, and feature flags. Software delivery is the first domain this draft profiles, not the limit of its scope; work in other domains uses the core with actions named under the organization's domain ([section 14.6](software-delivery-profile.md)). The profile's schema is `profiles/software-delivery-0.2.schema.json`.
+The profile `software-delivery/0.2` adds the vocabulary and rules of software delivery to the core: branches, commits, pull requests, CI runs, preview and production deploys, and feature flags. Software delivery is the first domain this specification profiles, not the limit of its scope; work in other domains uses the core with actions named under the organization's domain ([section 14.6](software-delivery-profile.md)). The profile's schema is `profiles/software-delivery-0.2.schema.json`.
 
 ## 14.1 Applying the profile
 
@@ -116,4 +116,4 @@ An evaluation of this profile backs an automated criterion with a test report, w
 
 ## 14.6 Work in other domains
 
-Work outside software delivery uses the core objects with actions named under the organization's domain, such as `harborpine.example/provisioning.retry` for a customer-operations fix ([section 15.1](relationships-and-mappings.md)). One contract can mix both: a contract that follows this profile can also use the organization's own actions, as a customer-operations fix that needs a code change would. This draft has no profile for customer operations. The project will write one when an implementer asks for it.
+Work outside software delivery uses the core objects with actions named under the organization's domain, such as `harborpine.example/provisioning.retry` for a customer-operations fix ([section 15.1](relationships-and-mappings.md)). One contract can mix both: a contract that follows this profile can also use the organization's own actions, as a customer-operations fix that needs a code change would. This version has no profile for customer operations. The project will write one when an implementer asks for it.

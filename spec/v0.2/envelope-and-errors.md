@@ -13,7 +13,7 @@ An envelope (`envelope`) carries one or more Enna objects from one party to anot
 
 | Member | Type | Required | Meaning |
 | --- | --- | --- | --- |
-| `protocol_version` | `"0.2"` | Yes | The version of this draft. |
+| `protocol_version` | `"0.2"` | Yes | The version of this specification. |
 | `type` | `"envelope"` | Yes | |
 | `id` | identifier (`env_`) | Yes | |
 | `sent_at` | timestamp | Yes | When the envelope was sent. |
@@ -256,7 +256,7 @@ Rules for details:
 - `message` is for people. It is not stable, and a Consumer MUST NOT parse it or depend on its wording.
 - A Consumer that emits an error response SHOULD report each (code, path) pair once, and SHOULD sort the details by `path`, then by `code`, comparing strings by UTF-16 code units. The reference implementation always does both, so that the same input gives the same error list everywhere. Paths sort as strings, so `/10/action` comes before `/2/grants/0`.
 
-This draft defines no HTTP endpoints. It names a status code in two cases only, for any party that receives Enna documents over HTTP:
+This specification defines no HTTP endpoints. It names a status code in two cases only, for any party that receives Enna documents over HTTP:
 
 | Status | When | Body |
 | --- | --- | --- |
@@ -281,7 +281,7 @@ A misspelled member:
 }
 ```
 
-A document from a later draft:
+A document from a later version:
 
 ```json
 {
@@ -357,7 +357,7 @@ An Enforcement point refusing a read in a workspace no grant names:
 
 ## 8.4 Error catalog
 
-Detail codes are flat snake_case words from one catalog. A code is stable within 0.x and is never reused for another meaning. A later draft may add codes. The schemas list the catalog in `common.schema.json` (`error_code`), and execution receipts use the same codes as decision reasons ([section 6.3](execution-receipt.md)).
+Detail codes are flat snake_case words from one catalog. A code is stable within 0.x and is never reused for another meaning. A later version may add codes. The schemas list the catalog in `common.schema.json` (`error_code`), and execution receipts use the same codes as decision reasons ([section 6.3](execution-receipt.md)).
 
 In the "Raised at" column, `<i>` is an object's index in a record, `<k>` and `<j>` are indexes within a list, and paths without `<i>` belong to a single object or document.
 

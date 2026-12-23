@@ -10,7 +10,7 @@ Issues are welcome, for questions and for proposals. A good issue:
 - quotes the text;
 - proposes a change, or says what is unclear.
 
-The draft's owner decides what goes into it ([`GOVERNANCE.md`](GOVERNANCE.md)), and an issue is the way to propose a change.
+The specification's owner decides what goes into it ([`GOVERNANCE.md`](GOVERNANCE.md)), and an issue is the way to propose a change.
 
 ## Pull requests
 

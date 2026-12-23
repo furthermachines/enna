@@ -1,0 +1,19 @@
+{
+  "description": "The poppy extension is never critical.",
+  "section": "3.7",
+  "validate": "object",
+  "base": "work-contract-poppy.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/extensions/poppy/critical",
+      "value": true
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/extensions/poppy/critical"
+    }
+  ]
+}

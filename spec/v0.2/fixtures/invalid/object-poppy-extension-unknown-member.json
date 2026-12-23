@@ -1,0 +1,19 @@
+{
+  "description": "The poppy extension is closed.",
+  "section": "3.7",
+  "validate": "object",
+  "base": "work-contract-poppy.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/extensions/poppy/channel",
+      "value": "web"
+    }
+  ],
+  "expected": [
+    {
+      "code": "unknown_member",
+      "path": "/extensions/poppy/channel"
+    }
+  ]
+}

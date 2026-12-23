@@ -1,0 +1,23 @@
+{
+  "description": "A binding with no parent was not delegated by anyone.",
+  "section": "5.6",
+  "validate": "object",
+  "base": "authority-binding.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/delegation/delegated_by",
+      "value": {
+        "kind": "agent",
+        "id": "https://agents.harborpine.example/planning",
+        "display": "Planning agent"
+      }
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/delegation/delegated_by"
+    }
+  ]
+}

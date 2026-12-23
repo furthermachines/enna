@@ -1,0 +1,38 @@
+{
+  "description": "Only the owner or the requester cancels.",
+  "section": "3.8",
+  "validate": "object",
+  "base": "work-contract.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/revision",
+      "value": 2
+    },
+    {
+      "op": "add",
+      "path": "/change_summary",
+      "value": "Cancelled."
+    },
+    {
+      "op": "add",
+      "path": "/cancellation",
+      "value": {
+        "by": {
+          "kind": "person",
+          "id": "priya.raman",
+          "issuer": "https://id.harborpine.example",
+          "display": "Priya Raman"
+        },
+        "at": "2026-10-13T09:00:00Z",
+        "reason": "Not needed."
+      }
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/cancellation/by"
+    }
+  ]
+}

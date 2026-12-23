@@ -1,0 +1,29 @@
+{
+  "description": "A Poppy approval is asserted, never verified, whatever evidence it points to.",
+  "section": "5.3",
+  "validate": "object",
+  "base": "authority-binding-poppy.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/approvals/0/assurance",
+      "value": "verified"
+    },
+    {
+      "op": "add",
+      "path": "/approvals/0/evidence",
+      "value": [
+        {
+          "kind": "signed_approval",
+          "ref": "https://harborpine.example/approvals/op_kestrel_restore.jws"
+        }
+      ]
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/approvals/0/assurance"
+    }
+  ]
+}

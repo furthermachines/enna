@@ -1,0 +1,2927 @@
+{
+  "draft": "0.2",
+  "files": [
+    {
+      "path": "/spec/v0.2/authority-binding.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "39838727f9945f68ee289e002b238d71ede8413a319458b3c7337b69e5a5a00e",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/catalogs/error-codes.json",
+      "media_type": "application/json",
+      "sha256": "b47632f7ea229abc137a9ddb522d62c399ca227280c2272e144a85e12b907bf9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/catalogs/extensions.json",
+      "media_type": "application/json",
+      "sha256": "6ac74aeef7f80752dbc4984151b6798e008a72f5f070360e2d0e1224468707cd",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/catalogs/identifiers.json",
+      "media_type": "application/json",
+      "sha256": "7ed06b2a538666e11a0ec5ff7d5e9434621695823e6e3fe4c0dae4fcbdb1ed5d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/catalogs/lifecycle.json",
+      "media_type": "application/json",
+      "sha256": "7ba0d5d42522b5b9850ef3006539b919654b2d0fcdebc0da1867b30bc23acfdd",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/catalogs/profiles.json",
+      "media_type": "application/json",
+      "sha256": "0c35cae7a2da69f2c19d2e9f26962477c2ea7425b64a3f2655a94a06f1837d81",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/conformance-checklist.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "e487a8ff562bae8a6f88ae7c29cd9c3b207d5fd5b69b03b04c32158b3c178375",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/conformance-kit.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "51221fdee03b17a795655a4d15a14701635a563b6be11307a296e41805cd7ccf",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/conformance.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "a8c9ef160e434a3fc2abe4a68e2afc90823083224aafb94f7b380b5ae0b24b7c",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/context-manifest.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "df8ccac291c91b588e1c12e4b2e540cf7fb9add11d4b1de40b48711a3cc208d6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/conventions.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "954e96488d9910b4112385b2c2411994e6b63a25e8ed067fb33baafa2ede0ac3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/discovery.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "195872f5443aaee97e8522d5f84f335bad39a080cf2b3ef96d9c38b01093f432",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/envelope-and-errors.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "023da879aeb36d3ca08a1a1f8dfd12a7fdbd909c7f1bcabf10c388e1c93a59f9",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/evaluation-result.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "1108f5afa7a302b00078da594b04ecde834cb4af6b2522f7a423808193b7ae1d",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/execution-receipt.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "f3c5b7094fd461ecc4577e9f7dfad4eaad82fd5b16b39060800366372e0b8c45",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/execution-semantics.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "d0974889dd247e3b6c0cceede525c49977ebc27315452f09f8211a3cfff2cf9a",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-approval-id-repeated.json",
+      "media_type": "application/json",
+      "sha256": "5049b67b1c800b932be3d2d78e2d88304272e699742ca0aa894cbb3d8c6bbca5",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-credential-ref-token.json",
+      "media_type": "application/json",
+      "sha256": "7de860f2e63752d56f329175cca3ddbd58e9f74844ea45989440337f3259c633",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-delegated-by-missing.json",
+      "media_type": "application/json",
+      "sha256": "356615b6fae3c9ab4d6ee103602253af8f441fa37005936f704980446d5b0ba2",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-delegated-by-without-parent.json",
+      "media_type": "application/json",
+      "sha256": "3ccd8fee960ab45d9993494b66b238a3d65f543ce3bdf6ed76f892380490ee3f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-delegation-depth-with-parent.json",
+      "media_type": "application/json",
+      "sha256": "9625c7de5b43a367d7329ac516e1e089949570389b09dcdbc8c9e0aec7130413",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-delegation-depth-without-parent.json",
+      "media_type": "application/json",
+      "sha256": "033153b647203d4b732a231ce4c31c8c373167cba495455ed5bb0983bc42c0b6",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-extension-always-critical.json",
+      "media_type": "application/json",
+      "sha256": "26b1d6d8edee1d2687f4d66d642fc692897cdd1e21d512e5565dc679759a4af3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-external-agent-as-user.json",
+      "media_type": "application/json",
+      "sha256": "570ee8a3efffc131d92feb1dffd7467944f80e350b5f7be43addf70bceef785a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-external-not-poppy.json",
+      "media_type": "application/json",
+      "sha256": "983037502a97d23081b21713f2d8dc8e5505189b41d8eac298b3a1715a77deb1",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-external-user-as-standing.json",
+      "media_type": "application/json",
+      "sha256": "c3b876e757f3fe629ff539a3adfb291f2887004082b63f8ac8ab2daff0cdfc61",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-poppy-approval-verified.json",
+      "media_type": "application/json",
+      "sha256": "d92ffb9c4019ad0aaff3bbab46f19be93fdcf71784b0027aea93bffa0e2b7c73",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-poppy-approval-without-external.json",
+      "media_type": "application/json",
+      "sha256": "406157a43fc77a3cc0e4e4331012ec988cd296a82a88cdb84fba2149884027f5",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-poppy-extension.json",
+      "media_type": "application/json",
+      "sha256": "68de7ce982280465bdda6c5c5927998951685f31a42c4c02a7c9d9b91c85f284",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-profile-action-namespace.json",
+      "media_type": "application/json",
+      "sha256": "8167bdb89d1f183ea5453e7cb2b9d47cfaf83cfcbe7e5fa867000782e3db8cd9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-revision-author-missing.json",
+      "media_type": "application/json",
+      "sha256": "45f7206ef54c124955935e65172a0cefedd4c904b076bf3fc6927c5bf7d7a517",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-verified-by-other-evidence.json",
+      "media_type": "application/json",
+      "sha256": "1be032ed94075c70d66ec796380d764affc3764d4fd82b4a02c509be1a095cd9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/binding-verified-without-evidence.json",
+      "media_type": "application/json",
+      "sha256": "1a361affb78d7dcd32787b6217de219e829532c3f1a5f0929b0abee10e4f1d43",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-before-earlier-revision.json",
+      "media_type": "application/json",
+      "sha256": "4d2fd73e09cc207ee06bb609e2214be0adfb22cc02cb4aebefa26de4fefc1486",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-before-effect-end.json",
+      "media_type": "application/json",
+      "sha256": "b3cae28bcb080637ef6f333d879bc3a47d7b475737c41f4337b7bbfb0e513062",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-changed-and-restored.json",
+      "media_type": "application/json",
+      "sha256": "26ae31eefe8f5048785c8e36c90ab35691dcae51365eb3f7e17469bd1c2cd926",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-approval-denied.json",
+      "media_type": "application/json",
+      "sha256": "ffe828d0b20d192a74f2b8ac64ca5d8ca71432388f48b30f7267bf76d95d958b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-approval-expired.json",
+      "media_type": "application/json",
+      "sha256": "717cf419d5ae7203be0ddac23d8d6ba57402e7611d69d14faf0a3fb9b8765827",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-approval-later.json",
+      "media_type": "application/json",
+      "sha256": "11c0b36f162c1879f81481a9836b095758b63391468fc12a21ed7551ddbdffd7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-approval-revoked.json",
+      "media_type": "application/json",
+      "sha256": "a58ade35615d47153bd12d55dea613e12f17cef63c54eeb4760fa64c94e12e81",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-approval-stale.json",
+      "media_type": "application/json",
+      "sha256": "7e6de17d934cad205ee8f7aa7b147c5b3979c30d78aab0f6e36843f07aa76d8e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-approved-by-other.json",
+      "media_type": "application/json",
+      "sha256": "9164822fe7933cf0983266f714edd02a32b67309effaa3c58939a8ebfc1e1492",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-binding-revoked.json",
+      "media_type": "application/json",
+      "sha256": "e9a1458269ab2b3b24c476760e5683317e5e37ccd22f4876a81f39d6aa07bc3f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-denied-by-approver.json",
+      "media_type": "application/json",
+      "sha256": "70e7c67a396bce2176d6b5e506aaeff1ed0c672eadfee459bd7382aed9543780",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-denied-in-later-revision.json",
+      "media_type": "application/json",
+      "sha256": "caa4f55895191d8a91326bbadc7471e81f0733c2ba5d94a9d9af542665310ca6",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-earlier-revision.json",
+      "media_type": "application/json",
+      "sha256": "aecfae5122a2bad07fcd8fa9157b216ba564b8e61c2d997d550bb77382c26a4d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-grantor-not-owner.json",
+      "media_type": "application/json",
+      "sha256": "484c115b77dac6a5d5c0b75261b2818256a1f4357896cbead435c27f0846bd1d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-other-action.json",
+      "media_type": "application/json",
+      "sha256": "6f7155f8cf9f6cad39b43d6ffb7b911f4c203042e0d6da3053f45269c2ff89d2",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-other-contract.json",
+      "media_type": "application/json",
+      "sha256": "bed2c469bc352f713ae8a263ccd936a95d1c09bae832454b9183f30b288ba852",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-other-grantee.json",
+      "media_type": "application/json",
+      "sha256": "75aea5cc32e281f06ed5b4a86bd5ab5762bee96a479d057628ef402a6102633a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-outside-window.json",
+      "media_type": "application/json",
+      "sha256": "254fa728d37d9c030ebd876d1fca47241f66fbcff1fe6dbc76c33ed4a8fa97b6",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-parent-revoked.json",
+      "media_type": "application/json",
+      "sha256": "15476bc3ac75e50c349e55bae43434a0acd89ef7b626504e02ad2401da90c66c",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegate-resource-type.json",
+      "media_type": "application/json",
+      "sha256": "fb0e96451951d0810debb60e0e2f4268eb3dd61e2ae174723fdcefe9603cd2ca",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-delegation-unapproved.json",
+      "media_type": "application/json",
+      "sha256": "541d1e60245e4b9efb6796f92f0c77d9ac948cce87e67929584674f9501d8722",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-first-revision.json",
+      "media_type": "application/json",
+      "sha256": "fbeeb2bd8a091871eeb9c24479da52a89da42b9ad71b34d87f1ea6b7a30ce321",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-not-owner.json",
+      "media_type": "application/json",
+      "sha256": "733ebd5139b14724af2e5aeb349cf5dc37ed6655091cc402816b31bb8ad69421",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-of-absent-revision.json",
+      "media_type": "application/json",
+      "sha256": "eebf0b7a9b35fa11684ed3eaa3149c0984c77d210df152533297494383b0841d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-of-other-contract.json",
+      "media_type": "application/json",
+      "sha256": "bfee03c81135452c26a467b8f374ea999be5dfe1d1932bcc06b1428820422fe3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-outcome-unknown.json",
+      "media_type": "application/json",
+      "sha256": "4fce9d56740abb99363232afb99f0967fd86d8f9bd2ff8a9fcaa3e39494f973c",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-premature.json",
+      "media_type": "application/json",
+      "sha256": "8da80625d288f4fc4ab80210e39abc1862492bf90db87ff7165f62d3891a60ae",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-acceptance-without-effect.json",
+      "media_type": "application/json",
+      "sha256": "b3524049d6566f7de6c83e3065cbc92ff596ac91af60f3cc0184b45d3a00dd99",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-accepted-after-cancellation.json",
+      "media_type": "application/json",
+      "sha256": "ba21bbeda0e201e1a1b4aa7a05c2192767d7960781b9c9c71554ecc51df73bf9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-accepted-before-last-revision.json",
+      "media_type": "application/json",
+      "sha256": "183f3923a65f7681b2041c55216cdd81f1e476d1c7c5cd808cb943e030439ad3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-accepted-twice.json",
+      "media_type": "application/json",
+      "sha256": "e6a2a0f46e90cb5bc6c2ff80b8182f059b32559e94f41ca6381ceac07f74a40f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-action-record-digest.json",
+      "media_type": "application/json",
+      "sha256": "3bce8c85be2b97fbfc8603fbfe89eef8734de424b04046445408f391d4d6e410",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-action-record-finished-later.json",
+      "media_type": "application/json",
+      "sha256": "d1b5cb9ad8ca882cfd2c6a0a1dbae9a7f9bd0d5684b1152fdaa8d4ec9235c34f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-action-record-in-future.json",
+      "media_type": "application/json",
+      "sha256": "0f92e7d8a0a09d346bee34479a09e8b6b90c531ff2804bfb63a5c2270ec42fa9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-action-record-none-succeeded.json",
+      "media_type": "application/json",
+      "sha256": "bb3501048685a99472b0d1af3bd01fb84ebc1c520e4df38a77a7d1c353efef83",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-action-record-unknown.json",
+      "media_type": "application/json",
+      "sha256": "4a8ac9ff8d5e289862c8fd70d599ce6faaadb9484cb8dc1d148c66f136928914",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-actor-not-grantee-context-reach.json",
+      "media_type": "application/json",
+      "sha256": "4fbe993fd5b452181abb4b8eba5ac5bbec73b393dab4d3f4051cca86bbcb23bc",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-actor-not-grantee-context-stale.json",
+      "media_type": "application/json",
+      "sha256": "55d5c6575d66b4ae1a76f0f06c34ff3b0b4f1e1b507dae897dc66ee5a9e51044",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-actor-not-grantee-count-counted.json",
+      "media_type": "application/json",
+      "sha256": "f572802cc925a85a3b38c7c0e71d8be5cae3c493918a4d1e8c7d5f078fbda3b4",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-actor-not-grantee-stops.json",
+      "media_type": "application/json",
+      "sha256": "97f7cd6060adf51a8e92edc8cc4ea1ccc7cc9818fe800d532fd82a8a8a9ee1c9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-actor-not-grantee.json",
+      "media_type": "application/json",
+      "sha256": "72b92d34d4db1d8d127149801a94945d1a33f28a5584b11e71b115aa50847d27",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-actor-principal-exact.json",
+      "media_type": "application/json",
+      "sha256": "0d031f361fd4b91d9151cf0c4176f969830cedffb6ad9c845f7f3f3022b35679",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approval-after-start.json",
+      "media_type": "application/json",
+      "sha256": "ef71bf09f3fc844fd1e39b56f928722d04b3ea03412e15d1ca505bd6034d45e7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approval-asserted-at-assured.json",
+      "media_type": "application/json",
+      "sha256": "c17ebb1d1490ee89e23c0e93de1556ca4267a114af15a53bef29fe9f3ad40fb5",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approval-covers-other-revision.json",
+      "media_type": "application/json",
+      "sha256": "f7aa415e3c93855294ff05f0ddc9b589df5c385fe0563ddac47fdbc0510593dd",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approval-denied-in-earlier-revision.json",
+      "media_type": "application/json",
+      "sha256": "ef320a064ad4745779f82119cd8c2dd432419e7b88b82d2db76a0b4c3042893f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approval-denied-in-later-revision.json",
+      "media_type": "application/json",
+      "sha256": "91db4700daca8ebc564c0564c3d457f62e0d605931a4a6cb403a134596bddee7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approval-denied.json",
+      "media_type": "application/json",
+      "sha256": "17a300a79cd90606c949e69a354260450ff9aa11ddb76e8fa83e772248474dcc",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approval-expired.json",
+      "media_type": "application/json",
+      "sha256": "84bc6291ddfd748e691fc6a0ad6a27ead09f0788596dcdc589b7e8e938460d03",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approval-missing.json",
+      "media_type": "application/json",
+      "sha256": "ac469f8655f7b115d9905097ca49efebf918c07710aee4c4478cacffcee9dd7b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approval-revoked.json",
+      "media_type": "application/json",
+      "sha256": "134d59196483c5b2553652e1b42202cae340c5e2294f2f7068b610ffe0e2be99",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approval-stale.json",
+      "media_type": "application/json",
+      "sha256": "fcd6cdba540f499ad4f93408f31ac74f45538b4a6a6c0b2ac3911a2087f56cb7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approval-without-expiry.json",
+      "media_type": "application/json",
+      "sha256": "13c1b0e6d740c5601dd0e4b847eb46230882cc6688cb3a43c982629e3a3a8db9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approvals-decided-together.json",
+      "media_type": "application/json",
+      "sha256": "093b18e36060c7a62853297c87b05c4e8593ac83888669f922cf63f83fd2042a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approver-out-of-scope.json",
+      "media_type": "application/json",
+      "sha256": "95c61411076cbd1cadc6e60ad8b176bc6bba9ace6d20da5f9ab5cad0e002fdec",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approver-role-not-assigned.json",
+      "media_type": "application/json",
+      "sha256": "69a056cb8eaf8b80552366f11b98f125a72e4a41255ad6d8e34a9bef1dc85261",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-approver-role-not-held.json",
+      "media_type": "application/json",
+      "sha256": "692c9d167244adab0ebe24dd1f2d434bd06c4b8926085f60777cef2d227a0f0c",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-assured-digest-stated-twice.json",
+      "media_type": "application/json",
+      "sha256": "fedcb9413567ae9c812b12bcb05b149e4b52f72b4d11b913d9cea5ba945cba76",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-assured-receipt-names-itself.json",
+      "media_type": "application/json",
+      "sha256": "e126157636973d2c78786eb53b5e021f23d1782167d377106e303c6f4ea99926",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-attenuation-grant-conditions.json",
+      "media_type": "application/json",
+      "sha256": "08d80badde13cccab636fb9ad6447f00260eea8012b472e8bb024135a4b54f0a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-attenuation-grant-limits.json",
+      "media_type": "application/json",
+      "sha256": "129c90f0c4f8d92bc3ecbd1f72e7b0e24e9bdb3ca4022003dd7e1aa371e8f6d1",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-attenuation-grant-resource.json",
+      "media_type": "application/json",
+      "sha256": "aaa23032b8e70c72abe00198ccb095404cc13f07e1762fc996c81a9ff6ede19c",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-attenuation-irreversible.json",
+      "media_type": "application/json",
+      "sha256": "60fbaef294ba6790344a004059b16e003276474df1676ef1ce3438f2a190848e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-attenuation-payload.json",
+      "media_type": "application/json",
+      "sha256": "ce0028d927f38cd36fa192f560f776e402de43adaf5ba30d0ca5e82d28605075",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-attenuation-violated.json",
+      "media_type": "application/json",
+      "sha256": "6c298a6ef387812a6ccbde3c2e48e17e2cda3231719a3742136abc5566bc92a7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-expired.json",
+      "media_type": "application/json",
+      "sha256": "715782e824931b2b139ea79eaca3b7068340eaaaf5c1e3db82b0bf01a9dd8be9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-insufficient-action.json",
+      "media_type": "application/json",
+      "sha256": "105456d0847ce386ded78d6d81701827243b01817dd0bf05604c6e867d2dfb1e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-insufficient-approvals-unexamined.json",
+      "media_type": "application/json",
+      "sha256": "3850b2a0b1dd56b04d0ecd008c25bfca98d34f87daa883e47f1236a1c94d76d0",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-insufficient-project.json",
+      "media_type": "application/json",
+      "sha256": "eb864a39bee956304c9c58b93c9f62fa6f4b7558eeee4a6ef615e46ca12d7ac5",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-insufficient-resource-type.json",
+      "media_type": "application/json",
+      "sha256": "8ea470969b5c3e2adb5fb5ec8315b30f47b57f7baf6203ffc226216760a0cfb3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-insufficient.json",
+      "media_type": "application/json",
+      "sha256": "a22a6c60ebdcae471f8c83b8a134c289dab26310558d465efab2f271dbd699c4",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-not-yet-valid.json",
+      "media_type": "application/json",
+      "sha256": "8d5733e70c677ff46df910d210b8bbf860f60b73bf52bfb2fe641a58e61444e4",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-other-contract-revision.json",
+      "media_type": "application/json",
+      "sha256": "4cd784ad4b1bec0dceb673812bbcdac2ab053edd16cd96396886ce03b5d04b0d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-other-revision.json",
+      "media_type": "application/json",
+      "sha256": "bee1d696930e4038e0751c2bc8ee4ec319db6974a9fefb038dae0ca4e899ae9b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-revoked-absent-parent.json",
+      "media_type": "application/json",
+      "sha256": "fbab020739081cf729dfb39ef012dec1e22d729e4c536ecfcea77143aee86f70",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-revoked-ancestor.json",
+      "media_type": "application/json",
+      "sha256": "2be831942fbddc7e3e229de1ada9395d3cdc26797263fd5d13725286568f2546",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-revoked.json",
+      "media_type": "application/json",
+      "sha256": "ed56e569fb01dc732af068f424c5987c89e72dffdec149104e34d727b1653465",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-unresolved-context-reach.json",
+      "media_type": "application/json",
+      "sha256": "5c4b7eb8ac7e35aaa061ede453871b34051b8d43d496be5561d8b9bcef22300d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-unresolved-context-stale.json",
+      "media_type": "application/json",
+      "sha256": "9e9b6e32ddbb4f93a585c84dda5728e6330e58700bccebd245e1b7e57e284007",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-unresolved-cost-counted.json",
+      "media_type": "application/json",
+      "sha256": "a452142fd2162b51ad54b87a100bb1dab1d568a18d3383ef6a1508b816229d67",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-authority-unresolved.json",
+      "media_type": "application/json",
+      "sha256": "3ef957cf2e237f6487e86518d5eaa990330278db0dd9e417d580a339ff849f0f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-binding-of-other-contract.json",
+      "media_type": "application/json",
+      "sha256": "00f57bbfdd68f0e438da52fc6a6b89661b3b509cddafe7bb9328c4910816d7cb",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-cancellation-by-requester-after-effect.json",
+      "media_type": "application/json",
+      "sha256": "1cfebac79013558cd1f353b85d1c1d943400a4ebe497b40eac09a98c54d4c751",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-cancellation-dated-while-outcome-unknown.json",
+      "media_type": "application/json",
+      "sha256": "6ad5de421739fa2e14540257b61f2bd322ecf2ddfaeeb6b53c4c35852e7c950d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-cancellation-in-future.json",
+      "media_type": "application/json",
+      "sha256": "777c03204985705c761de135bae5e34d38580bde79e4aea50f02e16e1276c844",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-cancellation-not-last.json",
+      "media_type": "application/json",
+      "sha256": "8a4ced46e95b12e8baa90adb1c38fd06d51bc818bfbf3fab644662fb077f73d9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-cancellation-outcome-unknown.json",
+      "media_type": "application/json",
+      "sha256": "f178243e43ff50be94a0045e28443b69b90dc22f9b4d1afd9ded0b1fba85f668",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-cancellation-while-running.json",
+      "media_type": "application/json",
+      "sha256": "e8ad8201f0b3e13f2520bf51051e3bf15537a270a234307f0bff7e6cded24f69",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-cancelled-after-rejection.json",
+      "media_type": "application/json",
+      "sha256": "367fc0cb2301792cabba7c2e3ad0c93a70eea9660be251f093cbc769b0fdaca1",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-chain-backwards.json",
+      "media_type": "application/json",
+      "sha256": "99992f2d591f712282d4ac9f81c3a6820c15f74c49dd0084a14011bb48b1b9dd",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-chain-broken.json",
+      "media_type": "application/json",
+      "sha256": "0bb4deeadb83bc6091c0454c3c17a2fa2540e629d992e7d69042cd78e9c5ff55",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-chain-first-receipt-missing.json",
+      "media_type": "application/json",
+      "sha256": "c6554babb23e7e567022fca1b3131b44a777d63aa560f50b78d026d3a6028b2b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-chain-fork-in-creation-order.json",
+      "media_type": "application/json",
+      "sha256": "78d0ffbceec31d4f8845b117d119b56cd75f4334e52f2afd34e24163cd9cf54f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-chain-no-first-in-creation-order.json",
+      "media_type": "application/json",
+      "sha256": "b35327aaa24e25bdbda5fbc647d1c3d7d472ef635d73a25a3bbf5221af734c4b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-chain-previous-unknown.json",
+      "media_type": "application/json",
+      "sha256": "5f33535026a4c39cd8c25463f73a8c82f945a992ac895436187b6d53b5a4922f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-chain-restarted-at-revision.json",
+      "media_type": "application/json",
+      "sha256": "507fdb66da7a250321aecae3a2a7da0d13cc10d2aa86c8c3d464e6ddae78930f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-chain-revision-backwards.json",
+      "media_type": "application/json",
+      "sha256": "f234d1980beb35bee0a7338f91c49d57a51e1a9132629da908d26c3f91854658",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-chain-second-first-in-creation-order.json",
+      "media_type": "application/json",
+      "sha256": "85d47ad02c691b2dd2fab684c9f9babcce783a8f9607d2e4ed385452f2041a8c",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-chain-second-first-receipt.json",
+      "media_type": "application/json",
+      "sha256": "b1d0f3638bf2a0624561563f8b73034235ea0ed2284c8e88ecccd421d5b72ae4",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-citation-later-revision.json",
+      "media_type": "application/json",
+      "sha256": "87c0c74912682bda102ace28fdd0a5dcf47fd4e135404aa9706d68e51f85de41",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-citation-two-faults.json",
+      "media_type": "application/json",
+      "sha256": "1b2af3ef76e8bdbbbe94fec803e79c72f75a557361c6f34e96279c8353b45b32",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-commit-after-rejection.json",
+      "media_type": "application/json",
+      "sha256": "27d14f60b1f9d719381887eac0ea98eb43e326d753d973033e20cbd64977bc20",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-context-age-unknown.json",
+      "media_type": "application/json",
+      "sha256": "abe763d8c2e2e6d6fab624b69206e73a703700bfbcf529da0bf903d3876fa5d5",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-context-as-of-after-start.json",
+      "media_type": "application/json",
+      "sha256": "6acaefd6bfa469b964635540016a6b4e1b16a07874bc6d6c73aaab02dfcfaaa4",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-context-item-outside-tenant.json",
+      "media_type": "application/json",
+      "sha256": "a54b9c7021323eca7d5fc68050e3ae1c7c4269a5e1c37e88db56589bc18be848",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-context-other-contract-revision.json",
+      "media_type": "application/json",
+      "sha256": "c61ed108054c3258d4c8fd1c474ed3f86af48027a32b25a9cf4264eb52f4ce53",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-context-other-revision.json",
+      "media_type": "application/json",
+      "sha256": "2abda0163d76999bc57c5849318e784811f85fafd067935a3ba5337ff3e4cf31",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-context-out-of-scope-other-agent.json",
+      "media_type": "application/json",
+      "sha256": "de8f314c4c03db2086e1a348910cab2c0b85228299001a8872e91023b6cc1080",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-context-out-of-scope-poppy-approval.json",
+      "media_type": "application/json",
+      "sha256": "58e2e7e29df3e3bec22b6ffe84adf0acad5cefd784f76453eea0bb5439088ebe",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-context-out-of-scope-quorum-gated.json",
+      "media_type": "application/json",
+      "sha256": "b67fc6887b950b9824a3ec93af126f330edc9b68a2601465d0c8086458059cb5",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-context-out-of-scope-revoked-binding.json",
+      "media_type": "application/json",
+      "sha256": "5c29ba19a71a460f8715ae30c4583e9749798bcc916c727e9f30e26bacea9be0",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-context-out-of-scope-role-gated.json",
+      "media_type": "application/json",
+      "sha256": "2fd455190ade54de7c29154fb25b7353796ba21878b39bd420c9fa0e53a61839",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-context-out-of-scope.json",
+      "media_type": "application/json",
+      "sha256": "3f62003149f56ad3859b07e12605292afc4e0dbdc435ea7d9474c9bccb5ad4e6",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-context-revision-mismatch.json",
+      "media_type": "application/json",
+      "sha256": "f9b5f845a649bfe8074c121cb5150dcbedb61e9a030cec5972639d08e264b803",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-context-stale.json",
+      "media_type": "application/json",
+      "sha256": "db23b407e494885385a19e697cc16643ddc021979b796bee78237db56dff78c6",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-context-unresolved.json",
+      "media_type": "application/json",
+      "sha256": "f04a6e0bcf748d05f606b1ca6c2fcc26b0f017dfa31a5f6cb09c4a693245a48f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-contract-missing.json",
+      "media_type": "application/json",
+      "sha256": "997bb796309debb7dbe82fe75fd62052a67c4960a2eb366630a252a3fef3729f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-contract-other.json",
+      "media_type": "application/json",
+      "sha256": "fec76993f0a3cb993e55cceae01ac6a72e85e6da1c5f456f499719f77e00067a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-cost-of-unknown-outcome-kept.json",
+      "media_type": "application/json",
+      "sha256": "cf3d0cdf1b0f28639fdd80601bbaa37a37689aa9c23a85ea1d0492c10c10fd44",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-criterion-unknown.json",
+      "media_type": "application/json",
+      "sha256": "232ae8c46630c405b5c000c77b3e598d181fe8efe30096b31951203930a5b86a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-currency-across-revisions.json",
+      "media_type": "application/json",
+      "sha256": "77141fc4b64bdcb65b867a1394b653aa83e320576958472dabab5ebaf9ddd878",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-currency-mismatch.json",
+      "media_type": "application/json",
+      "sha256": "490e45876a06e06acd761b9022cf100ec651c953ad091f5305ac9cfe1c44d20f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-currency-of-quote-settled-later.json",
+      "media_type": "application/json",
+      "sha256": "f40094d56fc9fb51e374a6db7d7f9964616dfc14f31c99958c8f216f70e672d3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-currency-of-replaced-quote.json",
+      "media_type": "application/json",
+      "sha256": "9c60fc3749d4fe33185fc42bb2f1e3ac999af2f1709d0e795133cfd552d91d7a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-decision-reversed.json",
+      "media_type": "application/json",
+      "sha256": "d84e23c3063fe0cd87a11c433850bcde39c9096a89c089ad9b80a355bdb48dbf",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-delegated-by-other.json",
+      "media_type": "application/json",
+      "sha256": "7e13b77c1bb1d6619cc78b88c3485eab3d74b6b63eaaa8ddfa4162c7236e5238",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-delegated-cost-counts-for-parent.json",
+      "media_type": "application/json",
+      "sha256": "51a6ea3dfe80e2c9f10bb58a7354ac2473d2a12229cfc84952e988941652b4d2",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-delegated-use-counts-for-parent.json",
+      "media_type": "application/json",
+      "sha256": "e720615b981a2e847e9e9822e682a4e603393b24dc9cf97ad8e70d4cd6c6e05b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-delegation-deeper-than-allowed.json",
+      "media_type": "application/json",
+      "sha256": "adfd377b7bc794b8c00114185ffd961cb8c71d769a2d6558b3c270cfefc0e2aa",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-delegation-depth-not-one-below.json",
+      "media_type": "application/json",
+      "sha256": "93b35d7d4bcc975d07c1598a6625a68b896a74499e25ab4a53821f034ab9cbae",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-delegation-max-depth-raised.json",
+      "media_type": "application/json",
+      "sha256": "1a07c06cbf77258c678c8fbbfebb2c90363bcdeca76a4d1c8a7160790cc4dbc4",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-delegation-outlives-parent.json",
+      "media_type": "application/json",
+      "sha256": "e1190ef857da652d4f7114583c258657a01859e18c83843937e2edd2ed2438cb",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-delegation-starts-before-parent.json",
+      "media_type": "application/json",
+      "sha256": "cf2f5d7d3c79f7db597fa45edebca3015f76ea416139cb498e997e6a6cf3b5a3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-delegation-threshold-currency.json",
+      "media_type": "application/json",
+      "sha256": "cac60f49935103fbdd014339a3643f6513e3af9cc0cfb0803111bb62b2bee604",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-delegation-threshold-dropped.json",
+      "media_type": "application/json",
+      "sha256": "dd515b0b4b17eaeee6fd079ee2197cf9424b870b3b3a4f7ab2c56d31e4eea931",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-delegation-threshold-raised.json",
+      "media_type": "application/json",
+      "sha256": "b2e7d11e67472ecb7074a881cf1fe2f16ceee29f35c4a013ea29f9a07d3bd949",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-delegation-without-token-exchange.json",
+      "media_type": "application/json",
+      "sha256": "8fc209356a3c10850f1cc342c910c821e7b0a5160b770bc26b724408724d6a5f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-digest-mismatch.json",
+      "media_type": "application/json",
+      "sha256": "2dcb62574c1db751038cd6838d7c9b4330387304efbcff4bc13b378aff357003",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-digest-of-earlier-receipt.json",
+      "media_type": "application/json",
+      "sha256": "e61cd83405f5abe3ae3fe5acee2ea61bc912671dc8cf0fa747800ac4872e3fff",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-digest-stated-twice.json",
+      "media_type": "application/json",
+      "sha256": "d092feb8a7f688ce2ab40f9d4146bd1da885df5beefd434c590db63153bd8229",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-effect-after-cancellation.json",
+      "media_type": "application/json",
+      "sha256": "abbddec3dcd74e2ab5245fb275e548ca3e19c15106824fb85649389f1378fb81",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-effect-at-cancellation.json",
+      "media_type": "application/json",
+      "sha256": "7ed7f84a2866d226fda8e6658d8d6abcde4471cebda5d6c56cff84ffc23536ba",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-evaluation-after-acceptance.json",
+      "media_type": "application/json",
+      "sha256": "e99b1b44b62e37197e3aec2affa4323c72eead3dd8d43801a07cda3c2dbfa552",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-evaluation-after-cancellation.json",
+      "media_type": "application/json",
+      "sha256": "516222c217894b1d2d7ebb196c0e0da3af1d8c4f1cbbeff68c78b3758e0a3d0b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-evaluation-after-rejection.json",
+      "media_type": "application/json",
+      "sha256": "75db97113eccefaee914f8b23c06c00509ea15747110dcd0964d4bcb7434a3cf",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-evaluation-first-of-other-contract.json",
+      "media_type": "application/json",
+      "sha256": "2813674f2dc36a9ca129e6c4c53aa929f39c0c8e7396222373d53b59e43e5a54",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-evaluation-moved-then-rejected.json",
+      "media_type": "application/json",
+      "sha256": "580b22efddafc00609e868a04080a972a5203c538e4dd1bda6e5261b7013f12d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-evaluation-moved-to-cancelled-revision.json",
+      "media_type": "application/json",
+      "sha256": "d17d4a6c5b01a6d319bbc17dc6abfde554e314849a87f1cc19e83b8f672752b9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-evaluation-moved-to-later-revision.json",
+      "media_type": "application/json",
+      "sha256": "de75839da8c1a56dfadb56bff612fa44a27f71d18b3b0fe13772c10500f85fc1",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-evaluator-judges-own-work.json",
+      "media_type": "application/json",
+      "sha256": "708721e699d4240b83627434c96920c487b9b6beb3b370b4e5341420a3a9263a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-evidence-missing-in-record.json",
+      "media_type": "application/json",
+      "sha256": "c5660e37a686f8b7509ea7051cccb5f3f049a4ea441cb07bd612c386801c17b9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-evidence-missing.json",
+      "media_type": "application/json",
+      "sha256": "3a4f33c6d88270b6cfd05c2eee8a86fb45a8f63d22fb2142b2e4be819d38f9f0",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-external-approver-not-requester.json",
+      "media_type": "application/json",
+      "sha256": "e8900c3d4702262f05dae51bad43373ac5b05aae7138fe2ac523d57a0e147c6f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-first-grant-applies.json",
+      "media_type": "application/json",
+      "sha256": "923f629220fcea5291571819b2c7ded1ea4f6c37f96933f00da0a52b51716726",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-grant-cost-exceeded.json",
+      "media_type": "application/json",
+      "sha256": "824649dcecb139947ff5f3fd7365b2d98529017ce434499206ad74d72a4f44f4",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-grant-count-across-binding-revisions.json",
+      "media_type": "application/json",
+      "sha256": "d328e95db213a736ed6fa45c2c1cd90f90043057f5b9e5761c88418417f0316e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-grant-count-denial-not-counted.json",
+      "media_type": "application/json",
+      "sha256": "24e97325e999d1fa0c085593e9d3d340310eb81650d3a9de96214e2c0f12c794",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-grant-count-exceeded.json",
+      "media_type": "application/json",
+      "sha256": "6002b9d9ff521ea2964831cfe4c5483b7d6abfa95258ce58c3286d6a21b81f2c",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-grant-limit-currency.json",
+      "media_type": "application/json",
+      "sha256": "26bdf44bc7aa912937798660a0c3a1cc423053e901245eb2c2964476cfbe1b09",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-grant-other-organization.json",
+      "media_type": "application/json",
+      "sha256": "c56574d253b923cd01bd3dd7be38b0fe6b0ce7e0d585b91379a09f66b7cda5b7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-grantor-other-organization.json",
+      "media_type": "application/json",
+      "sha256": "3219a35cf699e394cd7c5d867588a65eebef4bae776cdfb5c6d85bdce606f8c4",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-idempotency-across-revisions.json",
+      "media_type": "application/json",
+      "sha256": "54777bb9f3b07ef1bc77629bec66d4beef8be588bfa7ef2dd08a7765f5468c6f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-idempotency-conflict-name.json",
+      "media_type": "application/json",
+      "sha256": "90256ad725b02b1639da00208d6ce86c8ad3e8b02ea96767283d11f0eee78a9e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-idempotency-conflict-payload.json",
+      "media_type": "application/json",
+      "sha256": "fb44b79cca602732ccbec25710e447d465d468be1cd2bb00473a571033833e58",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-idempotency-conflict-resource.json",
+      "media_type": "application/json",
+      "sha256": "fc4170b8737483aff8e13074205595662a2ae86bb2161c009e48f60995039d72",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-idempotency-conflict-settles-nothing.json",
+      "media_type": "application/json",
+      "sha256": "804aaabaa17bea461669bf985236d627a572ccf2594625919817ff6f45833646",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-idempotency-conflict.json",
+      "media_type": "application/json",
+      "sha256": "a9aae972a0a7182ca0e2a17b908699fc2aa2b37e6567ac02378f63b06f2c6725",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-idempotency-known-then-unknown.json",
+      "media_type": "application/json",
+      "sha256": "18c119202fe5fe2e673b154f3d4b3529f5736b87741ca91ac02bc6c8286dc35f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-idempotency-unknown-then-replay.json",
+      "media_type": "application/json",
+      "sha256": "5ef0bda329414a6bd67a6b93bdf00b3ac579ea025203da63ae38d5966535eb46",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-idempotency-unknown-then-unknown.json",
+      "media_type": "application/json",
+      "sha256": "15ff6edc8d2a034d7d6926d81c9d85e63ed25e76c76358f36a85a0e425f8510c",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-irreversible-requester-only.json",
+      "media_type": "application/json",
+      "sha256": "a171e52bd957ee59e2a02d169a819d87a566781ed55876d17a3c76ea803e11d0",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-judge-also-acted.json",
+      "media_type": "application/json",
+      "sha256": "13174d2fe7670018626f4702e1f3d905c2fa5a5fc5d3d82bd50dd811eb71a705",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-limit-exceeded-across-revisions.json",
+      "media_type": "application/json",
+      "sha256": "2e08b38251c93ff78fe8fb366ac85432e6aa38d955d8febd1a0e7eb46e27adc2",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-limit-exceeded-once.json",
+      "media_type": "application/json",
+      "sha256": "120dfe513ff56f8f2c7019e718bb7ce5e1d6c2a4c9465e953a4993e82f1df3c8",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-limit-exceeded.json",
+      "media_type": "application/json",
+      "sha256": "3c13d01c10ca0b5451dbd72a5cdd23d2ec179367754a8a53ad6b218f80aba1cc",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-model-judge-also-acted.json",
+      "media_type": "application/json",
+      "sha256": "e0b3aae33218985b2997f9a1183a3abcad7263405b637c5600a9a89c3a53821c",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-not-an-array.json",
+      "media_type": "application/json",
+      "sha256": "57cbd129094054414b615b8844d44ddfb1440f045a72c73a31219fd28eda90fa",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-object-invalid.json",
+      "media_type": "application/json",
+      "sha256": "d69066393fe7952759454ef2e8c316e5b8b58b5312928d7ff26ff9eaa2c49de9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-object-twice.json",
+      "media_type": "application/json",
+      "sha256": "da2cd11f6d49873a3d8e31849b94623c2d538f7d9c3ec052d30cb4d6b9bf5a80",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-other-contract-same-revision-number.json",
+      "media_type": "application/json",
+      "sha256": "e98b976995e697b7919261de0715657c07f3fb085b3e82da3c6029c5a1dc42f6",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-parent-other-contract-revision.json",
+      "media_type": "application/json",
+      "sha256": "3c3ddb80c325b6b1e029e4a1d8516505bd1d7550bd2ba292df6edeb20f10b616",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-parent-other-revision.json",
+      "media_type": "application/json",
+      "sha256": "b8e0bcada07a2639ad77141d120f7acef8675719392558b6b01bdd7ae6bc7852",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-parent-unresolved.json",
+      "media_type": "application/json",
+      "sha256": "23c3dfce3ef27c5a585dfb2939f653c3d2fb3fc889967cb9e2ec475656c8b12a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-payload-not-covered.json",
+      "media_type": "application/json",
+      "sha256": "b350073e46b767348cbdaf157d9cf7a47a390c30a4930976dbf8e769f8fe6bef",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-poppy-approval-other-operation.json",
+      "media_type": "application/json",
+      "sha256": "47111ff015b851a8648cc2ec0551f3509cc405aef15036f1310cbe2b64963643",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-poppy-approval-other-terms.json",
+      "media_type": "application/json",
+      "sha256": "15d79a16cc74d93a37121d42e6ac4bfcce07e5f57c1503546f3aa449201551a1",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-poppy-approval-outside-contract-scope.json",
+      "media_type": "application/json",
+      "sha256": "37e59bf59082c3e73d21189cb5a9b21dd03788764ff5835d425a4fb37e3f8c59",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-poppy-revision-other-terms.json",
+      "media_type": "application/json",
+      "sha256": "f10794241f2ba46af479e9224eae1db18697aa676bc3977f2596a82620f2f6aa",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-production-deploy-standing-binding-profile.json",
+      "media_type": "application/json",
+      "sha256": "d8a2be598d0c66cbd9606af40e1ace21da51f363ffed1c526e9136b02e62e746",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-production-deploy-standing-contract-profile.json",
+      "media_type": "application/json",
+      "sha256": "d048a0b2b6f1788222c14d07545c4f490f216efd01601ba69952d8beb9327e17",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-production-deploy-standing-receipt-profile.json",
+      "media_type": "application/json",
+      "sha256": "a69621c89e65a1c23b535c358503ebd632a1f9b51c96eb05e36ce031a4f58dc0",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-quorum-not-met.json",
+      "media_type": "application/json",
+      "sha256": "3ed1c8e1868cb3356100f401b67df8e8545b59d6001977f65f7c6103df25eb2f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-receipt-citation-digest.json",
+      "media_type": "application/json",
+      "sha256": "0d74445a3918b82d1ce8a7c16545c238928577c55a986ce919f61215daf22c0d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-receipt-citation-unresolved.json",
+      "media_type": "application/json",
+      "sha256": "db2aea17d78616ba63472250c54a84bf5c75173d502e33557c48e5c126440f02",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-receipt-not-attested.json",
+      "media_type": "application/json",
+      "sha256": "2bfc95425f08423e47ffaaf00eb39bf8c737ead6ec57ed2434cc6ad56f13f2b3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-receipt-of-other-contract.json",
+      "media_type": "application/json",
+      "sha256": "cfa601b1221469c1c14b314c48bc481dba0a261974c614f551782d9dc1d7a208",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-receipt-policy-unnamed.json",
+      "media_type": "application/json",
+      "sha256": "1c2dbef30104901bde94fbbbce1616e20973fdeaf1b71b041feab77fc44c166a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-receipts-of-absent-revision.json",
+      "media_type": "application/json",
+      "sha256": "6e6a9db7e1c7d9356e07674f40e50f09c4dee3e7a488b8595704980f24788d63",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-reference-unresolved.json",
+      "media_type": "application/json",
+      "sha256": "cc9721fe7dbd20d7b76694e70ad4c963c122747283214fbebb888ffd8b08cc0e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-rejected-after-cancellation.json",
+      "media_type": "application/json",
+      "sha256": "5b47800b8bf9a93fa0bb524a8a4846d3e4300e4a302d4f5bb15885189ef7c0de",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-replay-of-nothing.json",
+      "media_type": "application/json",
+      "sha256": "4d25f521ba82f00e36faefe63424d5d546176fa759a10a694e4dd36d241d499a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-revised-after-rejection.json",
+      "media_type": "application/json",
+      "sha256": "8dd0ea699938fbb3d0ef47ca1418d49644ba89432982062b1af13d8ec61c1cba",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-revised-while-outcome-unknown.json",
+      "media_type": "application/json",
+      "sha256": "b23b7930ed0a7a3eccd7869684be53286e27be800e4427832ed796c34fb5f83c",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-revision-mismatch.json",
+      "media_type": "application/json",
+      "sha256": "81829c4375c20181184edb0b4172990549e73465e6223385fb41bfceac57e877",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-scope-outside-tenant.json",
+      "media_type": "application/json",
+      "sha256": "07bbf05cf2cc7609ce7ef27a24c236e573d55c01e56b754cb056b215956b4b64",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-separation-of-duties-at-effect-start.json",
+      "media_type": "application/json",
+      "sha256": "7d3fa06e276d1d4a1ff404eee1eb9716cd285bc5629d6b347d2085b2918990f3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-separation-of-duties-binding-threshold.json",
+      "media_type": "application/json",
+      "sha256": "27a4584e5eb823bcc1e3f071f6d5b24f4bc2a66e1537faa3c2dac089f404d54f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-separation-of-duties-currency-without-effects.json",
+      "media_type": "application/json",
+      "sha256": "3051470c4bb0d2052206a0a21bb611efaa083fc55eb788cf529befb49ae57afa",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-separation-of-duties-denial-not-independent.json",
+      "media_type": "application/json",
+      "sha256": "78fe3d7bad2bb26eac4a17fb9d3cc5b35f0b2d04b051aa433c5e7aee831070df",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-separation-of-duties-grant-currency.json",
+      "media_type": "application/json",
+      "sha256": "a24e26b625b4922de81d07410a5648e98b310c4d11964e317d7b7ec6a28b172b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-separation-of-duties-no-threshold.json",
+      "media_type": "application/json",
+      "sha256": "2e05b46145a4e66cd6badfd66073b9c0a02984477f45b904191e9cd609eec5d1",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-separation-of-duties-threshold-currency.json",
+      "media_type": "application/json",
+      "sha256": "256d84a198864394c3c7c39a910896516f46c25f3880a5c56d3f08df87f33260",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-separation-of-duties-threshold-not-loosened.json",
+      "media_type": "application/json",
+      "sha256": "0cea98a511182529126777e22a2105efae44f403cd057215aab1e9f3daf24d4b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-separation-of-duties.json",
+      "media_type": "application/json",
+      "sha256": "b7660e82d633d7b47c846fefc9949abc1e9ba0452dcef0410fb000e9818ba8c7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-subdelegation-forbidden.json",
+      "media_type": "application/json",
+      "sha256": "114b2693c9fa7232212f2e8c7533b2550f525b273a5ead8bcff7ca2c237ad5a2",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-subdelegation-parent-undelegable.json",
+      "media_type": "application/json",
+      "sha256": "1139f659203799de13217288e3a47de63b44d3e026b8f573609e648ae95cd902",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-subject-missing.json",
+      "media_type": "application/json",
+      "sha256": "7f2f941944b24ad160bc41c514164ce6fbc4762fe930dfeeeb45df326b094fe0",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-subject-other.json",
+      "media_type": "application/json",
+      "sha256": "48eb1337756a8a844874e039ff2abe5324941762f04b496d9d6eac07fce11d44",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-technical-result-mismatch.json",
+      "media_type": "application/json",
+      "sha256": "6f4211edc7f866fa82f800e5381beb5b1179281993e3dd45710ba83c40e7d743",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-technical-result-required-fail.json",
+      "media_type": "application/json",
+      "sha256": "7b247cafc508968911f850d03cc1abae7ec27b034a7ded71df50fd035cb567ae",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-technical-result-vacuous.json",
+      "media_type": "application/json",
+      "sha256": "ededbf0527b0f9e77f90748a3f92c51f1316618eba6feebbb4df7945ffbb6250",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-tenant-mismatch.json",
+      "media_type": "application/json",
+      "sha256": "f87096a216d7a49ed076e8f5f3a58e3fb81a7178e9f07163037b7afd5ee22a51",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-ties-in-a-loop.json",
+      "media_type": "application/json",
+      "sha256": "b16d96028416bbcf7959ca051e92423953a7ae5f7370548db759532fee70acfe",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-ties-with-forked-chain.json",
+      "media_type": "application/json",
+      "sha256": "404db5ed4980d9aa2c49b5854f50feb9ee48ac1e3d65829f15c87620093d7af2",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-timestamp-beyond-tolerance.json",
+      "media_type": "application/json",
+      "sha256": "e5f83605e5f8cce586107e6d61cf02c8731e51e93c10b35fe8d81e3e98c58895",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-timestamp-in-future.json",
+      "media_type": "application/json",
+      "sha256": "ebe8e8036c6e43891ed5a53934ea5470ae0492b5303722664cff41d2e66a3866",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/bundle-timestamps-in-future.json",
+      "media_type": "application/json",
+      "sha256": "cef2fcf0128f855563430c3be872ac154c7b89e240249716511cdd3e7ca2776f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-auth-missing.json",
+      "media_type": "application/json",
+      "sha256": "0f4a01c96907742eaa05c647faa929e77ae245f1736b775f5a5216a2675ed868",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-critical-extension.json",
+      "media_type": "application/json",
+      "sha256": "f6a192c1a845d304dd8a10b335ab96eb9bdaa0a5b601600b9a1ee3c58b9d6365",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-domain-mismatch.json",
+      "media_type": "application/json",
+      "sha256": "fc9af576a4a8399a5cc0cb97ffffe308eec9fac1ca6ade6c408f38305e395842",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-domain-unicode-case.json",
+      "media_type": "application/json",
+      "sha256": "1f3faf7ba4a582555fb6abbe581ecd8496ecdd2665eec6e9ef9b39dc539c2d4f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-enna-domains-case.json",
+      "media_type": "application/json",
+      "sha256": "3dffef2cced152a0390a5acaf017ecee65676cb61e3a390b84439bef784c58d6",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-issuer-mismatch.json",
+      "media_type": "application/json",
+      "sha256": "04cc42ef6d3120cced67eabccecc8a4432697a9f17a42c15079ea9818b102c3b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-issuer-trailing-slash.json",
+      "media_type": "application/json",
+      "sha256": "0906d1860164e10bc83f655760df803dfef7e860a9848761ca4649d4e96a74f5",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-link-default-port.json",
+      "media_type": "application/json",
+      "sha256": "972bcf6773f46c58c07505b4930bde52111cc8c24a38eb3b909d5a2bda6aa4a7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-link-fragment.json",
+      "media_type": "application/json",
+      "sha256": "59b01fadd9552e79896af6ee60b9443e70bbf0ee42ee1e1e17efb32ef91e8a62",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-link-not-https.json",
+      "media_type": "application/json",
+      "sha256": "5ded10259349dc86dacb441f5a9979148ac41e216563b4a3a8a271373125d592",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-link-other-host.json",
+      "media_type": "application/json",
+      "sha256": "3878bd46a59305bfaddc47eb6da05f5dd581f5bfff17ca27e98d43db0d2114b7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-link-path.json",
+      "media_type": "application/json",
+      "sha256": "a88cd0125e98855bf0dc01156df883477de9ee9be12c2c402529cb9e52e81fa2",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-link-port.json",
+      "media_type": "application/json",
+      "sha256": "c876c65b5f70d4fb888f9d2b09c5334db373d720a57474be315e505bfab0e243",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-link-query.json",
+      "media_type": "application/json",
+      "sha256": "8f5af0bc6e552a844559fec5e5b1924198523afd1e116ab11ccbd811711f233a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-link-trailing-dot.json",
+      "media_type": "application/json",
+      "sha256": "2d20fa2c586bae2f023ac6b7a706c581c26abbc1a2494ec35801942039c29a43",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-link-unicode-case.json",
+      "media_type": "application/json",
+      "sha256": "43cc10b290661e5df0a8d4888e6ca56230fff1a8098436edef00c3a5ea63d7dd",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-link-userinfo.json",
+      "media_type": "application/json",
+      "sha256": "0728121002fcf75263212d32bec267190e5d7ef31cee7e0b1dd479f2fd41eae8",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-link-version.json",
+      "media_type": "application/json",
+      "sha256": "bbd2c69316b6e2d662feeaf47fa6169ad4e9f18d0f966c98e246e7d6bac93ed5",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-poppy-domain-other.json",
+      "media_type": "application/json",
+      "sha256": "c0cc0c2ee241956490057d60ac5bc252e164bede0785a7c9d15c84b07906367f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-poppy-domain-unicode-case.json",
+      "media_type": "application/json",
+      "sha256": "695fbec0e8dbede31589c6a620b3b60b2744fdea9ae6b1f488a3eb0a7e825949",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-poppy-link-missing.json",
+      "media_type": "application/json",
+      "sha256": "844e60169c35bdac9883db6361e5746a7ba6e5f54101c5ea8a7e1d97b1d27109",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-poppy-member-missing.json",
+      "media_type": "application/json",
+      "sha256": "c8bb25581db51649c2cbf321e9c655453074cd89fdfe33f3f15a7d4e77802894",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-poppy-url-other.json",
+      "media_type": "application/json",
+      "sha256": "e3efad0ce69c2c3acebe4abbc8ccfd672d79dced595f3aa80241bdd07d5141c6",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-rules-reported-together.json",
+      "media_type": "application/json",
+      "sha256": "4a59dba8a937e0172853978fb7f27bc91109f85fedde33795cc07a05a3aff92b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-schema-before-rules.json",
+      "media_type": "application/json",
+      "sha256": "31046efdca09e3ef24df6d47415d014abbb236052c244c895f8fb34d3cfc2d09",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-unknown-member.json",
+      "media_type": "application/json",
+      "sha256": "96b7ef49ec9ead8318f20b6adf6a486ca967bec776be07da2cda1520cc6ec7a4",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/discovery-unsupported-version.json",
+      "media_type": "application/json",
+      "sha256": "29d169822b77ab7adf595bee960d217adf4bfacb7c0283351b4cefba49bd72db",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/envelope-critical-extension.json",
+      "media_type": "application/json",
+      "sha256": "35691ed22d08d14ab314a6a4e7d2562783a121bbf71d52ed05f3a7173bad5da1",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/envelope-errors-together.json",
+      "media_type": "application/json",
+      "sha256": "8733ce89f3a57328247b28b873903165bce98fe562255ea57145e1aaac1c939a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/envelope-extension-after-schema.json",
+      "media_type": "application/json",
+      "sha256": "e375826ac067ce7c58c24700800fb65e31d3384352a7c9b50a64f24d6e0ce7dc",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/envelope-object-critical-extension.json",
+      "media_type": "application/json",
+      "sha256": "01d60d1bcb7a70365364421aa3feb3cb7a8499315eee6d999cbfadb82418c03c",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/envelope-object-error.json",
+      "media_type": "application/json",
+      "sha256": "222f6dc397cff7c62961881bedb58e6a989b1779baeeed6b2745ae0e25d88e63",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/envelope-unknown-member.json",
+      "media_type": "application/json",
+      "sha256": "58c1e6459470b74f319d57422519b3e80f5bba53c96ef3272b480560a625bf2d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/envelope-unsupported-version.json",
+      "media_type": "application/json",
+      "sha256": "cab56bcc2b58ae753b07bf00e1261cac69896c4a7c77e58dd05a307739dde89e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-acceptance-decided-without-time.json",
+      "media_type": "application/json",
+      "sha256": "f156f870e5c757383c7b15ade8579894a378195bd259a8845bfe15e6db334533",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-acceptance-first-revision.json",
+      "media_type": "application/json",
+      "sha256": "fb76fd7567d3c2be28d27da65928e918b117d3f18611dca98218b2b308d24cc5",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-acceptance-pending-with-decider.json",
+      "media_type": "application/json",
+      "sha256": "bc5531c8a2ba83f71376d4cdb600602683ad3f39b1ad974b90f6124adefb486b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-action-record-unbound.json",
+      "media_type": "application/json",
+      "sha256": "6db8bd37ecaeb9b2887c6b50a173c7186f8c7301ac414bd199a322a9e58374a2",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-action-records-empty.json",
+      "media_type": "application/json",
+      "sha256": "ff31138e72c3b89c478704165b3e3452f8035c082beef639449e6d91d92289c5",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-evidence-missing.json",
+      "media_type": "application/json",
+      "sha256": "416578d0b50beb8675e188fcc7e22a937b107bf659ea13b96e8404d4de34d160",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-human-judge-not-person.json",
+      "media_type": "application/json",
+      "sha256": "7b83312d89bd745cf11548b245a0061a08eeaf55bffe926636058cceb17fb1c5",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-human-judge-unnamed.json",
+      "media_type": "application/json",
+      "sha256": "42773cd355f9d09fc25a223e03036079faa20bb73a0c6f1fea131660a49ba0c1",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-ids-repeated.json",
+      "media_type": "application/json",
+      "sha256": "40827097bf48598cee208f1b4eb29176c53cee36dddb1161b3a23999998e88d7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-impact-window-too-large.json",
+      "media_type": "application/json",
+      "sha256": "4e6d1feb8917b0a9f5bbc01148be69f8b9318fcc9adf053427c7ee374e964d3b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-model-judge-person.json",
+      "media_type": "application/json",
+      "sha256": "5389f31151688fedf363966acf79984618bf428905d3d6ff4522ed762b24c5b3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-model-on-automated-check.json",
+      "media_type": "application/json",
+      "sha256": "8e01f7c70f00a73526ca5a99cf951589848430e6558999b3ffb3149684fdcb8d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-model-unnamed.json",
+      "media_type": "application/json",
+      "sha256": "8903168bb7e620ff23ceb37a385ef89f186cdc7f86497549d7b9440f5842d88e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-pass-failures-unexplained.json",
+      "media_type": "application/json",
+      "sha256": "af57a1eb45d1808bee986c61f31baf737478ef7712f62f7a7e6b874af94be111",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-pass-nothing-passed.json",
+      "media_type": "application/json",
+      "sha256": "5c27528067651dd5a849e1d42f1f2d437ab988eee2453bfb7711da0d1c1de393",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-profile-evidence-kind.json",
+      "media_type": "application/json",
+      "sha256": "15967fbe034a4858e8966fe3d71e720aab0f16aee51d5f705a8f15fd46161626",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-profile-test-report-counts.json",
+      "media_type": "application/json",
+      "sha256": "fb5fe392bcfd6651eb9ab9e1e68528728a71db9ce5409492dfcc07448a64a9cb",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-subject-empty.json",
+      "media_type": "application/json",
+      "sha256": "11422d4480a207f4bc9decf8e1bb7914f398db34bc8ee11b9ea3e33b97fbb9ce",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-unknown-limitations-empty.json",
+      "media_type": "application/json",
+      "sha256": "31e5a73029e79dbe9bce40994098fbe91e429c45bfb8bfbd915c08057046cdf7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/evaluation-unknown-unexplained.json",
+      "media_type": "application/json",
+      "sha256": "6b8e40f594a28336daeb63792debf78119b2a4ac7e2c522a501a9edd82a858b6",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/https-url-without-host.json",
+      "media_type": "application/json",
+      "sha256": "7ec47622e3c1d7fee5f62baa7328c21a30b4886d99d15369dfca0cc6cd925074",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/json-bom-bytes.json",
+      "media_type": "application/json",
+      "sha256": "15ec366973d2368887b0a2da7f850ff02071080630fb0b8cc14d822f733f5477",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/json-bom-text.json",
+      "media_type": "application/json",
+      "sha256": "ffebbff456f222330ee6c4af66331110a02d72e749a07afd7f2aa83a1029fc66",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/json-duplicate-member-first-reported.json",
+      "media_type": "application/json",
+      "sha256": "79d469fff4496032f4696f22de62141182b63db57efc534f108005363c81ea15",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/json-duplicate-member-nested-first.json",
+      "media_type": "application/json",
+      "sha256": "dd46b3ac2fe27d4c2f74fd575bed092361a13476e6d46180d3a3b664ecdc832e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/json-duplicate-member-nested.json",
+      "media_type": "application/json",
+      "sha256": "8f390f465f1ef9f3f013fd9cfa3fff9513819ccb69c1644fc1f49cb4689c5d51",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/json-duplicate-member.json",
+      "media_type": "application/json",
+      "sha256": "86eef8872e0016ebc2e008b3be18dbdb3bf60356d2944424155f838d237d8223",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/json-invalid.json",
+      "media_type": "application/json",
+      "sha256": "af101d8c7143ff6c78a8b99c1308183f357ff4a33823fe48683573af9e2e0ace",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/json-lone-surrogate-in-repeated-member.json",
+      "media_type": "application/json",
+      "sha256": "e9d55acf9b966d89b2defb32c3a46a42a03d92eb88cffe951a6a3f05753f80e3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/json-lone-surrogate-name.json",
+      "media_type": "application/json",
+      "sha256": "bbf907fc65b7f74d90e33e26a1b5c71705e0ce15e41cd7c400eb1b3e3e3cc6b6",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/json-lone-surrogate.json",
+      "media_type": "application/json",
+      "sha256": "dbc13fb3ee089c05173437714a8c967b1f3eea14f5dd8aa22990af8aea98ea1b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/json-utf8-lone-continuation.json",
+      "media_type": "application/json",
+      "sha256": "286ed17c04089d48e8c4fd250536f33afa41bf5834467d56cd638664ad27f883",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/json-utf8-overlong.json",
+      "media_type": "application/json",
+      "sha256": "d0ef5781628eceee4bb82fe864d36da53bc1effe2c592d718f7b8871c66bc000",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/json-utf8-surrogate.json",
+      "media_type": "application/json",
+      "sha256": "11bfe931846993858a746303f866c11e95e7c9f96eb3787563040299277d8655",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/json-utf8-truncated.json",
+      "media_type": "application/json",
+      "sha256": "2e25594a4c9e454901c1b421775e872488ba293917a11081acc6b1d998d7fb56",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-acceptor-not-person.json",
+      "media_type": "application/json",
+      "sha256": "1ad70438b2b1a29a9d57ccd6a62d535f61fc8cc89617cb374d9ad373b57bfd12",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-action-name-prefix-label.json",
+      "media_type": "application/json",
+      "sha256": "ac3b8c6530d3afd67352fb06960b073e6fe4ad44212a5a609c238ea2744ea80e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-agent-id-not-url.json",
+      "media_type": "application/json",
+      "sha256": "930ae445a4237e380febbe1d7b4a8937f107f725fb6c832cd69bf9d626b94347",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-approver-roles-not-approver.json",
+      "media_type": "application/json",
+      "sha256": "df144ce75c26a1221678bab1b58e4144feb14294365b29888bbe53c983c69034",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-artifact-digest-algorithm.json",
+      "media_type": "application/json",
+      "sha256": "a48b0f64bdd28d56139b1707e6d868cc615f2a52cc41a57ea0bb39e91014d274",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-cancellation-by-other.json",
+      "media_type": "application/json",
+      "sha256": "addc1bbdf32008397cad35d783fd9c3d25095f2a111498b2c9e673910090b78b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-cancellation-first-revision.json",
+      "media_type": "application/json",
+      "sha256": "eec582480fe97b099946261cbfab116985cdc9b1237d66904f5e576e8d11a013",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-context-data-uri.json",
+      "media_type": "application/json",
+      "sha256": "d6c8003a52382212b26bcd55cd29d956625316730f9ac6f31995fd899b67cec4",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-contract-ids-repeated.json",
+      "media_type": "application/json",
+      "sha256": "d4eb521153b125a0c6ad42025e0d5db8f63788fe5b3d11f1b42a740324ff1610",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-criterion-id-leading-zero.json",
+      "media_type": "application/json",
+      "sha256": "63e964ad81be7f854d7361338a8717fbb822b25450ecc41e3240ae3ab8fb1cb0",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-critical-extension.json",
+      "media_type": "application/json",
+      "sha256": "3cc63ca7832034daf84c4320f2d74b7346c71de7ffb8f019fd5781ba6a5dfc96",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-digest-uppercase.json",
+      "media_type": "application/json",
+      "sha256": "272329813b7014137506c6931f0103b111b55876f5ef87dfb221c4310cec4b74",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-domain-label.json",
+      "media_type": "application/json",
+      "sha256": "9850a416cc3a13f3a0463209f394ba81c0bc777e73cb2a4d52b3ea542cbfa763",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-domain-trailing-newline.json",
+      "media_type": "application/json",
+      "sha256": "885a1792ad81343e1a4813810dbb2825889e5e191c7a47441860ad768434a664",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-duration-too-large.json",
+      "media_type": "application/json",
+      "sha256": "5314a7f463a2d0c3b8f94f644eec3c645c9b56edcfc46fbf1f83e147d99baab4",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-enum.json",
+      "media_type": "application/json",
+      "sha256": "316d2c76e8282ee20adaef05e6302a218e25d2efebb58b40a9f5141c4935424b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-extension-name-prefix-label.json",
+      "media_type": "application/json",
+      "sha256": "780085ee0a5fa35eebbbc3d77ff601a0e171452bc746016300fe95cdc929c351",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-extension-version-missing.json",
+      "media_type": "application/json",
+      "sha256": "c61cf292bd650b18be716afce40e97eb447132491ab4ad663742f2fb79e86fda",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-id-prefix.json",
+      "media_type": "application/json",
+      "sha256": "32fbbe6c42465e70394e872894e33bdc9744383b7df8423fdff587e7e909a2dd",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-idempotency-key-alphabet.json",
+      "media_type": "application/json",
+      "sha256": "2595d9ec191759c23b1b0478958d2e0de48f8149888dd7f9af297babe55d271a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-leap-second-misplaced.json",
+      "media_type": "application/json",
+      "sha256": "18a0fddebfa151f548833b23bfc014d80bb432507a2f7ac0592266b83dd7b112",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-local-id-too-long.json",
+      "media_type": "application/json",
+      "sha256": "3bee64532379fbb6c03fb25b9c57b12bf39b13151079df1da8a8d87944ea6018",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-manifest-item-id-repeated.json",
+      "media_type": "application/json",
+      "sha256": "7a433023ac4ed2ef6261251a671909fd9b68006c3db48fb2abd1f796a3b71b12",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-measurement-forbidden.json",
+      "media_type": "application/json",
+      "sha256": "0f89ed0482866929cce482d1ae7552186569c122eb79afb3ceab18cc78f310c7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-measurement-missing.json",
+      "media_type": "application/json",
+      "sha256": "d230d3e87fa738d08fa3fecd742044edf83457d4a5f8f1c4c147f483d93a326f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-measurement-window-too-large.json",
+      "media_type": "application/json",
+      "sha256": "ee3c82a9b1cb7a92eb4a808f17861656bb382e0b976aa58a586aaf0d8452f871",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-money-currency-lowercase.json",
+      "media_type": "application/json",
+      "sha256": "63207ec48bcb9229294132dfc7f4c23756087c4b8139510c409e7cf5b0a4149d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-money-exponent.json",
+      "media_type": "application/json",
+      "sha256": "0749b1b43bf395a9382a699401ceb0042838e543b61d6eb443187ee81c7f7ff2",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-not-an-object.json",
+      "media_type": "application/json",
+      "sha256": "f3171a63035cda7e8e1819a433348f045acbd4ae21430b069c119136f25cc2ed",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-null.json",
+      "media_type": "application/json",
+      "sha256": "b15556ae445d3872cc55750ca529969a00c9bedb86f459d4f0c4a2a9f0b387f7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-organization-id-not-domain.json",
+      "media_type": "application/json",
+      "sha256": "d9f3920d2245c40d4d748627317fc6bd720756e436a09e4a493ffc59b39d5fb2",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-person-issuer-missing.json",
+      "media_type": "application/json",
+      "sha256": "8859f0998e002f5171bfba702170d780451e585e93912b17451ad2dbb8dbb8b5",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-poppy-extension-critical.json",
+      "media_type": "application/json",
+      "sha256": "34741814542ddc7d3e1c19a8436907ef45d16768ed0a68084683a8a6ff02e249",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-poppy-extension-unknown-member.json",
+      "media_type": "application/json",
+      "sha256": "f08d76dc561cdbc65465ad1989563602dfd5b9f5a9200b18b4bdc1328a79d4c3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-profile-before-object-rules.json",
+      "media_type": "application/json",
+      "sha256": "4e3a807f6b5b667b2b391b1c284b7f307f9b2b540d0f7176c0ee9c406385b9f0",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-profile-prefix-label.json",
+      "media_type": "application/json",
+      "sha256": "494266255cd916b2d88448a82a1925d1101ec196d2c6043fa6daf346344ae312",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-revision-author-missing.json",
+      "media_type": "application/json",
+      "sha256": "ca1f6b461dbe9f7a37d2ae0c544b4ee58479cdfd4583c0bff76ad903eac1482c",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-revision-author.json",
+      "media_type": "application/json",
+      "sha256": "5aa721930191e7d0f6abf6ff21abe1984e9645206d050809dae9db21bbfa2b97",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-revision-too-large.json",
+      "media_type": "application/json",
+      "sha256": "6bdfd9f9e1931b093cbd845464a15df99a6d143bd737ea000351127bc2a3ad7a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-revision-zero.json",
+      "media_type": "application/json",
+      "sha256": "5f69e2cc71d1f632a2fdce63e53200fab6d8f7e3af330701ef9405da4e427637",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-rules-reported-together.json",
+      "media_type": "application/json",
+      "sha256": "ae3d7c678f923be27dc6c1641093a868480c18db2235e8b9e22ced2d58f90157",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-schema-before-object-rules.json",
+      "media_type": "application/json",
+      "sha256": "f6a13b77874e64c70966fbdfa06356eb4a42b20c3ffc326895899384a33b31c2",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-schema-before-profile.json",
+      "media_type": "application/json",
+      "sha256": "74fc4033908f1822dbe643174ad400c68365799fbc325f797b336bc169cb7a11",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-text-empty.json",
+      "media_type": "application/json",
+      "sha256": "32ad004a928a2511ea57de7879f0c41ff1bec31a17f2c76d75238e1bb6650c15",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-timestamp-calendar.json",
+      "media_type": "application/json",
+      "sha256": "e743cf3465dd78c17d41a8f99da544592e3c8bed905219422fb9defd98f2f358",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-timestamp-lowercase.json",
+      "media_type": "application/json",
+      "sha256": "956bb4c43e78a0b1a2058cd2787b9f8f67104c7cc715f123001f6c0c2f3181e9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-timestamp-no-seconds.json",
+      "media_type": "application/json",
+      "sha256": "5a1a846ad6267bacadd2d1d55227eb01b54594cee70e0ad984749f8b5b2d70ed",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-timestamp-offset.json",
+      "media_type": "application/json",
+      "sha256": "4345a191a29d719909e0141680d1e15545044b64ba833e579224c21fe20a5bb6",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-token-prefix-label.json",
+      "media_type": "application/json",
+      "sha256": "dc6e3c0b4f77dbc96329f5b86281887bf82cea0a62cb64f1ef2541bb476693ec",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-type-unknown.json",
+      "media_type": "application/json",
+      "sha256": "239f82eaf121df30f85502f4cacbbe476f8639f33dfd3c16d4bdb0999d13cf96",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-unknown-member-nested.json",
+      "media_type": "application/json",
+      "sha256": "0a4d24af8075787c03630ca0f6cf974819543135c0b2fbf4246828c96415f396",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-unknown-member.json",
+      "media_type": "application/json",
+      "sha256": "8703a1804b677b25983c1206c71a06966a1bcdd02d44a366e8287d1b5210bb2a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-unknown-profile-core-rules.json",
+      "media_type": "application/json",
+      "sha256": "4939d36ad4dd06545908d7ccb887c5d21f3f752164cedbf0a76bfcb20e6bd932",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-unsupported-version.json",
+      "media_type": "application/json",
+      "sha256": "9f0b50df63b55e1d236a5405d726d6074eabc5523cbb2f08478b8f6748023166",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-uri-bracket-in-path.json",
+      "media_type": "application/json",
+      "sha256": "a595b5e7a87fd9812d8c5228ff66e323e1ad3ada15a04319e53faa4ca7038ec7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-uri-hierarchical-part-empty.json",
+      "media_type": "application/json",
+      "sha256": "423e0e4eacc95601325c65f18763bb70e068010ea0878db9f14c984f807fff67",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-uri-port-not-digits.json",
+      "media_type": "application/json",
+      "sha256": "f8f1298828cba222f1a71b7393c6b3d3091def895ce395093630f61b6b3755f2",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-url-bracket-in-path.json",
+      "media_type": "application/json",
+      "sha256": "dc60bdbb6b6edb66c763671989219c8b75c38ab009ba92be5ec24b6b8724b7dc",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-url-host-percent-encoded.json",
+      "media_type": "application/json",
+      "sha256": "a82c33b75fcd78e4c913fd3a755c2b1e56fa9876b986045c4cd27f2a1180340a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-url-non-ascii.json",
+      "media_type": "application/json",
+      "sha256": "343d623efecc375e79464e2ccd4711fc97731b48482934be1ad5c53a86d5b4fe",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-url-port-empty.json",
+      "media_type": "application/json",
+      "sha256": "c2818a9e823ca6f7cd7322f46824758563d16ad84a00fddc735d2f1b7e5ab027",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-url-port-not-digits.json",
+      "media_type": "application/json",
+      "sha256": "aa21605dd8a48ed85a96814f16fe0747f85852d69b35e797c4694e165058c4f6",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-version-missing.json",
+      "media_type": "application/json",
+      "sha256": "fcfb3ba3770d470848c38ea5cc3831154ce61e214b94548727719cb2a9194dc0",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/object-version-not-string.json",
+      "media_type": "application/json",
+      "sha256": "946ec9d1fa1cee1784bf0d705e0990d129b84a72eb7c032f79bbed6514db8671",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-artifact-id-repeated.json",
+      "media_type": "application/json",
+      "sha256": "b5d0dc12be940bdeeaf819cb839fd9fc19de0793b321fb897130d380fd4a7d79",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-attestation-none-with-ref.json",
+      "media_type": "application/json",
+      "sha256": "f2d46e69c9552d644d6a5eaba041819555f9fbeee1789805edecc0b28162c68e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-attestation-ref-missing.json",
+      "media_type": "application/json",
+      "sha256": "37835729a7f07481ec5da186ae0be5216fbea9bd745f8c4cbf3a20c95622f87e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-denial-outcome-not-denied.json",
+      "media_type": "application/json",
+      "sha256": "33ccb4ab563abbdb986a2c15d2928a8a1cd748e670bdb98f254d5a256288d336",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-denial-with-artifact.json",
+      "media_type": "application/json",
+      "sha256": "529435018783359e83f804538ee2d59583f994de1060e77b0453a915ec97d802",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-denial-with-cost.json",
+      "media_type": "application/json",
+      "sha256": "9d714e13f1e6b976ec1ceade5b751ef488966846b35d9c85844b7b2d9356e699",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-denial-with-effect.json",
+      "media_type": "application/json",
+      "sha256": "0d520344a00e75d87c429a6de874605d978a295bc1e7797621735343b330f2e3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-denial-with-finish.json",
+      "media_type": "application/json",
+      "sha256": "5f94b53345a1502f60ecf41d2334a3901a2a55e625210be163ac5dfa6044a7cb",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-denial-with-start.json",
+      "media_type": "application/json",
+      "sha256": "73cc4df6941b6e42cfc7ecdd672dff2377f5c1cf6942b0237a2f4cff2689c6e9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-denial-without-reason.json",
+      "media_type": "application/json",
+      "sha256": "6b344bee047ce3feb61302c7ee008149a6f452dc655b3270eab4210f4e2232df",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-permit-outcome-denied.json",
+      "media_type": "application/json",
+      "sha256": "952b2fa67f524a2b0be08936b415f79684df7f7b73c00588f89d5546d196fa3f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-permit-with-reason.json",
+      "media_type": "application/json",
+      "sha256": "6f31645c1f4894f0024c776012f44e284856f3420cac40797f223a1665784ea3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-permit-without-authority.json",
+      "media_type": "application/json",
+      "sha256": "ba3a39fde871c1795e43a9d85fe7209a1901a306a11896a90c823e5191dc4661",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-permit-without-start.json",
+      "media_type": "application/json",
+      "sha256": "82ddf3c16ea7ff0a63c52e0548a6d35ab5a8f947e8c5aae5c1c15a511e471083",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-profile-action-namespace.json",
+      "media_type": "application/json",
+      "sha256": "42cef82f51d0199640b41fe1cb987652f01dda042c7ea8854b63c2e990d315b9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-profile-artifact-kind.json",
+      "media_type": "application/json",
+      "sha256": "4b02bf368e18dfc4de4c29c61b8f13da3bbb90041e6020bfaa6e9ac7cd9cbae3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-profile-commit-digest.json",
+      "media_type": "application/json",
+      "sha256": "508e785ece650ed5b782708bb5810786c5e1d0ef7cb21f82427161fd070522c8",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-replay-with-effect.json",
+      "media_type": "application/json",
+      "sha256": "d41ff5e983a68217bce005f204f4dcbb27d80723fc08c6205bb2f66e920a1ef9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-time-decision-before-request.json",
+      "media_type": "application/json",
+      "sha256": "d4b8f8131092caaecd78823a78a25c8a9aece3189802ca338964e8cb9b80c6cc",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-time-finish-before-start.json",
+      "media_type": "application/json",
+      "sha256": "0daddac67733ad1e0d9ce1fb987ae4567656a3b9a1d8ff82bd5f095946a28bf3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-time-leap-second.json",
+      "media_type": "application/json",
+      "sha256": "cebec60d34aeb81f56347bd1857376ca7caff6bb97dc30317e3e083f4f429191",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-time-start-before-decision.json",
+      "media_type": "application/json",
+      "sha256": "b24d91ffbba92cd30a84b1d8ad0b3c4d43258d385db5fa844d8a9bfcf6fefe63",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-traceparent-shape.json",
+      "media_type": "application/json",
+      "sha256": "c51f53cd4995e5f9f286d802dda2b4b2e4f0c0d6edba0227eb959947e2e19398",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-unknown-finished.json",
+      "media_type": "application/json",
+      "sha256": "15bef03367e381a0df9e700c15292b52a4d753cead0ebabb20f4652caca0c798",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-unknown-with-artifact.json",
+      "media_type": "application/json",
+      "sha256": "a35a4c69f6b667371189825a0b09caffbdecada7a5ee2c1dfadd8d83a1fe446a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/receipt-unknown-with-effect.json",
+      "media_type": "application/json",
+      "sha256": "293d5a25992f69c21b2be1130729aac5c035341d7c44d3a41d3e9172405a8abc",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/revocation-status-active-with-time.json",
+      "media_type": "application/json",
+      "sha256": "162a0b81d4f6ccbe870f81d18dfc271ee3889734cb33a707ec076e93d94d9a1b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/revocation-status-other-binding.json",
+      "media_type": "application/json",
+      "sha256": "9efe26486c9fd1655aa682e391d4393fc6cb45199eae825ad4001db6cb9dc848",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/revocation-status-revoked-without-time.json",
+      "media_type": "application/json",
+      "sha256": "f4497df073ea289a8a3c4b70792f9ccbe139795a41b29e6a0acf4e6b276f897f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/revocation-status-too-old.json",
+      "media_type": "application/json",
+      "sha256": "241989936b27e468b86a899bb1437b604e3dd9ff973e1c536d2e4aa2c765114d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/revocation-status-unknown-member.json",
+      "media_type": "application/json",
+      "sha256": "b1f5f760574ef515301638f1398e41721338a36993f134e390979d14f89538a7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/revocation-status-unsupported-version.json",
+      "media_type": "application/json",
+      "sha256": "7c2f447299687f5befde7573363fa93651dff6e4bd94a5c0f82ffa018ff61933",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/invalid/revocation-status-without-valid-until.json",
+      "media_type": "application/json",
+      "sha256": "eeacb707d9d3b81296e2f6156e6aff8196ed79f38b50b33da76b5956e7af2559",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/authority-binding-poppy.json",
+      "media_type": "application/json",
+      "sha256": "81208e921ff75b3c0b67f965d6b1adb333fc253e4a00e19fa1c8f6d12e088c63",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/authority-binding.json",
+      "media_type": "application/json",
+      "sha256": "4706f9a9b2721efb98ab3aab8cbf3120c9f6e32f81f5e5558b3268b98ad7f41a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-accepted-after-revision.json",
+      "media_type": "application/json",
+      "sha256": "960120e86891c96d8ebdee3da219f4f1aee1bc7205d9b26108c60382fa2cb9f5",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-assured.json",
+      "media_type": "application/json",
+      "sha256": "91914e00a8ee490258a2628d9eee2529282f93cc1f444d0977ef7e813909cb97",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-brand-approvals.json",
+      "media_type": "application/json",
+      "sha256": "674bb19fe492318d34991210483cc224cfde0a9232e7eb9ced6dfd0db038d917",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-cancelled.json",
+      "media_type": "application/json",
+      "sha256": "4a4a6836c6f7e8233baf330075a6cf3565670109ee8375a4a053abe4e72ef8ba",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-candidates.json",
+      "media_type": "application/json",
+      "sha256": "a50e3c1efe81728c0eef5070c674b7e86b950afd6ce997af1183be654751ee17",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-contract-and-evaluation.json",
+      "media_type": "application/json",
+      "sha256": "23b69db7711092c31db7821264f9df194c40a415ffdc0cdd0755da721c6aab12",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-delegated-acceptance.json",
+      "media_type": "application/json",
+      "sha256": "746467ece09c23bb183fb1ecfef141577e4bc0ae830aa4f84c37bf18641735af",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-exact-decimal-sums.json",
+      "media_type": "application/json",
+      "sha256": "16ae44171ab5bb771e7dc03b50a871ed4d59720443a33685675cc4d894f4c17f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-exact-operation.json",
+      "media_type": "application/json",
+      "sha256": "d5fa72c7737377251e15d2c68f2c91f23e5e4ef9b488144ce0b85ea015a345cb",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-impact-recorded-later.json",
+      "media_type": "application/json",
+      "sha256": "0a9c89b4d39ab44c60c929a5c6192b809bc52b56e13af94a71eaddc8c2f8a0c0",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-inclusive-instants.json",
+      "media_type": "application/json",
+      "sha256": "67bb55cdcf1bcc2d747e266205e504c10cbb5dc5cfd40df3166a7c203810b10e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-limits-start-anew.json",
+      "media_type": "application/json",
+      "sha256": "56e5db97e7f9a842a4eb5e269da80ce83e0763cd2636c8de9a302ffe661ffb3d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-owner-approves-own-contract.json",
+      "media_type": "application/json",
+      "sha256": "b515d0830587c207857b7e18c1b3726cce8037447cdd3b8e7491506243d75dd3",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-poppy-approval-kept.json",
+      "media_type": "application/json",
+      "sha256": "8e83d97813146bf000593db2651143c95d6a3067b1a0cf9f5823f27289418063",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-refusals-and-replays.json",
+      "media_type": "application/json",
+      "sha256": "e243fbed3247820e2430c883d484ee0826081bbe5b2d5158db8632112cb95e46",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-replay-after-grant-dropped.json",
+      "media_type": "application/json",
+      "sha256": "a08d45fdc9ca1f0b3fc2f9dc7cf7847d20ec0a4b7a85fc97638e3433af1a2f70",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-ties-in-chain-order.json",
+      "media_type": "application/json",
+      "sha256": "41e3634debb3d06a76553c319ba040f717c86d068177ca5a3ea2ab51cc07e38a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-tolerated-variations.json",
+      "media_type": "application/json",
+      "sha256": "9a66a5cb23ba05ceabcdf17a3aa7fcce86db75d50bfb62e265be5e260f3a40de",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-unknown-outcome-settled.json",
+      "media_type": "application/json",
+      "sha256": "63ae76bdc2db14b4736d30a638fc1b854ebebc91cc1b1c86d6f2fbd6a3b7222c",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/bundle-work-across-revisions.json",
+      "media_type": "application/json",
+      "sha256": "5e2dceb6c54034300e539f2a36b36d9bcf9a1132121b224e73217ff2017b6125",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/context-manifest.json",
+      "media_type": "application/json",
+      "sha256": "7c80b5736fe801338f2cb8a31b3acb1e4e16a6ac1499726ec3940aa04d0c3832",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/discovery-harborpine-capitals.json",
+      "media_type": "application/json",
+      "sha256": "6fc6831221649121817fc9a72e54599679c09373d20ee09aaa3eb9e943beba1b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/discovery-harborpine.json",
+      "media_type": "application/json",
+      "sha256": "6fc6831221649121817fc9a72e54599679c09373d20ee09aaa3eb9e943beba1b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/discovery-spec-site.json",
+      "media_type": "application/json",
+      "sha256": "aa14142c9ed2ae76d8c3a1ab687573a99564bfcac36426efea883fcdbb7d2b5c",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/envelope.json",
+      "media_type": "application/json",
+      "sha256": "17dbf75337963bf5eed5c32ab0dead27bba9354249d7715b70ad6d07b2dc89e9",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/evaluation-result-accepted.json",
+      "media_type": "application/json",
+      "sha256": "dcd4b87c89b820faad641d76b0ba35e4582e70e104185b03e87ee06bfbbebe04",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/evaluation-result.json",
+      "media_type": "application/json",
+      "sha256": "9e7d96dd58971535bdf69b8fb3e4b2e31b57c218a3ecf143acc402eb017e4a99",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/execution-receipt-denied.json",
+      "media_type": "application/json",
+      "sha256": "66bd544c2f148326a4279ad6941add982e632e7d596395a2d03c5bdf882386ae",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/execution-receipt.json",
+      "media_type": "application/json",
+      "sha256": "af7527513cf797b540c3a1dff67e7f5a8929de72c7440c2393f84c956727f87f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/index.json",
+      "media_type": "application/json",
+      "sha256": "202776aff612973aa1713840e21f177c821fa5e63d5914fcd347b44321c5d609",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/revocation-status-revoked.json",
+      "media_type": "application/json",
+      "sha256": "8892a2e69a634a558f0ce4cd37105c0518c9be1cf43b869e5a94167ce6774d39",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/revocation-status.json",
+      "media_type": "application/json",
+      "sha256": "afd1c7b06c21dc97cdf9f0cc3d0380376873e29278ec829b8a937b267e7fa52d",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/work-contract-leap-second.json",
+      "media_type": "application/json",
+      "sha256": "b08e8a0ed4787e2afd193947fc44eded68f3831998d70b6e09fe288d7057aec7",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/work-contract-poppy.json",
+      "media_type": "application/json",
+      "sha256": "8c90d5ced6786f039270ab2a19c30d4e4cc8338bc4dbf594c0762edfd32dd307",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/valid/work-contract.json",
+      "media_type": "application/json",
+      "sha256": "6812095e6a2177981710d5f5c2186a700531cd58e4c7c2330bbdf949230d97d2",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/vectors/canonicalization.json",
+      "media_type": "application/json",
+      "sha256": "f4f0f093b9e8ad072362ea31f3f732b5720dfee3d3d2e74948578b6196cb552f",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/vectors/digests.json",
+      "media_type": "application/json",
+      "sha256": "fbd319b798604426684c9c78c712bab08c1361f8a99bc4145029abc744a58cdb",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/fixtures/vectors/signatures.json",
+      "media_type": "application/json",
+      "sha256": "5be1fd4ad6b61af9d5824be863fbc5b414f08623dd7d56a9b4df8850d36de002",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/invariants.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "945196f70d883a8b3a35d774434cd351a7f4b0b41959debf22aa6d127ada4059",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/lifecycle.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "a1427eef9fb2039777d931c7a86869ff93de643533a30dbdc5b5456dbbcf2fdb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/non-goals-and-open-questions.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "a655a25c6a4c1c07367714247c855bfafc91ed7298494312bb2b14e98b46e103",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/overview.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "467215f48d812985e1b5387909602a2cbcd82feec0947f75af19b60de0e59508",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/references.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "b8427120b4d657708246265cba7e42906b4c04088171fe8a03473375f21963c9",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/relationships-and-mappings.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "5f280c882cca23ba28bc446124902999d4f1e9b5de5880be26ac0bf32254e680",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/schemas/authority-binding.schema.json",
+      "media_type": "application/schema+json",
+      "sha256": "ad8ebaca9d890e4d30be81bcefb6a28ee5d370952d868699b52a2f972390eec0",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/schemas/common.schema.json",
+      "media_type": "application/schema+json",
+      "sha256": "2cb1c69860eaabc44eff7278c4869efb2e7207cd4f793d783584457fb9901072",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/schemas/context-manifest.schema.json",
+      "media_type": "application/schema+json",
+      "sha256": "13aa6b288d4e7547eb0573e1d572c3a15aed2aa5d019a86f1cc2f7b33555899b",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/schemas/discovery.schema.json",
+      "media_type": "application/schema+json",
+      "sha256": "4c94252098bc39f11a472d4e9b8269c6e4964ba054274ba5a7003be143deb890",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/schemas/envelope.schema.json",
+      "media_type": "application/schema+json",
+      "sha256": "37c3201667e3bdd325f845f1c0ff6488366d2d843b28c3d67ff3fe9028d2ad3a",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/schemas/error.schema.json",
+      "media_type": "application/schema+json",
+      "sha256": "9f035bfc9f575b2003744c75e64da116dcbcb82397d50c5c5a4ec955f3b29b80",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/schemas/evaluation-result.schema.json",
+      "media_type": "application/schema+json",
+      "sha256": "2b363333d70a942df12c5c852d9d679d1bc2173fbdee151bfdba01402cea2b86",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/schemas/execution-receipt.schema.json",
+      "media_type": "application/schema+json",
+      "sha256": "a24b573e626fcad6a2cfa86273e8378a2dc67b4b8a8510efb51277fa13d07060",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/schemas/profiles/software-delivery-0.2.schema.json",
+      "media_type": "application/schema+json",
+      "sha256": "c751b32bc6d6c448b624e2bf2b74eecf6335b938028dbf3254cf3076bfa5feb4",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/schemas/revocation-status.schema.json",
+      "media_type": "application/schema+json",
+      "sha256": "5ea4014c8df33d1a8a8c128598e0e972a860fad21e24b4d632f1bb376e351c90",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/schemas/statement.schema.json",
+      "media_type": "application/schema+json",
+      "sha256": "7a3dd333b1cadaf56065e1dbe82638d2178bfa176590e5ad8d447d478837956e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/schemas/work-contract.schema.json",
+      "media_type": "application/schema+json",
+      "sha256": "855e4ed1d5edc0cd2f5adcd367f9ce94bf87d6826c03407be1e60423b21d9679",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "/spec/v0.2/security.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "3d816848d5707357042b75d1104cdcd993e60930c71d05538518b72d7f0fab4a",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/software-delivery-profile.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "649487c111508b4702227299dfebf0eec03fc5f6c4ec8f1cf30cf9b661d3105e",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "/spec/v0.2/work-contract.md",
+      "media_type": "text/markdown; charset=utf-8",
+      "sha256": "e0278024d96ffaea3111e48f958dd20e04636eaab0c64e9d1c6569604602722f",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

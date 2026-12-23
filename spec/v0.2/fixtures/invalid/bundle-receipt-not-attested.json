@@ -1,0 +1,34 @@
+{
+  "description": "At Assured, the last receipt of the chain is attested; an earlier attestation does not stand in for it.",
+  "section": "9.16",
+  "validate": "bundle",
+  "base": "bundle-assured.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/7/integrity/attestation",
+      "value": {
+        "kind": "jws",
+        "ref": "https://attest.harborpine.example/receipts/rcpt_pull_request.jws"
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/8/integrity/attestation",
+      "value": {
+        "kind": "none"
+      }
+    }
+  ],
+  "reseal": "receipts",
+  "options": {
+    "now": "2026-10-20T00:00:00Z",
+    "level": "assured"
+  },
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/8/integrity/attestation/kind"
+    }
+  ]
+}

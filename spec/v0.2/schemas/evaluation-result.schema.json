@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://businessagentprotocol.org/spec/v0.2/schemas/evaluation-result.schema.json",
+  "title": "Evaluation result",
+  "description": "Criterion-by-criterion evidence for a contract revision, kept apart from whether execution finished and from whether the accountable owner accepted the outcome. A passing test suite is not evidence of customer value. Acceptance is recorded as a new revision.",
+  "type": "object",
+  "allOf": [
+    { "$ref": "common.schema.json#/$defs/object_base" },
+    { "$ref": "common.schema.json#/$defs/revisable" }
+  ],
+  "required": [
+    "contract",
+    "receipts",
+    "evaluator",
+    "execution",
+    "criteria",
+    "technical_result",
+    "acceptance",
+    "business_impact"
+  ],
+  "$comment": "Every shared member is listed here, as true where this schema does not narrow it, because additionalProperties sees only this list; the shared schemas still apply through allOf.",
+  "properties": {
+    "protocol_version": true,
+    "type": { "const": "evaluation_result" },
+    "id": { "$ref": "common.schema.json#/$defs/evaluation_result_id" },
+    "revision": true,
+    "revision_author": true,
+    "change_summary": true,
+    "created_at": true,
+    "scope": true,
+    "profile": true,
+    "extensions": true,
+    "contract": { "$ref": "common.schema.json#/$defs/contract_ref" },
+    "receipts": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/receipt_ref" } },
+    "action_records": {
+      "description": "Actions recorded in another format, each with the outcome the evaluator read from it.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["record", "outcome"],
+        "properties": {
+          "record": { "$ref": "common.schema.json#/$defs/external_record" },
+          "outcome": { "enum": ["succeeded", "failed", "denied", "cancelled", "unknown"] },
+          "finished_at": { "$ref": "common.schema.json#/$defs/timestamp" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "subject": {
+      "description": "The artifacts that were judged.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["kind", "ref", "digest"],
+        "properties": {
+          "kind": { "$ref": "common.schema.json#/$defs/token" },
+          "ref": { "$ref": "common.schema.json#/$defs/uri" },
+          "digest": { "$ref": "common.schema.json#/$defs/artifact_digest" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "evaluator": {
+      "type": "object",
+      "required": ["principal", "name", "version"],
+      "properties": {
+        "principal": { "$ref": "common.schema.json#/$defs/principal" },
+        "name": { "$ref": "common.schema.json#/$defs/text" },
+        "version": { "$ref": "common.schema.json#/$defs/text" }
+      },
+      "additionalProperties": false
+    },
+    "execution": {
+      "type": "object",
+      "required": ["status"],
+      "properties": { "status": { "enum": ["complete", "partial", "incomplete"] } },
+      "additionalProperties": false
+    },
+    "criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["criterion_id", "result", "method", "evidence"],
+        "properties": {
+          "criterion_id": { "$ref": "common.schema.json#/$defs/criterion_id" },
+          "result": { "enum": ["pass", "fail", "unknown"] },
+          "method": {
+            "enum": ["automated_check", "model_assessment", "human_judgment", "measurement_window"]
+          },
+          "judged_by": {
+            "description": "Who judged this criterion, when it was not the evaluator.",
+            "$ref": "common.schema.json#/$defs/principal"
+          },
+          "model": {
+            "description": "The pinned version of the model that judged, never an alias that can move.",
+            "$ref": "common.schema.json#/$defs/text"
+          },
+          "evidence": { "type": "array", "items": { "$ref": "#/$defs/evidence" } },
+          "limitations": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/text" } }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": { "required": ["result"], "properties": { "result": { "const": "unknown" } } },
+            "then": {
+              "required": ["limitations"],
+              "properties": { "limitations": { "minItems": 1 } }
+            }
+          },
+          {
+            "if": {
+              "required": ["method"],
+              "properties": { "method": { "const": "human_judgment" } }
+            },
+            "then": {
+              "properties": { "judged_by": { "properties": { "kind": { "const": "person" } } } },
+              "if": {
+                "required": ["result"],
+                "properties": { "result": { "enum": ["pass", "fail"] } }
+              },
+              "then": { "required": ["judged_by"] }
+            }
+          },
+          {
+            "if": {
+              "required": ["method"],
+              "properties": { "method": { "const": "model_assessment" } }
+            },
+            "then": {
+              "properties": {
+                "judged_by": { "properties": { "kind": { "enum": ["agent", "service"] } } }
+              },
+              "if": {
+                "required": ["result"],
+                "properties": { "result": { "enum": ["pass", "fail"] } }
+              },
+              "then": { "required": ["judged_by", "model"] }
+            },
+            "else": { "properties": { "model": false } }
+          }
+        ]
+      }
+    },
+    "technical_result": {
+      "description": "Derived: fail if any required criterion fails, pass only if every required criterion passes, unknown otherwise.",
+      "enum": ["pass", "fail", "unknown"]
+    },
+    "acceptance": {
+      "type": "object",
+      "required": ["decision"],
+      "properties": {
+        "decision": { "enum": ["pending", "accepted", "rejected"] },
+        "by": {
+          "description": "The owner, an acceptor the contract names, or an agent the owner delegated through an approved acceptance.decide grant.",
+          "$ref": "common.schema.json#/$defs/principal"
+        },
+        "at": { "$ref": "common.schema.json#/$defs/timestamp" },
+        "scope": { "$ref": "common.schema.json#/$defs/token" },
+        "notes": { "$ref": "common.schema.json#/$defs/text" }
+      },
+      "additionalProperties": false,
+      "if": { "required": ["decision"], "properties": { "decision": { "const": "pending" } } },
+      "then": { "properties": { "by": false, "at": false } },
+      "else": { "required": ["by", "at"] }
+    },
+    "business_impact": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": { "enum": ["unknown", "measuring", "measured"] },
+        "window": {
+          "type": "object",
+          "minProperties": 1,
+          "properties": {
+            "starts_at": { "$ref": "common.schema.json#/$defs/timestamp" },
+            "window_seconds": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 }
+          },
+          "additionalProperties": false
+        },
+        "notes": { "$ref": "common.schema.json#/$defs/text" }
+      },
+      "additionalProperties": false
+    },
+    "limitations": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/text" } }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": ["kind", "ref", "digest", "summary"],
+      "properties": {
+        "kind": { "$ref": "common.schema.json#/$defs/token" },
+        "ref": { "$ref": "common.schema.json#/$defs/text" },
+        "digest": { "$ref": "common.schema.json#/$defs/artifact_digest" },
+        "summary": { "$ref": "common.schema.json#/$defs/text" },
+        "counts": {
+          "type": "object",
+          "required": ["passed", "failed"],
+          "properties": {
+            "passed": { "type": "integer", "minimum": 0, "maximum": 9007199254740991 },
+            "failed": { "type": "integer", "minimum": 0, "maximum": 9007199254740991 },
+            "skipped": { "type": "integer", "minimum": 0, "maximum": 9007199254740991 }
+          },
+          "additionalProperties": false
+        },
+        "measurements": {
+          "description": "Quantities the evidence reports. A value a fixture or a simulation states, rather than one measured, is marked illustrative.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["name", "value", "unit"],
+            "properties": {
+              "name": { "$ref": "common.schema.json#/$defs/token" },
+              "value": {
+                "type": "integer",
+                "minimum": -9007199254740991,
+                "maximum": 9007199254740991
+              },
+              "unit": { "$ref": "common.schema.json#/$defs/token" },
+              "illustrative": { "const": true }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

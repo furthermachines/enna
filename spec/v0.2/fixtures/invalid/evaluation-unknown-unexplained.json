@@ -1,0 +1,18 @@
+{
+  "description": "An unknown result says why it is unknown.",
+  "section": "7.2",
+  "validate": "object",
+  "base": "evaluation-result.json",
+  "patch": [
+    {
+      "op": "remove",
+      "path": "/criteria/4/limitations"
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/criteria/4/limitations"
+    }
+  ]
+}

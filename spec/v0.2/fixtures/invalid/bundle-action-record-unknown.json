@@ -1,0 +1,26 @@
+{
+  "description": "The owner accepts while the outcome of an action in another format is unknown.",
+  "section": "9.13",
+  "validate": "bundle",
+  "base": "bundle-contract-and-evaluation.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/2/action_records/1/outcome",
+      "value": "unknown"
+    },
+    {
+      "op": "remove",
+      "path": "/2/action_records/1/finished_at"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "acceptance_premature",
+      "path": "/2/acceptance"
+    }
+  ]
+}

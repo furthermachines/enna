@@ -1,0 +1,18 @@
+{
+  "description": "A binding names its author from the first revision.",
+  "section": "5.1",
+  "validate": "object",
+  "base": "authority-binding.json",
+  "patch": [
+    {
+      "op": "remove",
+      "path": "/revision_author"
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/revision_author"
+    }
+  ]
+}

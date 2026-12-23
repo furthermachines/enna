@@ -1,0 +1,22 @@
+{
+  "description": "The record an evaluation points to has changed since.",
+  "section": "9.2",
+  "validate": "bundle",
+  "base": "bundle-contract-and-evaluation.json",
+  "options": {
+    "now": "2026-10-20T00:00:00Z",
+    "contents": {
+      "https://jobs.harborpine.example/runs/4711/log.json": "{\"job\":\"invoice-export\",\"run\":4711,\"status\":\"failed\"}\n"
+    }
+  },
+  "expected": [
+    {
+      "code": "digest_mismatch",
+      "path": "/1/action_records/0/record/digest"
+    },
+    {
+      "code": "digest_mismatch",
+      "path": "/2/action_records/0/record/digest"
+    }
+  ]
+}

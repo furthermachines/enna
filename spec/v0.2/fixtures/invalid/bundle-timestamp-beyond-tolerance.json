@@ -1,0 +1,16 @@
+{
+  "description": "The contract revision is 61 seconds ahead of a clock that allows 60.",
+  "section": "9.15",
+  "validate": "bundle",
+  "base": "bundle-cancelled.json",
+  "options": {
+    "now": "2026-10-13T11:00:59Z",
+    "toleranceSeconds": 60
+  },
+  "expected": [
+    {
+      "code": "timestamp_in_future",
+      "path": "/6/created_at"
+    }
+  ]
+}

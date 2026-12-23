@@ -1,0 +1,39 @@
+{
+  "description": "A threshold in another currency is reported at Controlled whoever approved the binding, and whether or not anything ran under it.",
+  "section": "9.6",
+  "validate": "bundle",
+  "base": "bundle-exact-operation.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/1/policy",
+      "value": {
+        "policy_id": "harborpine-closures",
+        "policy_version": "1",
+        "sod_threshold": {
+          "currency": "EUR",
+          "amount": "10.00"
+        }
+      }
+    },
+    {
+      "op": "remove",
+      "path": "/2"
+    }
+  ],
+  "reseal": "all",
+  "options": {
+    "now": "2026-10-20T00:00:00Z",
+    "level": "controlled",
+    "sodThreshold": {
+      "currency": "USD",
+      "amount": "100.00"
+    }
+  },
+  "expected": [
+    {
+      "code": "currency_mismatch",
+      "path": "/1/policy/sod_threshold"
+    }
+  ]
+}

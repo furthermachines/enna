@@ -1,0 +1,32 @@
+{
+  "description": "The only evaluation was rejected, which ended the contract. Another is then issued, and accepted.",
+  "section": "9.17",
+  "validate": "bundle",
+  "base": "bundle-candidates.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/3/created_at",
+      "value": "2026-10-19T14:00:00Z"
+    },
+    {
+      "op": "replace",
+      "path": "/4/created_at",
+      "value": "2026-10-19T14:31:00Z"
+    },
+    {
+      "op": "replace",
+      "path": "/4/acceptance/at",
+      "value": "2026-10-19T14:30:00Z"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "illegal_transition",
+      "path": "/3/created_at"
+    }
+  ]
+}

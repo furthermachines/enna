@@ -1,0 +1,26 @@
+{
+  "description": "A receipt was relinked to fork the chain.",
+  "section": "9.14",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/8/integrity/previous_digest",
+      "value": "sha256:868431f4fcb4c8d0a9f667a98fe78b55beaef6608ac80a665cd8cbc99c07a344"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "digest_mismatch",
+      "path": "/8/integrity/digest"
+    },
+    {
+      "code": "chain_broken",
+      "path": "/8/integrity/previous_digest"
+    }
+  ]
+}

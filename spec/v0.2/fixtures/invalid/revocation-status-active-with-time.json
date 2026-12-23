@@ -1,0 +1,23 @@
+{
+  "description": "An active binding has no revocation.",
+  "section": "5.5",
+  "validate": "revocation_status",
+  "base": "revocation-status.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/revoked_at",
+      "value": "2026-10-18T16:00:00Z"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z",
+    "binding": "auth_coding_agent"
+  },
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/revoked_at"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "description": "The first contract revision spent in dollars and the second limits euros, so no total exists.",
+  "section": "9.9",
+  "validate": "bundle",
+  "base": "bundle-work-across-revisions.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/9/limits/cost/currency",
+      "value": "EUR"
+    },
+    {
+      "op": "replace",
+      "path": "/11/grants/4/limits/cost/currency",
+      "value": "EUR"
+    },
+    {
+      "op": "replace",
+      "path": "/11/grants/5/limits/cost/currency",
+      "value": "EUR"
+    },
+    {
+      "op": "replace",
+      "path": "/12/cost/currency",
+      "value": "EUR"
+    }
+  ],
+  "reseal": "all",
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "currency_mismatch",
+      "path": "/12/cost"
+    }
+  ]
+}

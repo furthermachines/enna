@@ -1,0 +1,19 @@
+{
+  "description": "A subject names at least one artifact.",
+  "section": "7.8",
+  "validate": "object",
+  "base": "evaluation-result.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/subject",
+      "value": []
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/subject"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "description": "The owner denied; the binding was then issued again, the same but for the denial, and later effects cite that revision. The denial still stands.",
+  "section": "9.7",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/2/approvals/-",
+      "value": {
+        "id": "apr_dana_denies",
+        "approver": {
+          "kind": "person",
+          "id": "dana.whitfield",
+          "issuer": "https://id.harborpine.example",
+          "display": "Dana Whitfield"
+        },
+        "approver_role": "head_of_product",
+        "decision": "denied",
+        "decided_at": "2026-10-13T11:10:00Z",
+        "expires_at": "2026-10-19T10:15:00Z",
+        "covers": {
+          "contract": {
+            "id": "wc_brand_approvals",
+            "revision": 1
+          },
+          "binding_digest": "sha256:a32a284598e5fcbf294c32ac86c89b576bd8f1edc80cbaa4367b7c0785d67771"
+        },
+        "method": "interactive",
+        "assurance": "asserted"
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/7/authority/revision",
+      "value": 2
+    },
+    {
+      "op": "replace",
+      "path": "/8/authority/revision",
+      "value": 2
+    },
+    {
+      "op": "add",
+      "path": "/-",
+      "value": {
+        "protocol_version": "0.2",
+        "type": "authority_binding",
+        "id": "auth_coding_agent",
+        "revision": 2,
+        "revision_author": {
+          "kind": "person",
+          "id": "dana.whitfield",
+          "issuer": "https://id.harborpine.example",
+          "display": "Dana Whitfield"
+        },
+        "created_at": "2026-10-13T11:12:00Z",
+        "scope": {
+          "organization": "harborpine.example",
+          "workspace": "internal",
+          "project": "brand-approvals"
+        },
+        "profile": "software-delivery/0.2",
+        "contract": {
+          "id": "wc_brand_approvals",
+          "revision": 1
+        },
+        "grantor": {
+          "organization": "harborpine.example",
+          "person": {
+            "kind": "person",
+            "id": "dana.whitfield",
+            "issuer": "https://id.harborpine.example",
+            "display": "Dana Whitfield"
+          }
+        },
+        "grantee": {
+          "kind": "agent",
+          "id": "https://agents.harborpine.example/coding",
+          "display": "Coding agent"
+        },
+        "grants": [
+          {
+            "action": "harborpine.example/workspace_comments.read",
+            "resource": {
+              "type": "workspace_comments",
+              "scope": {
+                "organization": "harborpine.example",
+                "workspace": "aster-foods"
+              }
+            },
+            "limits": {
+              "count": 50
+            }
+          },
+          {
+            "action": "repo.branch.create",
+            "resource": {
+              "type": "repository",
+              "id": "harborpine/collab-app",
+              "scope": {
+                "organization": "harborpine.example",
+                "workspace": "internal",
+                "project": "brand-approvals"
+              }
+            },
+            "limits": {
+              "count": 1
+            }
+          },
+          {
+            "action": "repo.commit",
+            "resource": {
+              "type": "repository",
+              "id": "harborpine/collab-app",
+              "scope": {
+                "organization": "harborpine.example",
+                "workspace": "internal",
+                "project": "brand-approvals"
+              }
+            },
+            "limits": {
+              "count": 20
+            }
+          },
+          {
+            "action": "repo.pull_request.open",
+            "resource": {
+              "type": "repository",
+              "id": "harborpine/collab-app",
+              "scope": {
+                "organization": "harborpine.example",
+                "workspace": "internal",
+                "project": "brand-approvals"
+              }
+            },
+            "limits": {
+              "count": 1
+            }
+          },
+          {
+            "action": "ci.run",
+            "resource": {
+              "type": "pipeline",
+              "id": "collab-app-ci",
+              "scope": {
+                "organization": "harborpine.example",
+                "workspace": "internal",
+                "project": "brand-approvals"
+              }
+            },
+            "limits": {
+              "cost": {
+                "currency": "USD",
+                "amount": "150.00"
+              },
+              "count": 10
+            }
+          },
+          {
+            "action": "preview.deploy",
+            "resource": {
+              "type": "preview_environment",
+              "scope": {
+                "organization": "harborpine.example",
+                "workspace": "internal",
+                "project": "brand-approvals"
+              }
+            },
+            "limits": {
+              "cost": {
+                "currency": "USD",
+                "amount": "100.00"
+              },
+              "count": 3
+            }
+          }
+        ],
+        "approvals": [
+          {
+            "id": "apr_priya_brand_approvals",
+            "approver": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example",
+              "display": "Priya Raman"
+            },
+            "approver_role": "product_manager",
+            "decision": "approved",
+            "decided_at": "2026-10-12T10:15:00Z",
+            "expires_at": "2026-10-19T10:15:00Z",
+            "covers": {
+              "contract": {
+                "id": "wc_brand_approvals",
+                "revision": 1
+              },
+              "binding_digest": "sha256:a32a284598e5fcbf294c32ac86c89b576bd8f1edc80cbaa4367b7c0785d67771"
+            },
+            "method": "interactive",
+            "assurance": "asserted"
+          }
+        ],
+        "policy": {
+          "policy_id": "harborpine-agent-work",
+          "policy_version": "1",
+          "decision_ref": "harborpine-decision-2026-10-12-0042"
+        },
+        "valid_from": "2026-10-12T10:15:00Z",
+        "expires_at": "2026-10-26T17:00:00Z",
+        "revocation": {
+          "status_ref": "https://id.harborpine.example/enna/status/auth_coding_agent"
+        },
+        "delegation": {
+          "depth": 0,
+          "max_depth": 1,
+          "subdelegation": "attenuate"
+        },
+        "credential_refs": [
+          {
+            "kind": "oauth_grant",
+            "ref": "vault://harborpine/agents/coding/git"
+          }
+        ],
+        "change_summary": "Issued again."
+      }
+    }
+  ],
+  "reseal": "receipts",
+  "expected": [
+    {
+      "code": "approval_denied",
+      "path": "/7/authority"
+    },
+    {
+      "code": "approval_denied",
+      "path": "/8/authority"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "description": "A pointer to another format is bound by a digest.",
+  "section": "2.17",
+  "validate": "object",
+  "base": "evaluation-result.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/action_records",
+      "value": [
+        {
+          "record": {
+            "format": "https://harborpine.example/formats/job-log/1",
+            "ref": "run 1"
+          },
+          "outcome": "succeeded"
+        }
+      ]
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/action_records/0/record/digest"
+    }
+  ]
+}

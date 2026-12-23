@@ -1,0 +1,113 @@
+{
+  "protocol_version": "0.2",
+  "type": "authority_binding",
+  "id": "auth_support_kestrel",
+  "revision": 1,
+  "revision_author": {
+    "kind": "person",
+    "id": "theo.okafor",
+    "issuer": "https://id.harborpine.example",
+    "display": "Theo Okafor"
+  },
+  "created_at": "2026-10-18T14:31:00Z",
+  "scope": {
+    "organization": "harborpine.example",
+    "workspace": "kestrel-media"
+  },
+  "contract": {
+    "id": "wc_kestrel_access",
+    "revision": 1
+  },
+  "grantor": {
+    "organization": "harborpine.example",
+    "person": {
+      "kind": "person",
+      "id": "theo.okafor",
+      "issuer": "https://id.harborpine.example",
+      "display": "Theo Okafor"
+    }
+  },
+  "grantee": {
+    "kind": "agent",
+    "id": "https://agents.harborpine.example/support",
+    "display": "Support agent"
+  },
+  "grants": [
+    {
+      "action": "harborpine.example/provisioning.retry",
+      "resource": {
+        "type": "workspace",
+        "id": "kestrel-media",
+        "scope": {
+          "organization": "harborpine.example",
+          "workspace": "kestrel-media"
+        }
+      },
+      "limits": {
+        "count": 1
+      }
+    }
+  ],
+  "approvals": [
+    {
+      "id": "apr_kestrel_user",
+      "approver": {
+        "kind": "person",
+        "id": "u_8f3a2c91",
+        "issuer": "https://pa.example/agent"
+      },
+      "approver_role": "requester",
+      "decision": "approved",
+      "decided_at": "2026-10-18T14:30:00Z",
+      "expires_at": "2026-10-20T17:00:00Z",
+      "covers": {
+        "contract": {
+          "id": "wc_kestrel_access",
+          "revision": 1
+        },
+        "binding_digest": "sha256:f53f68cec77791f66d7baef003a33b514c887d4a6e88b650ba8e30224324d58c"
+      },
+      "method": "poppy_approval",
+      "assurance": "asserted",
+      "external": {
+        "operation_id": "op_kestrel_restore",
+        "revision": "1792515600-k3Jd9Qx2mW8v",
+        "approver": "user",
+        "approved_at": "2026-10-18T14:30:00Z"
+      }
+    },
+    {
+      "id": "apr_theo_kestrel",
+      "approver": {
+        "kind": "person",
+        "id": "theo.okafor",
+        "issuer": "https://id.harborpine.example",
+        "display": "Theo Okafor"
+      },
+      "approver_role": "owner",
+      "decision": "approved",
+      "decided_at": "2026-10-18T14:31:00Z",
+      "expires_at": "2026-10-20T17:00:00Z",
+      "covers": {
+        "contract": {
+          "id": "wc_kestrel_access",
+          "revision": 1
+        },
+        "binding_digest": "sha256:f53f68cec77791f66d7baef003a33b514c887d4a6e88b650ba8e30224324d58c"
+      },
+      "method": "interactive",
+      "assurance": "asserted"
+    }
+  ],
+  "valid_from": "2026-10-18T14:30:00Z",
+  "expires_at": "2026-10-20T17:00:00Z",
+  "revocation": {
+    "status_ref": "https://id.harborpine.example/enna/status/auth_support_kestrel"
+  },
+  "credential_refs": [
+    {
+      "kind": "poppy_account",
+      "ref": "acct_kestrel_admin"
+    }
+  ]
+}

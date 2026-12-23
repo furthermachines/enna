@@ -1,0 +1,27 @@
+{
+  "description": "The core poppy extension is defined for work contracts only, and a binding counts every extension it does not support as critical.",
+  "section": "2.12",
+  "validate": "object",
+  "base": "authority-binding.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/extensions",
+      "value": {
+        "poppy": {
+          "version": "1",
+          "operation_id": "op_brand_approvals",
+          "revision": "1792515600-k3Jd9Qx2mW8v",
+          "terms": {},
+          "expires_at": "2026-10-20T17:00:00Z"
+        }
+      }
+    }
+  ],
+  "expected": [
+    {
+      "code": "unsupported_critical_extension",
+      "path": "/extensions/poppy"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "description": "The status document is closed.",
+  "section": "5.5",
+  "validate": "revocation_status",
+  "base": "revocation-status.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/ttl",
+      "value": 90
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z",
+    "binding": "auth_coding_agent"
+  },
+  "expected": [
+    {
+      "code": "unknown_member",
+      "path": "/ttl"
+    }
+  ]
+}

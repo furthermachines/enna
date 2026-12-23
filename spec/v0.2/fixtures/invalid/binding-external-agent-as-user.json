@@ -1,0 +1,19 @@
+{
+  "description": "An approval the agent gave is a standing one, not the person's own.",
+  "section": "5.3",
+  "validate": "object",
+  "base": "authority-binding-poppy.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/approvals/0/external/approver",
+      "value": "agent"
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/approvals/0/method"
+    }
+  ]
+}

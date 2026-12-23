@@ -1,0 +1,23 @@
+{
+  "description": "A model's judgment names the model and who ran it.",
+  "section": "7.2",
+  "validate": "object",
+  "base": "evaluation-result.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/criteria/0/method",
+      "value": "model_assessment"
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/criteria/0/judged_by"
+    },
+    {
+      "code": "schema_violation",
+      "path": "/criteria/0/model"
+    }
+  ]
+}

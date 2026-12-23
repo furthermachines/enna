@@ -1,0 +1,22 @@
+{
+  "description": "A revoked binding says since when.",
+  "section": "5.5",
+  "validate": "revocation_status",
+  "base": "revocation-status-revoked.json",
+  "patch": [
+    {
+      "op": "remove",
+      "path": "/revoked_at"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z",
+    "binding": "auth_coding_agent"
+  },
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/revoked_at"
+    }
+  ]
+}

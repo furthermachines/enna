@@ -1,0 +1,19 @@
+{
+  "description": "An issuer that is an HTTPS URL with no host.",
+  "section": "2.14",
+  "validate": "object",
+  "base": "work-contract.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/owner/issuer",
+      "value": "https:///id"
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/owner/issuer"
+    }
+  ]
+}

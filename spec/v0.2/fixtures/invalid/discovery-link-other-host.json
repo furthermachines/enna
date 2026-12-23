@@ -1,0 +1,51 @@
+{
+  "description": "poppy.json links to an enna.json on another host.",
+  "section": "12.5",
+  "validate": "discovery",
+  "base": "discovery-harborpine.json",
+  "options": {
+    "url": "https://harborpine.example/.well-known/enna.json",
+    "poppy": {
+      "url": "https://harborpine.example/.well-known/poppy.json",
+      "document": {
+        "protocol_version": "1.0",
+        "organization": {
+          "name": "Harbor & Pine",
+          "domain": "harborpine.example"
+        },
+        "auth": {
+          "issuer": "https://id.harborpine.example"
+        },
+        "agent": {
+          "protocols": [
+            {
+              "type": "poppy",
+              "endpoint": "https://harborpine.example/poppy/conversations",
+              "description": "Your workspaces, plan and access"
+            }
+          ]
+        },
+        "extensions": {
+          "operations": [
+            {
+              "version": "3",
+              "endpoint": "https://harborpine.example/poppy/operations"
+            }
+          ],
+          "businessagentprotocol.org/enna": [
+            {
+              "version": "0.2",
+              "url": "https://lumenbeverages.example/.well-known/enna.json"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "expected": [
+    {
+      "code": "reference_unresolved",
+      "path": "/poppy/poppy_json"
+    }
+  ]
+}

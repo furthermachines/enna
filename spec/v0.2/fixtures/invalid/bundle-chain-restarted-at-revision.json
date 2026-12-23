@@ -1,0 +1,31 @@
+{
+  "description": "The second contract revision starts a chain of its own instead of continuing the contract's.",
+  "section": "9.14",
+  "validate": "bundle",
+  "base": "bundle-work-across-revisions.json",
+  "patch": [
+    {
+      "op": "remove",
+      "path": "/12/integrity/previous_digest"
+    },
+    {
+      "op": "replace",
+      "path": "/12/integrity/digest",
+      "value": "sha256:6c1882bc61e36b89ceeeec2e40501a29ccd5586355cae47b0d4b98b3c6b8b4f7"
+    },
+    {
+      "op": "replace",
+      "path": "/13/receipts/6/digest",
+      "value": "sha256:6c1882bc61e36b89ceeeec2e40501a29ccd5586355cae47b0d4b98b3c6b8b4f7"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "chain_broken",
+      "path": "/12/integrity"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "description": "An agent's judgment is not human judgment.",
+  "section": "7.2",
+  "validate": "object",
+  "base": "evaluation-result.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/criteria/3/judged_by",
+      "value": {
+        "kind": "agent",
+        "id": "https://agents.harborpine.example/evaluator",
+        "display": "Evaluator agent"
+      }
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/criteria/3/judged_by/kind"
+    }
+  ]
+}

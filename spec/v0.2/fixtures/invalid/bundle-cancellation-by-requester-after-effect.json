@@ -1,0 +1,47 @@
+{
+  "description": "The requester, who is not the owner, cancels after an action took effect.",
+  "section": "9.17",
+  "validate": "bundle",
+  "base": "bundle-cancelled.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/0/requester",
+      "value": {
+        "kind": "person",
+        "id": "theo.okafor",
+        "issuer": "https://id.harborpine.example",
+        "display": "Theo Okafor"
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/6/requester",
+      "value": {
+        "kind": "person",
+        "id": "theo.okafor",
+        "issuer": "https://id.harborpine.example",
+        "display": "Theo Okafor"
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/6/cancellation/by",
+      "value": {
+        "kind": "person",
+        "id": "theo.okafor",
+        "issuer": "https://id.harborpine.example",
+        "display": "Theo Okafor"
+      }
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "illegal_transition",
+      "path": "/6/cancellation/by"
+    }
+  ]
+}

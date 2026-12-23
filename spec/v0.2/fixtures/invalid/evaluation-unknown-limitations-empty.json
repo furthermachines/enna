@@ -1,0 +1,19 @@
+{
+  "description": "An empty list explains nothing.",
+  "section": "7.2",
+  "validate": "object",
+  "base": "evaluation-result.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/criteria/4/limitations",
+      "value": []
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/criteria/4/limitations"
+    }
+  ]
+}

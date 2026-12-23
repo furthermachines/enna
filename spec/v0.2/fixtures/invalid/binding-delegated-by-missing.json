@@ -1,0 +1,27 @@
+{
+  "description": "A delegated binding names the agent that delegated.",
+  "section": "5.6",
+  "validate": "object",
+  "base": "authority-binding.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/delegation",
+      "value": {
+        "parent": {
+          "id": "auth_planning_agent",
+          "revision": 1
+        },
+        "depth": 1,
+        "max_depth": 1,
+        "subdelegation": "forbidden"
+      }
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/delegation/delegated_by"
+    }
+  ]
+}

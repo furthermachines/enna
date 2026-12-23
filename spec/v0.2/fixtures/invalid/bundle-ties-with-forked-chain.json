@@ -1,0 +1,94 @@
+{
+  "description": "Three receipts of one key at one instant: the settled one, a replay on a fork of the chain, and the unknown one the settled one names. The unknown one is placed right before the settled one, so the replay comes after both and replays something.",
+  "section": "9.1",
+  "validate": "bundle",
+  "base": "bundle-ties-in-chain-order.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/9",
+      "value": {
+        "protocol_version": "0.2",
+        "type": "execution_receipt",
+        "id": "rcpt_preview_replayed",
+        "created_at": "2026-10-13T11:50:00Z",
+        "scope": {
+          "organization": "harborpine.example",
+          "workspace": "internal",
+          "project": "brand-approvals"
+        },
+        "profile": "software-delivery/0.2",
+        "contract": {
+          "id": "wc_brand_approvals",
+          "revision": 1
+        },
+        "context": {
+          "id": "ctx_brand_approvals",
+          "revision": 1
+        },
+        "authority": {
+          "id": "auth_coding_agent",
+          "revision": 1
+        },
+        "action": {
+          "name": "preview.deploy",
+          "resource": {
+            "type": "preview_environment",
+            "scope": {
+              "organization": "harborpine.example",
+              "workspace": "internal",
+              "project": "brand-approvals"
+            }
+          },
+          "requested_at": "2026-10-13T11:30:00Z",
+          "idempotency_key": "brand-approvals-preview-1",
+          "payload_digest": "sha256:f877baea3633b43df2d10f966e172cf53d9e38dc1a1f7396a1d4bf41c0f2371d"
+        },
+        "actor": {
+          "principal": {
+            "kind": "agent",
+            "id": "https://agents.harborpine.example/coding",
+            "display": "Coding agent"
+          },
+          "performed_by": "agent",
+          "runtime": {
+            "name": "fixture-runtime",
+            "version": "0.1.0"
+          }
+        },
+        "decision": {
+          "result": "permit",
+          "reasons": [],
+          "evaluated_at": "2026-10-13T11:30:01Z",
+          "policy_ref": "harborpine-agent-work@1"
+        },
+        "outcome": {
+          "status": "replayed",
+          "summary": "Asked again; the first deployment stands."
+        },
+        "started_at": "2026-10-13T11:30:02Z",
+        "finished_at": "2026-10-13T11:36:10Z",
+        "trace": {
+          "correlation_id": "brand-approvals"
+        },
+        "integrity": {
+          "canonicalization": "rfc8785",
+          "previous_digest": "sha256:4bb2c6ae51babdadff34610f5eb0e93e576462e9dab9ee5abd8df4e5fb06eea1",
+          "attestation": {
+            "kind": "none"
+          },
+          "digest": "sha256:659d198008d56a8a1cb0a6f71931cfd0741ef40f4454fc329c9100c32ef65da2"
+        }
+      }
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "chain_broken",
+      "path": "/9/integrity/previous_digest"
+    }
+  ]
+}

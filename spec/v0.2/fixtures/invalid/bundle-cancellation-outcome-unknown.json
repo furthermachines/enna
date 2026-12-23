@@ -1,0 +1,42 @@
+{
+  "description": "The work is cancelled while nobody knows whether an action took effect: no revision, a cancellation included, may be issued then.",
+  "section": "9.17",
+  "validate": "bundle",
+  "base": "bundle-cancelled.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/5/outcome",
+      "value": {
+        "status": "unknown",
+        "summary": "The push timed out."
+      }
+    },
+    {
+      "op": "remove",
+      "path": "/5/finished_at"
+    },
+    {
+      "op": "remove",
+      "path": "/5/effects"
+    },
+    {
+      "op": "remove",
+      "path": "/5/artifacts"
+    }
+  ],
+  "reseal": "receipts",
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "illegal_transition",
+      "path": "/6/cancellation"
+    },
+    {
+      "code": "illegal_transition",
+      "path": "/6/created_at"
+    }
+  ]
+}

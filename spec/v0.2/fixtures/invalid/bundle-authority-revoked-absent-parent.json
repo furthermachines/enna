@@ -1,0 +1,62 @@
+{
+  "description": "The binding was delegated from one the record does not hold, and the live status shows that one revoked.",
+  "section": "9.7",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/2/delegation",
+      "value": {
+        "parent": {
+          "id": "auth_team",
+          "revision": 1
+        },
+        "delegated_by": {
+          "kind": "agent",
+          "id": "https://agents.harborpine.example/helper",
+          "display": "Helper agent"
+        },
+        "depth": 1,
+        "max_depth": 1,
+        "subdelegation": "forbidden"
+      }
+    }
+  ],
+  "reseal": "all",
+  "options": {
+    "now": "2026-10-20T00:00:00Z",
+    "revocations": [
+      {
+        "id": "auth_team",
+        "revoked_at": "2026-10-13T00:00:00Z"
+      }
+    ]
+  },
+  "expected": [
+    {
+      "code": "reference_unresolved",
+      "path": "/2/delegation/parent"
+    },
+    {
+      "code": "authority_revoked",
+      "path": "/3/authority"
+    },
+    {
+      "code": "authority_revoked",
+      "path": "/5/authority"
+    },
+    {
+      "code": "authority_revoked",
+      "path": "/6/authority"
+    },
+    {
+      "code": "authority_revoked",
+      "path": "/7/authority"
+    },
+    {
+      "code": "authority_revoked",
+      "path": "/8/authority"
+    }
+  ]
+}

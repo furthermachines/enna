@@ -1,0 +1,242 @@
+{
+  "description": "What a delegated binding spends counts against its parent's grant, which the two then pass together.",
+  "section": "9.9",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/-",
+      "value": {
+        "protocol_version": "0.2",
+        "type": "authority_binding",
+        "id": "auth_helper",
+        "revision": 1,
+        "revision_author": {
+          "kind": "person",
+          "id": "dana.whitfield",
+          "issuer": "https://id.harborpine.example",
+          "display": "Dana Whitfield"
+        },
+        "created_at": "2026-10-13T11:40:00Z",
+        "scope": {
+          "organization": "harborpine.example",
+          "workspace": "internal",
+          "project": "brand-approvals"
+        },
+        "profile": "software-delivery/0.2",
+        "contract": {
+          "id": "wc_brand_approvals",
+          "revision": 1
+        },
+        "grantor": {
+          "organization": "harborpine.example",
+          "person": {
+            "kind": "person",
+            "id": "dana.whitfield",
+            "issuer": "https://id.harborpine.example",
+            "display": "Dana Whitfield"
+          }
+        },
+        "grantee": {
+          "kind": "agent",
+          "id": "https://agents.harborpine.example/helper",
+          "display": "Helper agent"
+        },
+        "grants": [
+          {
+            "action": "harborpine.example/workspace_comments.read",
+            "resource": {
+              "type": "workspace_comments",
+              "scope": {
+                "organization": "harborpine.example",
+                "workspace": "aster-foods"
+              }
+            },
+            "limits": {
+              "count": 50
+            }
+          },
+          {
+            "action": "preview.deploy",
+            "resource": {
+              "type": "preview_environment",
+              "scope": {
+                "organization": "harborpine.example",
+                "workspace": "internal",
+                "project": "brand-approvals"
+              }
+            },
+            "limits": {
+              "cost": {
+                "currency": "USD",
+                "amount": "100.00"
+              },
+              "count": 3
+            }
+          }
+        ],
+        "approvals": [
+          {
+            "id": "apr_priya_helper",
+            "approver": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example",
+              "display": "Priya Raman"
+            },
+            "approver_role": "product_manager",
+            "decision": "approved",
+            "decided_at": "2026-10-13T11:45:00Z",
+            "expires_at": "2026-10-19T10:15:00Z",
+            "covers": {
+              "contract": {
+                "id": "wc_brand_approvals",
+                "revision": 1
+              },
+              "binding_digest": "sha256:a32a284598e5fcbf294c32ac86c89b576bd8f1edc80cbaa4367b7c0785d67771"
+            },
+            "method": "interactive",
+            "assurance": "asserted"
+          }
+        ],
+        "policy": {
+          "policy_id": "harborpine-agent-work",
+          "policy_version": "1",
+          "decision_ref": "harborpine-decision-2026-10-12-0042"
+        },
+        "valid_from": "2026-10-12T10:15:00Z",
+        "expires_at": "2026-10-26T17:00:00Z",
+        "revocation": {
+          "status_ref": "https://id.harborpine.example/enna/status/auth_helper"
+        },
+        "delegation": {
+          "parent": {
+            "id": "auth_coding_agent",
+            "revision": 1
+          },
+          "delegated_by": {
+            "kind": "agent",
+            "id": "https://agents.harborpine.example/coding",
+            "display": "Coding agent"
+          },
+          "depth": 1,
+          "max_depth": 1,
+          "subdelegation": "forbidden"
+        },
+        "credential_refs": [
+          {
+            "kind": "oauth_grant",
+            "ref": "vault://harborpine/agents/coding/git"
+          }
+        ]
+      }
+    },
+    {
+      "op": "add",
+      "path": "/-",
+      "value": {
+        "protocol_version": "0.2",
+        "type": "execution_receipt",
+        "id": "rcpt_helper_preview",
+        "created_at": "2026-10-13T12:36:10Z",
+        "scope": {
+          "organization": "harborpine.example",
+          "workspace": "internal",
+          "project": "brand-approvals"
+        },
+        "profile": "software-delivery/0.2",
+        "contract": {
+          "id": "wc_brand_approvals",
+          "revision": 1
+        },
+        "context": {
+          "id": "ctx_brand_approvals",
+          "revision": 1
+        },
+        "authority": {
+          "id": "auth_helper",
+          "revision": 1
+        },
+        "action": {
+          "name": "preview.deploy",
+          "resource": {
+            "type": "preview_environment",
+            "scope": {
+              "organization": "harborpine.example",
+              "workspace": "internal",
+              "project": "brand-approvals"
+            }
+          },
+          "requested_at": "2026-10-13T12:30:00Z",
+          "idempotency_key": "brand-approvals-helper-preview",
+          "payload_digest": "sha256:f877baea3633b43df2d10f966e172cf53d9e38dc1a1f7396a1d4bf41c0f2371d"
+        },
+        "actor": {
+          "principal": {
+            "kind": "agent",
+            "id": "https://agents.harborpine.example/helper",
+            "display": "Helper agent"
+          },
+          "performed_by": "agent",
+          "runtime": {
+            "name": "fixture-runtime",
+            "version": "0.1.0"
+          }
+        },
+        "decision": {
+          "result": "permit",
+          "reasons": [],
+          "evaluated_at": "2026-10-13T12:30:01Z",
+          "policy_ref": "harborpine-agent-work@1"
+        },
+        "outcome": {
+          "status": "succeeded",
+          "summary": "Deployed a preview with the gate switched on."
+        },
+        "started_at": "2026-10-13T12:30:02Z",
+        "finished_at": "2026-10-13T12:36:10Z",
+        "effects": [
+          {
+            "description": "Preview environment pr-318 created.",
+            "external_ref": "https://pr-318.preview.harborpine.example"
+          }
+        ],
+        "artifacts": [
+          {
+            "id": "art_preview",
+            "kind": "preview_url",
+            "ref": "https://pr-318.preview.harborpine.example",
+            "media_type": "text/uri-list",
+            "digest": "sha256:f1bb5e5f160391a7d8b2e3bbb1b30e519dad0f0e9e3f3055fd8c7dd068170f8c"
+          }
+        ],
+        "cost": {
+          "currency": "USD",
+          "amount": "91.26"
+        },
+        "trace": {
+          "correlation_id": "brand-approvals"
+        },
+        "integrity": {
+          "canonicalization": "rfc8785",
+          "previous_digest": "sha256:4bb2c6ae51babdadff34610f5eb0e93e576462e9dab9ee5abd8df4e5fb06eea1",
+          "attestation": {
+            "kind": "none"
+          },
+          "digest": "sha256:49bdbc683572cc72498437d178bde2a7314f5a05d436b66e70e35cc0e1a6f557"
+        }
+      }
+    }
+  ],
+  "reseal": "all",
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "limit_exceeded",
+      "path": "/11/cost"
+    }
+  ]
+}

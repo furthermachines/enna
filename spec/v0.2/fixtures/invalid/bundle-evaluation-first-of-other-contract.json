@@ -1,0 +1,189 @@
+{
+  "description": "The earliest revision of an evaluation names another contract, and later ones name two revisions of this contract. There is no contract revision to compare them with, so only the earliest is reported.",
+  "section": "9.3",
+  "validate": "bundle",
+  "base": "bundle-candidates.json",
+  "patch": [
+    {
+      "op": "remove",
+      "path": "/4"
+    },
+    {
+      "op": "replace",
+      "path": "/1/contract",
+      "value": {
+        "id": "wc_other",
+        "revision": 1
+      }
+    },
+    {
+      "op": "add",
+      "path": "/-",
+      "value": {
+        "protocol_version": "0.2",
+        "type": "work_contract",
+        "id": "wc_incident_notice",
+        "revision": 2,
+        "revision_author": {
+          "kind": "person",
+          "id": "priya.raman",
+          "issuer": "https://id.harborpine.example",
+          "display": "Priya Raman"
+        },
+        "created_at": "2026-10-19T12:30:00Z",
+        "scope": {
+          "organization": "harborpine.example",
+          "workspace": "internal",
+          "project": "status-page"
+        },
+        "summary": "Write the public notice for the 18 October outage.",
+        "objective": {
+          "outcome": "Clients know what failed, for how long, and what they need to do."
+        },
+        "owner": {
+          "kind": "person",
+          "id": "priya.raman",
+          "issuer": "https://id.harborpine.example",
+          "display": "Priya Raman"
+        },
+        "requester": {
+          "kind": "person",
+          "id": "priya.raman",
+          "issuer": "https://id.harborpine.example",
+          "display": "Priya Raman"
+        },
+        "criteria": [
+          {
+            "id": "AC-1",
+            "statement": "The notice has at most 120 words.",
+            "required": true,
+            "method": "automated_check"
+          },
+          {
+            "id": "AC-2",
+            "statement": "Every statement in the notice is supported by the incident report.",
+            "required": true,
+            "method": "model_assessment"
+          }
+        ],
+        "change_summary": "Probe."
+      }
+    },
+    {
+      "op": "add",
+      "path": "/-",
+      "value": {
+        "protocol_version": "0.2",
+        "type": "evaluation_result",
+        "id": "eval_notice_a",
+        "revision": 3,
+        "created_at": "2026-10-19T15:00:00Z",
+        "scope": {
+          "organization": "harborpine.example",
+          "workspace": "internal",
+          "project": "status-page"
+        },
+        "contract": {
+          "id": "wc_incident_notice",
+          "revision": 2
+        },
+        "receipts": [],
+        "action_records": [
+          {
+            "record": {
+              "format": "https://harborpine.example/formats/job-log/1",
+              "ref": "https://jobs.harborpine.example/runs/notice-a/log.json",
+              "digest": "sha256:eeec364eb91c19520281572af8f7936b5729018b702f661e88a0cd424568492f"
+            },
+            "outcome": "succeeded",
+            "finished_at": "2026-10-19T11:00:00Z"
+          }
+        ],
+        "subject": [
+          {
+            "kind": "document",
+            "ref": "https://files.harborpine.example/notices/a.md",
+            "digest": "sha256:ecbd1edb7a4468ca95287d7df1a447a0daa1377f35dadecc90ba8c6c2c9f7d22"
+          }
+        ],
+        "evaluator": {
+          "principal": {
+            "kind": "agent",
+            "id": "https://agents.harborpine.example/evaluator",
+            "display": "Evaluator agent"
+          },
+          "name": "harborpine-evaluator",
+          "version": "0.1.0"
+        },
+        "execution": {
+          "status": "complete"
+        },
+        "criteria": [
+          {
+            "criterion_id": "AC-1",
+            "result": "pass",
+            "method": "automated_check",
+            "evidence": [
+              {
+                "kind": "test_report",
+                "ref": "https://jobs.harborpine.example/runs/notice-a/length.json",
+                "digest": "sha256:5ca0c619c4a4d04d704d8b2677d71085b9fa49fb54d88472fb95a5f8d9a113f9",
+                "summary": "96 words."
+              }
+            ]
+          },
+          {
+            "criterion_id": "AC-2",
+            "result": "fail",
+            "method": "model_assessment",
+            "judged_by": {
+              "kind": "agent",
+              "id": "https://agents.harborpine.example/evaluator",
+              "display": "Evaluator agent"
+            },
+            "model": "harborpine-judge-2026-09-30",
+            "evidence": [
+              {
+                "kind": "review",
+                "ref": "https://jobs.harborpine.example/runs/notice-a/support.json",
+                "digest": "sha256:ed6cb1ec32acca46c7eafa8b3a7efae262098bbbdb5236083d054fe4a071602e",
+                "summary": "It gives a cause the report does not state."
+              }
+            ],
+            "limitations": ["The model was not checked against people on notices of this kind."]
+          }
+        ],
+        "technical_result": "fail",
+        "acceptance": {
+          "decision": "rejected",
+          "by": {
+            "kind": "person",
+            "id": "priya.raman",
+            "issuer": "https://id.harborpine.example",
+            "display": "Priya Raman"
+          },
+          "at": "2026-10-19T13:00:00Z"
+        },
+        "business_impact": {
+          "status": "unknown"
+        },
+        "revision_author": {
+          "kind": "person",
+          "id": "priya.raman",
+          "issuer": "https://id.harborpine.example",
+          "display": "Priya Raman"
+        },
+        "change_summary": "Recorded the owner's decision: rejected."
+      }
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "reference_unresolved",
+      "path": "/1/contract"
+    }
+  ]
+}

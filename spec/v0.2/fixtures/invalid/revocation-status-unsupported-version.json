@@ -1,0 +1,28 @@
+{
+  "description": "A status in another protocol version is not read.",
+  "section": "5.5",
+  "validate": "revocation_status",
+  "base": "revocation-status.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/protocol_version",
+      "value": "0.3"
+    },
+    {
+      "op": "add",
+      "path": "/ttl",
+      "value": 90
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z",
+    "binding": "auth_coding_agent"
+  },
+  "expected": [
+    {
+      "code": "unsupported_version",
+      "path": "/protocol_version"
+    }
+  ]
+}

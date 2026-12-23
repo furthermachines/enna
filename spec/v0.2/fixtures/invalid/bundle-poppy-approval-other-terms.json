@@ -1,0 +1,22 @@
+{
+  "description": "The person approved an earlier revision of the operation than the one the contract mirrors.",
+  "section": "9.5",
+  "validate": "bundle",
+  "base": "bundle-poppy-approval-kept.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/3/approvals/0/external/revision",
+      "value": "1792429200-older"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "approval_stale",
+      "path": "/3/approvals/0/external"
+    }
+  ]
+}

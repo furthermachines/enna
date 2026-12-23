@@ -1,0 +1,269 @@
+[
+  {
+    "protocol_version": "0.2",
+    "type": "work_contract",
+    "id": "wc_invoice_export",
+    "revision": 1,
+    "revision_author": {
+      "kind": "person",
+      "id": "theo.okafor",
+      "issuer": "https://id.harborpine.example",
+      "display": "Theo Okafor"
+    },
+    "created_at": "2026-10-19T09:00:00Z",
+    "scope": {
+      "organization": "harborpine.example",
+      "workspace": "internal",
+      "project": "billing"
+    },
+    "summary": "Correct the October invoice export for Aster Foods.",
+    "objective": {
+      "outcome": "Aster Foods can close its books for October without asking us for a new file.",
+      "request": "Fix the rounding in the invoice export."
+    },
+    "owner": {
+      "kind": "person",
+      "id": "theo.okafor",
+      "issuer": "https://id.harborpine.example",
+      "display": "Theo Okafor"
+    },
+    "requester": {
+      "kind": "person",
+      "id": "priya.raman",
+      "issuer": "https://id.harborpine.example",
+      "display": "Priya Raman"
+    },
+    "criteria": [
+      {
+        "id": "AC-1",
+        "statement": "Every line of the export matches the ledger to the cent.",
+        "required": true,
+        "method": "automated_check"
+      },
+      {
+        "id": "AC-2",
+        "statement": "Aster Foods can import the file as it is.",
+        "required": true,
+        "method": "human_judgment"
+      }
+    ]
+  },
+  {
+    "protocol_version": "0.2",
+    "type": "evaluation_result",
+    "id": "eval_invoice_export",
+    "revision": 1,
+    "created_at": "2026-10-19T12:00:00Z",
+    "scope": {
+      "organization": "harborpine.example",
+      "workspace": "internal",
+      "project": "billing"
+    },
+    "contract": {
+      "id": "wc_invoice_export",
+      "revision": 1
+    },
+    "receipts": [],
+    "action_records": [
+      {
+        "record": {
+          "format": "https://harborpine.example/formats/job-log/1",
+          "ref": "https://jobs.harborpine.example/runs/4711/log.json",
+          "digest": "sha256:c01ef83572fbe94be1e910879fa2c393ed9a146e1db3fbab6907d66c6f8c19f9",
+          "media_type": "application/json"
+        },
+        "outcome": "succeeded",
+        "finished_at": "2026-10-19T11:40:00Z"
+      },
+      {
+        "record": {
+          "format": "https://harborpine.example/formats/job-log/1",
+          "ref": "https://jobs.harborpine.example/runs/4708/log.json",
+          "digest": "sha256:394ed40ffaf8e4cada174a4cd664351c19d3259b672aa04b5efb188d65bb167a"
+        },
+        "outcome": "failed",
+        "finished_at": "2026-10-19T10:15:00Z"
+      }
+    ],
+    "subject": [
+      {
+        "kind": "file",
+        "ref": "https://files.harborpine.example/exports/aster-foods-2026-10.csv",
+        "digest": "sha256:9d3ce95e3aadae054afbe007e9cbd27498bec3905022087dccb7cd96d3677658"
+      }
+    ],
+    "evaluator": {
+      "principal": {
+        "kind": "agent",
+        "id": "https://agents.harborpine.example/evaluator",
+        "display": "Evaluator agent"
+      },
+      "name": "harborpine-evaluator",
+      "version": "0.1.0"
+    },
+    "execution": {
+      "status": "complete"
+    },
+    "criteria": [
+      {
+        "criterion_id": "AC-1",
+        "result": "pass",
+        "method": "automated_check",
+        "evidence": [
+          {
+            "kind": "test_report",
+            "ref": "https://jobs.harborpine.example/runs/4712/ledger-check.json",
+            "digest": "sha256:ee2614e1f7bc83d135dc327b2b955fce21e1a09731b2358e64af252523510f4d",
+            "summary": "All 312 lines match the ledger.",
+            "counts": {
+              "passed": 312,
+              "failed": 0
+            }
+          }
+        ]
+      },
+      {
+        "criterion_id": "AC-2",
+        "result": "pass",
+        "method": "human_judgment",
+        "judged_by": {
+          "kind": "person",
+          "id": "priya.raman",
+          "issuer": "https://id.harborpine.example",
+          "display": "Priya Raman"
+        },
+        "evidence": [
+          {
+            "kind": "review",
+            "ref": "https://mail.harborpine.example/threads/aster-foods-export#3",
+            "digest": "sha256:18b6f9c6b32cf509c55d9fceb0dd9b01c133bc211be8dcb237c06504eb76d347",
+            "summary": "Aster Foods imported the file and confirmed the totals."
+          }
+        ]
+      }
+    ],
+    "technical_result": "pass",
+    "acceptance": {
+      "decision": "pending"
+    },
+    "business_impact": {
+      "status": "unknown"
+    }
+  },
+  {
+    "protocol_version": "0.2",
+    "type": "evaluation_result",
+    "id": "eval_invoice_export",
+    "revision": 2,
+    "created_at": "2026-10-19T15:01:00Z",
+    "scope": {
+      "organization": "harborpine.example",
+      "workspace": "internal",
+      "project": "billing"
+    },
+    "contract": {
+      "id": "wc_invoice_export",
+      "revision": 1
+    },
+    "receipts": [],
+    "action_records": [
+      {
+        "record": {
+          "format": "https://harborpine.example/formats/job-log/1",
+          "ref": "https://jobs.harborpine.example/runs/4711/log.json",
+          "digest": "sha256:c01ef83572fbe94be1e910879fa2c393ed9a146e1db3fbab6907d66c6f8c19f9",
+          "media_type": "application/json"
+        },
+        "outcome": "succeeded",
+        "finished_at": "2026-10-19T11:40:00Z"
+      },
+      {
+        "record": {
+          "format": "https://harborpine.example/formats/job-log/1",
+          "ref": "https://jobs.harborpine.example/runs/4708/log.json",
+          "digest": "sha256:394ed40ffaf8e4cada174a4cd664351c19d3259b672aa04b5efb188d65bb167a"
+        },
+        "outcome": "failed",
+        "finished_at": "2026-10-19T10:15:00Z"
+      }
+    ],
+    "subject": [
+      {
+        "kind": "file",
+        "ref": "https://files.harborpine.example/exports/aster-foods-2026-10.csv",
+        "digest": "sha256:9d3ce95e3aadae054afbe007e9cbd27498bec3905022087dccb7cd96d3677658"
+      }
+    ],
+    "evaluator": {
+      "principal": {
+        "kind": "agent",
+        "id": "https://agents.harborpine.example/evaluator",
+        "display": "Evaluator agent"
+      },
+      "name": "harborpine-evaluator",
+      "version": "0.1.0"
+    },
+    "execution": {
+      "status": "complete"
+    },
+    "criteria": [
+      {
+        "criterion_id": "AC-1",
+        "result": "pass",
+        "method": "automated_check",
+        "evidence": [
+          {
+            "kind": "test_report",
+            "ref": "https://jobs.harborpine.example/runs/4712/ledger-check.json",
+            "digest": "sha256:ee2614e1f7bc83d135dc327b2b955fce21e1a09731b2358e64af252523510f4d",
+            "summary": "All 312 lines match the ledger.",
+            "counts": {
+              "passed": 312,
+              "failed": 0
+            }
+          }
+        ]
+      },
+      {
+        "criterion_id": "AC-2",
+        "result": "pass",
+        "method": "human_judgment",
+        "judged_by": {
+          "kind": "person",
+          "id": "priya.raman",
+          "issuer": "https://id.harborpine.example",
+          "display": "Priya Raman"
+        },
+        "evidence": [
+          {
+            "kind": "review",
+            "ref": "https://mail.harborpine.example/threads/aster-foods-export#3",
+            "digest": "sha256:18b6f9c6b32cf509c55d9fceb0dd9b01c133bc211be8dcb237c06504eb76d347",
+            "summary": "Aster Foods imported the file and confirmed the totals."
+          }
+        ]
+      }
+    ],
+    "technical_result": "pass",
+    "acceptance": {
+      "decision": "accepted",
+      "by": {
+        "kind": "person",
+        "id": "theo.okafor",
+        "issuer": "https://id.harborpine.example",
+        "display": "Theo Okafor"
+      },
+      "at": "2026-10-19T15:00:00Z"
+    },
+    "business_impact": {
+      "status": "unknown"
+    },
+    "revision_author": {
+      "kind": "person",
+      "id": "theo.okafor",
+      "issuer": "https://id.harborpine.example",
+      "display": "Theo Okafor"
+    },
+    "change_summary": "Recorded the owner's acceptance."
+  }
+]

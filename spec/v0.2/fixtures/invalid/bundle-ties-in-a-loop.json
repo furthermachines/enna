@@ -1,0 +1,183 @@
+{
+  "description": "A replay and the effect it replays, created at one instant, name each other. The replay is met first, and the effect it names goes right before it.",
+  "section": "9.1",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/-",
+      "value": {
+        "protocol_version": "0.2",
+        "type": "execution_receipt",
+        "id": "rcpt_replay",
+        "created_at": "2026-10-13T12:00:03Z",
+        "scope": {
+          "organization": "harborpine.example",
+          "workspace": "internal",
+          "project": "brand-approvals"
+        },
+        "profile": "software-delivery/0.2",
+        "contract": {
+          "id": "wc_brand_approvals",
+          "revision": 1
+        },
+        "action": {
+          "name": "repo.commit",
+          "resource": {
+            "type": "repository",
+            "id": "harborpine/collab-app",
+            "scope": {
+              "organization": "harborpine.example",
+              "workspace": "internal",
+              "project": "brand-approvals"
+            }
+          },
+          "requested_at": "2026-10-13T12:00:00Z",
+          "idempotency_key": "k",
+          "payload_digest": "sha256:c46225c408e1f7ea6f32c52ed5e69b0f7725551b5a058c94ded275fcf4e6ae51"
+        },
+        "actor": {
+          "principal": {
+            "kind": "agent",
+            "id": "https://agents.harborpine.example/coding",
+            "display": "Coding agent"
+          },
+          "performed_by": "agent",
+          "runtime": {
+            "name": "fixture-runtime",
+            "version": "0.1.0"
+          }
+        },
+        "decision": {
+          "result": "permit",
+          "reasons": [],
+          "evaluated_at": "2026-10-13T12:00:00Z",
+          "policy_ref": "harborpine-agent-work@1"
+        },
+        "outcome": {
+          "status": "replayed",
+          "summary": "Committed the approval gate and its tests."
+        },
+        "started_at": "2026-10-13T12:00:00Z",
+        "trace": {
+          "correlation_id": "brand-approvals"
+        },
+        "integrity": {
+          "canonicalization": "rfc8785",
+          "previous_digest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "attestation": {
+            "kind": "none"
+          },
+          "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "finished_at": "2026-10-13T12:00:03Z"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/-",
+      "value": {
+        "protocol_version": "0.2",
+        "type": "execution_receipt",
+        "id": "rcpt_effect",
+        "created_at": "2026-10-13T12:00:03Z",
+        "scope": {
+          "organization": "harborpine.example",
+          "workspace": "internal",
+          "project": "brand-approvals"
+        },
+        "profile": "software-delivery/0.2",
+        "contract": {
+          "id": "wc_brand_approvals",
+          "revision": 1
+        },
+        "context": {
+          "id": "ctx_brand_approvals",
+          "revision": 1
+        },
+        "authority": {
+          "id": "auth_coding_agent",
+          "revision": 1
+        },
+        "action": {
+          "name": "repo.commit",
+          "resource": {
+            "type": "repository",
+            "id": "harborpine/collab-app",
+            "scope": {
+              "organization": "harborpine.example",
+              "workspace": "internal",
+              "project": "brand-approvals"
+            }
+          },
+          "requested_at": "2026-10-13T12:00:00Z",
+          "idempotency_key": "k",
+          "payload_digest": "sha256:c46225c408e1f7ea6f32c52ed5e69b0f7725551b5a058c94ded275fcf4e6ae51"
+        },
+        "actor": {
+          "principal": {
+            "kind": "agent",
+            "id": "https://agents.harborpine.example/coding",
+            "display": "Coding agent"
+          },
+          "performed_by": "agent",
+          "runtime": {
+            "name": "fixture-runtime",
+            "version": "0.1.0"
+          }
+        },
+        "decision": {
+          "result": "permit",
+          "reasons": [],
+          "evaluated_at": "2026-10-13T12:00:00Z",
+          "policy_ref": "harborpine-agent-work@1"
+        },
+        "outcome": {
+          "status": "succeeded",
+          "summary": "Committed the approval gate and its tests."
+        },
+        "started_at": "2026-10-13T12:00:00Z",
+        "effects": [
+          {
+            "description": "One commit pushed to feat/brand-approval-gate."
+          }
+        ],
+        "artifacts": [
+          {
+            "id": "art_commit",
+            "kind": "commit",
+            "ref": "https://git.harborpine.example/collab-app/commit/9c1185a5c5e9fc54612808977ee8f548b2258d31",
+            "media_type": "text/plain",
+            "digest": "sha1:9c1185a5c5e9fc54612808977ee8f548b2258d31"
+          }
+        ],
+        "trace": {
+          "correlation_id": "brand-approvals"
+        },
+        "integrity": {
+          "canonicalization": "rfc8785",
+          "previous_digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "attestation": {
+            "kind": "none"
+          },
+          "digest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "finished_at": "2026-10-13T12:00:03Z"
+      }
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "digest_mismatch",
+      "path": "/10/integrity/digest"
+    },
+    {
+      "code": "digest_mismatch",
+      "path": "/11/integrity/digest"
+    }
+  ]
+}

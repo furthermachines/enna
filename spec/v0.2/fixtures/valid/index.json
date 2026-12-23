@@ -1,0 +1,306 @@
+{
+  "work-contract.json": {
+    "validate": "object"
+  },
+  "work-contract-leap-second.json": {
+    "validate": "object"
+  },
+  "context-manifest.json": {
+    "validate": "object"
+  },
+  "authority-binding.json": {
+    "validate": "object"
+  },
+  "execution-receipt.json": {
+    "validate": "object"
+  },
+  "execution-receipt-denied.json": {
+    "validate": "object"
+  },
+  "evaluation-result.json": {
+    "validate": "object"
+  },
+  "evaluation-result-accepted.json": {
+    "validate": "object"
+  },
+  "work-contract-poppy.json": {
+    "validate": "object"
+  },
+  "authority-binding-poppy.json": {
+    "validate": "object"
+  },
+  "envelope.json": {
+    "validate": "envelope"
+  },
+  "bundle-brand-approvals.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled"
+    }
+  },
+  "discovery-harborpine.json": {
+    "validate": "discovery",
+    "options": {
+      "url": "https://harborpine.example/.well-known/enna.json",
+      "issuerMetadata": {
+        "issuer": "https://id.harborpine.example",
+        "token_endpoint": "https://id.harborpine.example/token",
+        "revocation_endpoint": "https://id.harborpine.example/revoke",
+        "protected_resources": ["https://harborpine.example"],
+        "enna_domains": ["harborpine.example"]
+      },
+      "poppy": {
+        "url": "https://harborpine.example/.well-known/poppy.json",
+        "document": {
+          "protocol_version": "1.0",
+          "organization": {
+            "name": "Harbor & Pine",
+            "domain": "harborpine.example"
+          },
+          "auth": {
+            "issuer": "https://id.harborpine.example"
+          },
+          "agent": {
+            "protocols": [
+              {
+                "type": "poppy",
+                "endpoint": "https://harborpine.example/poppy/conversations",
+                "description": "Your workspaces, plan and access"
+              }
+            ]
+          },
+          "extensions": {
+            "operations": [
+              {
+                "version": "3",
+                "endpoint": "https://harborpine.example/poppy/operations"
+              }
+            ],
+            "businessagentprotocol.org/enna": [
+              {
+                "version": "0.2",
+                "url": "https://harborpine.example/.well-known/enna.json"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "discovery-spec-site.json": {
+    "validate": "discovery",
+    "options": {
+      "url": "https://businessagentprotocol.org/.well-known/enna.json"
+    }
+  },
+  "bundle-delegated-acceptance.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z"
+    }
+  },
+  "bundle-refusals-and-replays.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled"
+    }
+  },
+  "bundle-unknown-outcome-settled.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled"
+    }
+  },
+  "bundle-exact-decimal-sums.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled"
+    }
+  },
+  "bundle-inclusive-instants.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled"
+    }
+  },
+  "bundle-tolerated-variations.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled"
+    }
+  },
+  "bundle-owner-approves-own-contract.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z"
+    }
+  },
+  "discovery-harborpine-capitals.json": {
+    "validate": "discovery",
+    "options": {
+      "url": "HTTPS://HarborPine.example/.well-known/enna.json",
+      "issuerMetadata": {
+        "issuer": "https://id.harborpine.example",
+        "token_endpoint": "https://id.harborpine.example/token",
+        "revocation_endpoint": "https://id.harborpine.example/revoke",
+        "protected_resources": ["https://harborpine.example"],
+        "enna_domains": ["harborpine.example"]
+      },
+      "poppy": {
+        "url": "https://harborpine.example/.well-known/poppy.json",
+        "document": {
+          "protocol_version": "1.0",
+          "organization": {
+            "name": "Harbor & Pine",
+            "domain": "HarborPine.example"
+          },
+          "auth": {
+            "issuer": "https://id.harborpine.example"
+          },
+          "agent": {
+            "protocols": [
+              {
+                "type": "poppy",
+                "endpoint": "https://harborpine.example/poppy/conversations",
+                "description": "Your workspaces, plan and access"
+              }
+            ]
+          },
+          "extensions": {
+            "operations": [
+              {
+                "version": "3",
+                "endpoint": "https://harborpine.example/poppy/operations"
+              }
+            ],
+            "businessagentprotocol.org/enna": [
+              {
+                "version": "0.2",
+                "url": "HTTPS://HarborPine.example/.well-known/enna.json"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "bundle-accepted-after-revision.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled"
+    }
+  },
+  "bundle-impact-recorded-later.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-11-21T00:00:00Z",
+      "level": "controlled"
+    }
+  },
+  "bundle-work-across-revisions.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled"
+    }
+  },
+  "bundle-ties-in-chain-order.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled"
+    }
+  },
+  "bundle-limits-start-anew.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled"
+    }
+  },
+  "bundle-replay-after-grant-dropped.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled"
+    }
+  },
+  "bundle-poppy-approval-kept.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled"
+    }
+  },
+  "bundle-cancelled.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-13T11:01:00Z",
+      "level": "controlled",
+      "toleranceSeconds": 60
+    }
+  },
+  "bundle-assured.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "assured"
+    }
+  },
+  "bundle-contract-and-evaluation.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled",
+      "contents": {
+        "https://jobs.harborpine.example/runs/4711/log.json": "{\"job\":\"invoice-export\",\"run\":4711,\"status\":\"succeeded\",\"lines\":312}\n"
+      }
+    },
+    "unchecked": ["/1/action_records/1/record", "/2/action_records/1/record"]
+  },
+  "bundle-candidates.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled"
+    },
+    "unchecked": [
+      "/1/action_records/0/record",
+      "/2/action_records/0/record",
+      "/3/action_records/0/record",
+      "/4/action_records/0/record"
+    ]
+  },
+  "bundle-exact-operation.json": {
+    "validate": "bundle",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "level": "controlled",
+      "sodThreshold": {
+        "currency": "USD",
+        "amount": "100.00"
+      }
+    }
+  },
+  "revocation-status.json": {
+    "validate": "revocation_status",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "binding": "auth_coding_agent"
+    }
+  },
+  "revocation-status-revoked.json": {
+    "validate": "revocation_status",
+    "options": {
+      "now": "2026-10-20T00:00:00Z",
+      "binding": "auth_coding_agent"
+    }
+  }
+}

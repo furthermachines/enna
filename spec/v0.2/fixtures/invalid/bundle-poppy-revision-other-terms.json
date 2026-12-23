@@ -1,0 +1,22 @@
+{
+  "description": "The second contract revision changes the terms and keeps the operation revision that the person approved.",
+  "section": "9.5",
+  "validate": "bundle",
+  "base": "bundle-poppy-approval-kept.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/2/extensions/poppy/terms/charge/amount",
+      "value": "49.00"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "revision_conflict",
+      "path": "/2/extensions/poppy/revision"
+    }
+  ]
+}

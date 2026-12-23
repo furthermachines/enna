@@ -1,0 +1,23 @@
+{
+  "description": "The accepted evaluation names contract revision 2, which the record does not hold. The last revision stands in for it, so nothing else is reported.",
+  "section": "9.3",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/9/contract/revision",
+      "value": 2
+    }
+  ],
+  "reseal": "all",
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "revision_mismatch",
+      "path": "/9/contract"
+    }
+  ]
+}

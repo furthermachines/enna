@@ -1,0 +1,19 @@
+{
+  "description": "The cancellation lies in the future.",
+  "section": "9.15",
+  "validate": "bundle",
+  "base": "bundle-cancelled.json",
+  "options": {
+    "now": "2026-10-13T11:00:59Z"
+  },
+  "expected": [
+    {
+      "code": "timestamp_in_future",
+      "path": "/6/cancellation/at"
+    },
+    {
+      "code": "timestamp_in_future",
+      "path": "/6/created_at"
+    }
+  ]
+}

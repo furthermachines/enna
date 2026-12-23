@@ -1,0 +1,22 @@
+{
+  "description": "The owner accepts work in which no action had an effect.",
+  "section": "9.13",
+  "validate": "bundle",
+  "base": "bundle-contract-and-evaluation.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/2/action_records/0/outcome",
+      "value": "denied"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "acceptance_premature",
+      "path": "/2/acceptance"
+    }
+  ]
+}

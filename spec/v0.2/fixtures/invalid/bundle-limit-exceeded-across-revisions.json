@@ -1,0 +1,33 @@
+{
+  "description": "What the first contract revision spent counts against the limit of the second.",
+  "section": "9.9",
+  "validate": "bundle",
+  "base": "bundle-work-across-revisions.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/9/limits/cost/amount",
+      "value": "33.00"
+    },
+    {
+      "op": "replace",
+      "path": "/11/grants/4/limits/cost/amount",
+      "value": "15.00"
+    },
+    {
+      "op": "replace",
+      "path": "/11/grants/5/limits/cost/amount",
+      "value": "15.00"
+    }
+  ],
+  "reseal": "all",
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "limit_exceeded",
+      "path": "/12/cost"
+    }
+  ]
+}

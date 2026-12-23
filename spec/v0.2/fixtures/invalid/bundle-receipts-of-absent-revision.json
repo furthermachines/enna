@@ -1,0 +1,35 @@
+{
+  "description": "A receipt names contract revision 5, which the record does not hold. The last revision stands in for it, its number included, so the next receipt does not go back to an earlier revision.",
+  "section": "9.3",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/5/contract/revision",
+      "value": 5
+    }
+  ],
+  "reseal": "receipts",
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "revision_mismatch",
+      "path": "/5/authority"
+    },
+    {
+      "code": "revision_mismatch",
+      "path": "/5/context"
+    },
+    {
+      "code": "revision_mismatch",
+      "path": "/5/contract"
+    },
+    {
+      "code": "revision_mismatch",
+      "path": "/9/receipts/2"
+    }
+  ]
+}

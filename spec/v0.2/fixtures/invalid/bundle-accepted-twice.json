@@ -1,0 +1,27 @@
+{
+  "description": "Two candidates for one contract are both accepted.",
+  "section": "9.13",
+  "validate": "bundle",
+  "base": "bundle-candidates.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/2/acceptance/decision",
+      "value": "accepted"
+    },
+    {
+      "op": "replace",
+      "path": "/2/acceptance/at",
+      "value": "2026-10-19T12:30:00Z"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "illegal_transition",
+      "path": "/4/acceptance/decision"
+    }
+  ]
+}

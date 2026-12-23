@@ -1,0 +1,38 @@
+{
+  "description": "The last receipt is not attested and names the digest it states for itself. No other receipt names it, so at the Assured level it has to be attested.",
+  "section": "9.16",
+  "validate": "bundle",
+  "base": "bundle-assured.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/8/integrity",
+      "value": {
+        "canonicalization": "rfc8785",
+        "previous_digest": "sha256:7b203ac074b0ce93ea1f90eaa24bfbbe6ffb014ff692eca4dceeff6a9d4bb2c0",
+        "attestation": {
+          "kind": "none"
+        },
+        "digest": "sha256:7b203ac074b0ce93ea1f90eaa24bfbbe6ffb014ff692eca4dceeff6a9d4bb2c0"
+      }
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z",
+    "level": "assured"
+  },
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/7/integrity/attestation/kind"
+    },
+    {
+      "code": "schema_violation",
+      "path": "/8/integrity/attestation/kind"
+    },
+    {
+      "code": "digest_mismatch",
+      "path": "/8/integrity/digest"
+    }
+  ]
+}

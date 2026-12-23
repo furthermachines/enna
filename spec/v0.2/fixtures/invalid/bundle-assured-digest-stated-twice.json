@@ -1,0 +1,35 @@
+{
+  "description": "A refusal falsely states the digest of the receipt after it. The link to that digest names the later one, so nothing names the refusal, which at the Assured level then has to be attested.",
+  "section": "9.16",
+  "validate": "bundle",
+  "base": "bundle-assured.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/4/integrity/digest",
+      "value": "sha256:a99dc66fc9697d62ad54553d741a6b7e39c30e9f48ead9bfc5f6c940eccb1f1f"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z",
+    "level": "assured"
+  },
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/4/integrity/attestation/kind"
+    },
+    {
+      "code": "digest_mismatch",
+      "path": "/4/integrity/digest"
+    },
+    {
+      "code": "chain_broken",
+      "path": "/5/integrity/previous_digest"
+    },
+    {
+      "code": "digest_mismatch",
+      "path": "/9/receipts/1"
+    }
+  ]
+}

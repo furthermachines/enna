@@ -6,7 +6,7 @@ Enna, the Business Agent Protocol, is a **founder-led draft**. This file says wh
 
 Further Machines started Enna. The draft's owner, who leads it for Further Machines and is called the owner in these files, decides what goes into it. There are no other editors, members, sponsors or contributors yet.
 
-The owner's decisions so far include: the name, Enna; building on the Personal Agent Protocol; publishing a discovery document of Enna's own; keeping the protocol vendor-neutral; on 2026-10-11, the license and publishing the site; and, on 2026-10-12, publishing the specification in a public repository and the channels for security and conduct reports. Some decisions are still open (below).
+The owner's decisions so far include: the name, Enna; working with the Personal Agent Protocol (Poppy); publishing a discovery document of Enna's own; keeping the protocol vendor-neutral; on 2026-10-11, the license and publishing the site; on 2026-10-12, publishing the specification in a public repository and the channels for security and conduct reports; and, on 2026-12-22, publishing draft 0.2. Some decisions are still open (below).
 
 ## Further Machines' role
 
@@ -25,7 +25,8 @@ The owner's decisions so far include: the name, Enna; building on the Personal A
 
 - Drafts are numbered 0.x. Before 1.0, any draft may change incompatibly with the one before; the specification's status section and `CHANGELOG.md` say what changed.
 - Error codes are stable within 0.x and never reused for another meaning.
-- What makes a version 1.0, and the compatibility rule after it, are open questions.
+- From 0.2 on, the text published at a versioned address never changes in a way that affects an implementer. A fix that does is a new version, and earlier drafts stay at their own addresses.
+- After 1.0, a minor version may only add optional members (section 2.14 of the specification). What makes a version 1.0 is not decided.
 
 ## How governance could evolve
 
@@ -40,12 +41,12 @@ The criteria for any of these steps have not been decided.
 
 ## Owner decisions
 
-These are the owner's to decide. Each is listed with its state, and an open one stays listed until it is decided. The open ones do not hold back the site, which has been published at `businessagentprotocol.org` since 2026-10-11.
+These are the owner's to decide. Each is listed with its state, and an open one stays listed until it is decided. The open ones do not hold back the site, which has been published at `businessagentprotocol.org` since 2026-10-11, or draft 0.2.
 
 1. **The license**: decided on 2026-10-11. Apache-2.0 for code, schemas and fixtures, and CC BY 4.0 for the specification and documentation (`LICENSING.md`).
-2. **The GitHub organization and repository** for the public repository: decided on 2026-10-12. The specification is public at [https://github.com/furthermachines/enna](https://github.com/furthermachines/enna): the Markdown of its text, its schemas, catalogs, fixtures and test vectors, and `manifest.json`, as the site publishes them under `/spec/v0.1/`, with the project's documents and `CHANGELOG.md`. Questions and proposals go in its issues; it does not merge pull requests. It is generated from the project's build at each release. The build repository stays private: it holds the TypeScript packages, the site's code and the documentation: the decision records, the runbook and the research notes. Outside contributions to it cannot be accepted.
+2. **The GitHub organization and repository** for the public repository: decided on 2026-10-12. The specification is public at [https://github.com/furthermachines/enna](https://github.com/furthermachines/enna): the Markdown of its text, its schemas, catalogs, fixtures and test vectors, and `manifest.json`, as the site publishes them under `/spec/`, with the project's documents and `CHANGELOG.md`. Questions and proposals go in its issues; it does not merge pull requests. It is generated from the project's build at each release. The build repository stays private: it holds the TypeScript packages, the site's code and the documentation: the decision records, the runbook and the research notes. Outside contributions to it cannot be accepted.
 3. **A private reporting channel** for security issues, and for conduct reports: decided on 2026-10-12. Security reports go through GitHub's private vulnerability reporting on the public repository, or by email to <security@businessagentprotocol.org> (`SECURITY.md`). Conduct reports go by email to <conduct@businessagentprotocol.org> (`CODE_OF_CONDUCT.md`). The project's owner reads both addresses.
-4. **Counsel review** of how the Personal Agent Protocol is named and attributed: open. It covers the abbreviation PAP, which is this draft's own: PAP's site does not use it, and the draft builds it into identifiers (the `pap` extension, `pap_confirmation`, `pap_account`, `pap_operation_id` and the discovery member `pap`), so renaming them later would be an incompatible change.
+4. **Counsel review** of how the Personal Agent Protocol (Poppy) is named and attributed: open. The part that could not wait is settled: draft 0.2 no longer abbreviates the protocol's name, and the identifiers that held the abbreviation in 0.1 now say `poppy`.
 5. **The Cloudflare account and zone** that serve the site, and the project's control of `businessagentprotocol.org`: confirmed on 2026-10-11.
 6. **The owner's review of all public copy**: open.
 7. **Counsel review of the Source Serif 4 font notice** and its Reserved Font Name ‘Source’, or a change of font: open. The font files, the npm package and the typeface's upstream projects state its holder differently ([the site's third-party notices](https://businessagentprotocol.org/notices/)).

@@ -1,0 +1,29 @@
+{
+  "description": "An evaluation of the first contract revision cites a receipt of the second.",
+  "section": "9.3",
+  "validate": "bundle",
+  "base": "bundle-work-across-revisions.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/13/contract/revision",
+      "value": 1
+    },
+    {
+      "op": "replace",
+      "path": "/13/acceptance",
+      "value": {
+        "decision": "pending"
+      }
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "revision_mismatch",
+      "path": "/13/receipts/6"
+    }
+  ]
+}

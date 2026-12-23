@@ -1,0 +1,23 @@
+{
+  "description": "A status for another binding answers nothing.",
+  "section": "5.5",
+  "validate": "revocation_status",
+  "base": "revocation-status.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/subject/id",
+      "value": "auth_other"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z",
+    "binding": "auth_coding_agent"
+  },
+  "expected": [
+    {
+      "code": "reference_unresolved",
+      "path": "/subject/id"
+    }
+  ]
+}

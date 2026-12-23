@@ -1,0 +1,23 @@
+{
+  "description": "An action under the second contract revision cites the authority bound to the first.",
+  "section": "9.3",
+  "validate": "bundle",
+  "base": "bundle-work-across-revisions.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/12/authority/revision",
+      "value": 1
+    }
+  ],
+  "reseal": "receipts",
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "revision_mismatch",
+      "path": "/12/authority"
+    }
+  ]
+}

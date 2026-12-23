@@ -1,0 +1,27 @@
+{
+  "description": "An action in another format finished in the future.",
+  "section": "9.15",
+  "validate": "bundle",
+  "base": "bundle-contract-and-evaluation.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/2/created_at",
+      "value": "2026-10-19T15:00:10Z"
+    },
+    {
+      "op": "replace",
+      "path": "/1/action_records/0/finished_at",
+      "value": "2026-10-19T15:01:00Z"
+    }
+  ],
+  "options": {
+    "now": "2026-10-19T15:00:30Z"
+  },
+  "expected": [
+    {
+      "code": "timestamp_in_future",
+      "path": "/1/action_records/0/finished_at"
+    }
+  ]
+}

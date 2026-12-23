@@ -1,0 +1,24 @@
+{
+  "description": "An approval collected by the business itself carries no external record.",
+  "section": "5.3",
+  "validate": "object",
+  "base": "authority-binding.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/approvals/0/external",
+      "value": {
+        "operation_id": "op_brand_approvals",
+        "revision": "1792515600-k3Jd9Qx2mW8v",
+        "approver": "user",
+        "approved_at": "2026-10-12T10:15:00Z"
+      }
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/approvals/0/method"
+    }
+  ]
+}

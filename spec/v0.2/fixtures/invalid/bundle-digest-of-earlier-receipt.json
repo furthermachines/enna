@@ -1,0 +1,30 @@
+{
+  "description": "The last receipt falsely states the digest of an earlier one. The link to that digest then names the last receipt, which was created after the one that links to it.",
+  "section": "9.14",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/8/integrity/digest",
+      "value": "sha256:a99dc66fc9697d62ad54553d741a6b7e39c30e9f48ead9bfc5f6c940eccb1f1f"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "chain_broken",
+      "path": "/6/integrity/previous_digest"
+    },
+    {
+      "code": "digest_mismatch",
+      "path": "/8/integrity/digest"
+    },
+    {
+      "code": "digest_mismatch",
+      "path": "/9/receipts/5"
+    }
+  ]
+}

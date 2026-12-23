@@ -1,0 +1,17 @@
+{
+  "description": "A status is no answer from valid_until on.",
+  "section": "5.5",
+  "validate": "revocation_status",
+  "base": "revocation-status.json",
+  "patch": [],
+  "options": {
+    "now": "2026-10-20T00:01:00Z",
+    "binding": "auth_coding_agent"
+  },
+  "expected": [
+    {
+      "code": "reference_unresolved",
+      "path": "/valid_until"
+    }
+  ]
+}

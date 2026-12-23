@@ -1,0 +1,108 @@
+{
+  "description": "The receipt that should settle an unknown outcome has another payload, so in this check it settles nothing, and the replay after it comes too soon. The outcome it records is still the key's final one, so the acceptance is not premature.",
+  "section": "9.11",
+  "validate": "bundle",
+  "base": "bundle-unknown-outcome-settled.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/9/action/payload_digest",
+      "value": "sha256:7777777777777777777777777777777777777777777777777777777777777777"
+    },
+    {
+      "op": "add",
+      "path": "/-",
+      "value": {
+        "protocol_version": "0.2",
+        "type": "execution_receipt",
+        "id": "rcpt_preview_replayed",
+        "created_at": "2026-10-19T12:00:03Z",
+        "scope": {
+          "organization": "harborpine.example",
+          "workspace": "internal",
+          "project": "brand-approvals"
+        },
+        "profile": "software-delivery/0.2",
+        "contract": {
+          "id": "wc_brand_approvals",
+          "revision": 1
+        },
+        "context": {
+          "id": "ctx_brand_approvals",
+          "revision": 1
+        },
+        "authority": {
+          "id": "auth_coding_agent",
+          "revision": 1
+        },
+        "action": {
+          "name": "preview.deploy",
+          "resource": {
+            "type": "preview_environment",
+            "scope": {
+              "organization": "harborpine.example",
+              "workspace": "internal",
+              "project": "brand-approvals"
+            }
+          },
+          "requested_at": "2026-10-13T11:30:00Z",
+          "idempotency_key": "brand-approvals-preview-1",
+          "payload_digest": "sha256:f877baea3633b43df2d10f966e172cf53d9e38dc1a1f7396a1d4bf41c0f2371d"
+        },
+        "actor": {
+          "principal": {
+            "kind": "agent",
+            "id": "https://agents.harborpine.example/coding",
+            "display": "Coding agent"
+          },
+          "performed_by": "agent",
+          "runtime": {
+            "name": "fixture-runtime",
+            "version": "0.1.0"
+          }
+        },
+        "decision": {
+          "result": "permit",
+          "reasons": [],
+          "evaluated_at": "2026-10-19T12:00:01Z",
+          "policy_ref": "harborpine-agent-work@1"
+        },
+        "outcome": {
+          "status": "replayed",
+          "summary": "Returned the result of CI run 812; nothing ran again."
+        },
+        "started_at": "2026-10-19T12:00:02Z",
+        "finished_at": "2026-10-19T12:00:03Z",
+        "cost": {
+          "currency": "USD",
+          "amount": "390.00"
+        },
+        "trace": {
+          "correlation_id": "brand-approvals"
+        },
+        "integrity": {
+          "canonicalization": "rfc8785",
+          "previous_digest": "sha256:85a8883c358e0bf61f17a2f3d7cc273d3b6ed0b6623f8c3736c1a6e96efd1d21",
+          "attestation": {
+            "kind": "none"
+          },
+          "digest": "sha256:cb518e7f646cbff7fa6eaf9cb4f4110eaecc910094133a4d37a2606565df7068"
+        }
+      }
+    }
+  ],
+  "reseal": "receipts",
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "idempotency_conflict",
+      "path": "/11/action/idempotency_key"
+    },
+    {
+      "code": "idempotency_conflict",
+      "path": "/9/action/payload_digest"
+    }
+  ]
+}

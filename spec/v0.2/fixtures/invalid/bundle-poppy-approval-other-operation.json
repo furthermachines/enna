@@ -1,0 +1,22 @@
+{
+  "description": "The person's approval is of another operation than the one the contract mirrors.",
+  "section": "9.5",
+  "validate": "bundle",
+  "base": "bundle-poppy-approval-kept.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/1/approvals/0/external/operation_id",
+      "value": "op_kestrel_refund"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "approval_stale",
+      "path": "/1/approvals/0/external"
+    }
+  ]
+}

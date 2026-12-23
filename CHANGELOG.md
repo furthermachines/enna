@@ -2,6 +2,27 @@
 
 Every change to the specification, its schemas, the reference implementation and the site is listed here. Before 1.0, any draft may change incompatibly with the one before.
 
+## 0.2: second draft, 2026-12-22
+
+Draft 0.2 is incompatible with 0.1, which stays at `/spec/v0.1/`, unchanged. Section 1.4 of the specification lists every rule that changed, section by section. In short:
+
+- **The record.** A record holds one contract with all its revisions, and one receipt chain runs across them. A work contract and an evaluation result are enough to conform; actions may be recorded in other formats and cited (`action_records`).
+- **Judging.** Each criterion says who or what judged it (`judged_by`). A model's judgment has a method of its own, `model_assessment`, and names the model. `subject` names what was judged. An acceptance decision is final.
+- **Authority.** The caller names the binding it acts under. A grant can be tied to one payload or marked `irreversible`. A permit reserves its key, one use and its quoted cost before the action starts. A limit counts, and a denial stands, across revisions of a binding that keep its digest; a limit also counts across everything delegated from it.
+- **Signatures.** One signed statement format covers approvals, receipts and revocation answers. Each published key speaks for one principal, so one agent's key cannot sign for its owner. The format of a revocation answer is defined.
+- **Cancellation** is recorded as the contract's last revision. Nothing reopens work that was accepted, rejected or cancelled, and nothing is revised while an action's outcome is unknown.
+- **The Personal Agent Protocol (Poppy).** The bridge is optional, maps version 1.0, ties an approval to the exact operation revision it was given for, and no longer abbreviates the protocol's name in any identifier.
+- **Mappings** to AAuth, AP2, Agent Action Capsule, TRACE, SCITT, MCP authorization and WIMSE are added, all proposals.
+- **Open questions.** The questions 0.1 left open are answered. Section 17.3 lists what only use can settle.
+
+Also new:
+
+- **Protocol package.** The 0.2 schemas, two more of them (signed statements and the revocation answer), signing and verification of statements, and conformance fixtures, signature vectors and catalogs for 0.2.
+- **Reference runtime.** The rules above, both example scenarios moved to them, and `enna validate --url` in place of `--host`.
+- **Site.** A start page with a checker that runs in the page, a comparison with neighboring protocols, and a blog with a feed. Draft 0.1's pages carry a notice that 0.2 supersedes them.
+- **Public repository.** It holds both drafts, and the release is tagged `v0.2.0`.
+- **Decision records** 0044 to 0048, in the private build repository.
+
 ## 0.1: the reporting addresses, 2026-10-12
 
 - **Decision 3 is decided.** Security reports go through GitHub's private vulnerability reporting on the public repository, which is preferred because it keeps the report and its fix together, or by email to `security@businessagentprotocol.org`. Conduct reports go by email to `conduct@businessagentprotocol.org`. The project's owner reads both addresses. `SECURITY.md`, `CODE_OF_CONDUCT.md`, `GOVERNANCE.md`, both `CONTRIBUTING.md` files, both `README.md` files and the threat model say so. The site's discovery document still names the GitHub form in `contacts.security`.
@@ -83,7 +104,7 @@ When this draft was written, nothing was published: publication waited on the se
 
 Eighteen sections, a conformance checklist and a README that states the folder's file and front matter contract.
 
-- **Overview and conventions.** Status and terms; encoding, names, kind-prefixed identifiers, revisions, references, UTC timestamps, exact decimal money, absent, null and unknown, scope, principals, extensions (`critical` is honoured on objects, envelopes and discovery documents), versions, and digests with one statement of what they show: a verified chain shows the receipts are consistent with each other; a digest shows a record is unchanged only against a digest you already trust, and an edited record can be resealed.
+- **Overview and conventions.** Status and terms; encoding, names, kind-prefixed identifiers, revisions, references, UTC timestamps, exact decimal money, absent, null and unknown, scope, principals, extensions (`critical` is honored on objects, envelopes and discovery documents), versions, and digests with one statement of what they show: a verified chain shows the receipts are consistent with each other; a digest shows a record is unchanged only against a digest you already trust, and an edited record can be resealed.
 - **The five objects.** Work contract, scoped context manifest, authority binding, execution receipt and evaluation result.
   - Stakeholders may be approvers, acceptors, consulted or informed. The contract gives each approver the roles they may approve under (`stakeholders[].approver_roles`), and a role a grant requires counts only for the approver the contract gives it to.
   - An approval covers the contract revision and `binding_digest`, the digest of the whole binding except its approvals and revision bookkeeping, so a change to any grant, the window, the policy, the revocation, the delegation or the credentials makes it stale.

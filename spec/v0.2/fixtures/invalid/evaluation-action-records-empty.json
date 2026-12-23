@@ -1,0 +1,19 @@
+{
+  "description": "A list of action records has at least one.",
+  "section": "7.9",
+  "validate": "object",
+  "base": "evaluation-result.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/action_records",
+      "value": []
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/action_records"
+    }
+  ]
+}

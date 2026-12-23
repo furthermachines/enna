@@ -1,0 +1,37 @@
+{
+  "description": "At Controlled, the same rule holds for a model's judgment.",
+  "section": "9.16",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/9/criteria/0/method",
+      "value": "model_assessment"
+    },
+    {
+      "op": "add",
+      "path": "/9/criteria/0/judged_by",
+      "value": {
+        "kind": "agent",
+        "id": "https://agents.harborpine.example/coding",
+        "display": "Coding agent"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/9/criteria/0/model",
+      "value": "harborpine-coder-2026-09-30"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z",
+    "level": "controlled"
+  },
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/9/criteria/0/limitations"
+    }
+  ]
+}

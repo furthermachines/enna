@@ -1,0 +1,22 @@
+{
+  "description": "An action starts at the instant of the cancellation, which already excludes it.",
+  "section": "9.17",
+  "validate": "bundle",
+  "base": "bundle-cancelled.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/6/cancellation/at",
+      "value": "2026-10-13T11:00:02Z"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "illegal_transition",
+      "path": "/5/started_at"
+    }
+  ]
+}

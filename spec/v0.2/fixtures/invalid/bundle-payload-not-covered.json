@@ -1,0 +1,23 @@
+{
+  "description": "The approved authority covers one exact payload, and the action had another.",
+  "section": "9.7",
+  "validate": "bundle",
+  "base": "bundle-exact-operation.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/2/action/payload_digest",
+      "value": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  ],
+  "reseal": "receipts",
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "authority_insufficient",
+      "path": "/2/action"
+    }
+  ]
+}

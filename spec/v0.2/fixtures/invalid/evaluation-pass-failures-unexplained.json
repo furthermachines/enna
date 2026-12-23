@@ -1,0 +1,19 @@
+{
+  "description": "A criterion passes on a report with failures, and nothing says why.",
+  "section": "7.2",
+  "validate": "object",
+  "base": "evaluation-result.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/criteria/0/evidence/0/counts/failed",
+      "value": 2
+    }
+  ],
+  "expected": [
+    {
+      "code": "evidence_missing",
+      "path": "/criteria/0/limitations"
+    }
+  ]
+}

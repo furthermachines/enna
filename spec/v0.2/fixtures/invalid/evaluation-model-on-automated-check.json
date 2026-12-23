@@ -1,0 +1,19 @@
+{
+  "description": "A model's judgment is never an automated check.",
+  "section": "7.2",
+  "validate": "object",
+  "base": "evaluation-result.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/criteria/0/model",
+      "value": "harborpine-judge-2026-09-30"
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/criteria/0/model"
+    }
+  ]
+}

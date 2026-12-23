@@ -1,0 +1,178 @@
+{
+  "description": "Accepted before the evaluation's first revision was issued.",
+  "section": "9.13",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/-",
+      "value": {
+        "protocol_version": "0.2",
+        "type": "evaluation_result",
+        "id": "eval_brand_approvals",
+        "revision": 1,
+        "created_at": "2026-10-14T10:00:00Z",
+        "scope": {
+          "organization": "harborpine.example",
+          "workspace": "internal",
+          "project": "brand-approvals"
+        },
+        "profile": "software-delivery/0.2",
+        "contract": {
+          "id": "wc_brand_approvals",
+          "revision": 1
+        },
+        "receipts": [
+          {
+            "id": "rcpt_branch",
+            "digest": "sha256:fda832bab0256735be97ea9eaf74f684d570dde615254907066877b73e40cd3d"
+          },
+          {
+            "id": "rcpt_lumen_read_denied",
+            "digest": "sha256:0fa714694e309da34697ffb156162a18a802a566c342820a30119a99290e19a9"
+          },
+          {
+            "id": "rcpt_commit",
+            "digest": "sha256:a99dc66fc9697d62ad54553d741a6b7e39c30e9f48ead9bfc5f6c940eccb1f1f"
+          },
+          {
+            "id": "rcpt_ci",
+            "digest": "sha256:868431f4fcb4c8d0a9f667a98fe78b55beaef6608ac80a665cd8cbc99c07a344"
+          },
+          {
+            "id": "rcpt_pull_request",
+            "digest": "sha256:4bb2c6ae51babdadff34610f5eb0e93e576462e9dab9ee5abd8df4e5fb06eea1"
+          },
+          {
+            "id": "rcpt_preview",
+            "digest": "sha256:49bdbc683572cc72498437d178bde2a7314f5a05d436b66e70e35cc0e1a6f557"
+          }
+        ],
+        "subject": [
+          {
+            "kind": "commit",
+            "ref": "https://git.harborpine.example/collab-app/commit/9c1185a5c5e9fc54612808977ee8f548b2258d31",
+            "digest": "sha1:9c1185a5c5e9fc54612808977ee8f548b2258d31"
+          }
+        ],
+        "evaluator": {
+          "principal": {
+            "kind": "agent",
+            "id": "https://agents.harborpine.example/evaluator",
+            "display": "Evaluator agent"
+          },
+          "name": "harborpine-evaluator",
+          "version": "0.1.0"
+        },
+        "execution": {
+          "status": "complete"
+        },
+        "criteria": [
+          {
+            "criterion_id": "AC-1",
+            "result": "pass",
+            "method": "automated_check",
+            "evidence": [
+              {
+                "kind": "test_report",
+                "ref": "https://ci.harborpine.example/collab-app/runs/812/approval-gate.json",
+                "digest": "sha256:97ab49ed582226109b4f03bf24a7a457ef7afc80e169700fe96fcd6205125965",
+                "summary": "Unapproved publishing is blocked.",
+                "counts": {
+                  "passed": 18,
+                  "failed": 0
+                }
+              }
+            ]
+          },
+          {
+            "criterion_id": "AC-2",
+            "result": "pass",
+            "method": "automated_check",
+            "evidence": [
+              {
+                "kind": "test_report",
+                "ref": "https://ci.harborpine.example/collab-app/runs/812/approval-records.json",
+                "digest": "sha256:0d85ea6c0293a60fa7a8dd6bdad6ac999f883285179a4b1900e892872dbfc916",
+                "summary": "Each approval is recorded.",
+                "counts": {
+                  "passed": 9,
+                  "failed": 0
+                }
+              }
+            ]
+          },
+          {
+            "criterion_id": "AC-3",
+            "result": "pass",
+            "method": "automated_check",
+            "evidence": [
+              {
+                "kind": "test_report",
+                "ref": "https://ci.harborpine.example/collab-app/runs/812/tenant-isolation.json",
+                "digest": "sha256:b154122e627f8df5df4ea965aba0ebff8ee3f3e09d906428950108300233b97a",
+                "summary": "No cross-workspace reads.",
+                "counts": {
+                  "passed": 24,
+                  "failed": 0,
+                  "skipped": 1
+                }
+              }
+            ],
+            "limitations": ["One cross-region case is skipped in the preview environment."]
+          },
+          {
+            "criterion_id": "AC-4",
+            "result": "pass",
+            "method": "human_judgment",
+            "judged_by": {
+              "kind": "person",
+              "id": "dana.whitfield",
+              "issuer": "https://id.harborpine.example",
+              "display": "Dana Whitfield"
+            },
+            "evidence": [
+              {
+                "kind": "review",
+                "ref": "https://git.harborpine.example/collab-app/pull/318#review-1",
+                "digest": "sha256:71c43f40b31947dbf52e012b1a31e991368a27bc880aafcd43dce397901b278a",
+                "summary": "Dana tried the preview and found the flow usable."
+              }
+            ]
+          },
+          {
+            "criterion_id": "AC-5",
+            "result": "unknown",
+            "method": "measurement_window",
+            "evidence": [],
+            "limitations": ["The 30-day window starts only when a pilot client approves."]
+          }
+        ],
+        "technical_result": "pass",
+        "acceptance": {
+          "decision": "pending"
+        },
+        "business_impact": {
+          "status": "unknown",
+          "notes": "Pilot adoption has not been measured; the window starts on pilot approval."
+        },
+        "limitations": ["A passing test suite is not evidence of customer value."]
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/9/acceptance/at",
+      "value": "2026-10-14T09:00:00Z"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "acceptance_premature",
+      "path": "/9/acceptance"
+    }
+  ]
+}

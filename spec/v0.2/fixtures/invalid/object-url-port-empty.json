@@ -1,0 +1,19 @@
+{
+  "description": "A URL with a colon after the host and no port, which RFC 3986 allows and this draft does not.",
+  "section": "2.14",
+  "validate": "object",
+  "base": "work-contract.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/owner/issuer",
+      "value": "https://agents.harborpine.example:/coding"
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/owner/issuer"
+    }
+  ]
+}

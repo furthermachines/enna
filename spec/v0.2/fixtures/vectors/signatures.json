@@ -1,0 +1,1939 @@
+{
+  "draft": "0.2",
+  "defined_in": {
+    "section": "2.18",
+    "url": "https://businessagentprotocol.org/spec/v0.2/conventions/"
+  },
+  "cases": [
+    {
+      "description": "An approval the approver signed, with ES256.",
+      "ok": true,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xyPS5sdkuPqkX0KclRdGZ2nKvbHrEvunMYbPpcxNSqFBgK0C1Aes7RaUH3qal8cO1HlKWcsU4gHhT-S9B0ygSQ"
+    },
+    {
+      "description": "An approval the grantor's organization signed for a decision its own system collected, with EdDSA.",
+      "ok": true,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "DcG9Wz59zwUoVe-lxh6vnz6mhhizogiC--dY0t9c1kM",
+            "kid": "harborpine-2026"
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFZERTQSIsImtpZCI6ImhhcmJvcnBpbmUtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiaWQiOiJoYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoib3JnYW5pemF0aW9uIn0sInN1YmplY3QiOnsiZGlnZXN0Ijoic2hhMjU2OmEzMmEyODQ1OThlNWZjYmYyOTRjMzJhYzg2Yzg5YjU3NmJkOGYxZWRjODBjYmFhNDM2N2I3YzA3ODVkNjc3NzEiLCJpZCI6ImF1dGhfY29kaW5nX2FnZW50In0sInR5cGUiOiJhcHByb3ZhbF9zdGF0ZW1lbnQifQ.TsW7PvT501C3_zzVxc0ulhYSZRLMOCB3S8o7BFmnOxLmnFG5zBL0yJFDLMoYUfXuakRxLHFADp92mAX-2etZAg"
+    },
+    {
+      "description": "The last receipt of a contract's chain, which covers every receipt before it.",
+      "ok": true,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          },
+          {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "DcG9Wz59zwUoVe-lxh6vnz6mhhizogiC--dY0t9c1kM",
+            "kid": "harborpine-2026"
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/bundle-assured.json",
+        "pointer": "/8",
+        "position": 6
+      },
+      "jws": "eyJhbGciOiJFZERTQSIsImtpZCI6ImhhcmJvcnBpbmUtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjYsInByZXZpb3VzX2RpZ2VzdCI6InNoYTI1Njo0YmIyYzZhZTUxYmFiZGFkZmYzNDYxMGY1ZWIwZTkzZTU3NjQ2MmU5ZGFiOWVlNWFiZDhkZjRlNWZiMDZlZWExIiwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTZUMTI6MDA6MDBaIiwic2lnbmVkX2J5Ijp7ImlkIjoiaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6Im9yZ2FuaXphdGlvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1Njo3YjIwM2FjMDc0YjBjZTkzZWExZjkwZWFhMjRiZmJiZTZmZmIwMTRmZjY5MmVjYTRkY2VlZmY2YTlkNGJiMmMwIiwiaWQiOiJyY3B0X3ByZXZpZXcifSwidHlwZSI6InJlY2VpcHRfc3RhdGVtZW50In0.n2GgVfLvNECFMMvoglERY5KxAsljZ-DlpMeEqgB0vq4Mg9UAyqhuGeULRM4_MhIot7OFf4x8hHAXbqkmQ8nvBA"
+    },
+    {
+      "description": "A contract's first receipt, which has position 1 and no previous_digest.",
+      "ok": true,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "DcG9Wz59zwUoVe-lxh6vnz6mhhizogiC--dY0t9c1kM",
+            "kid": "harborpine-2026"
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/bundle-assured.json",
+        "pointer": "/3",
+        "position": 1
+      },
+      "jws": "eyJhbGciOiJFZERTQSIsImtpZCI6ImhhcmJvcnBpbmUtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjEsInByb3RvY29sX3ZlcnNpb24iOiIwLjIiLCJzaWduZWRfYXQiOiIyMDI2LTEwLTE2VDEyOjAwOjAwWiIsInNpZ25lZF9ieSI6eyJpZCI6ImhhcmJvcnBpbmUuZXhhbXBsZSIsImtpbmQiOiJvcmdhbml6YXRpb24ifSwic3ViamVjdCI6eyJkaWdlc3QiOiJzaGEyNTY6ZmRhODMyYmFiMDI1NjczNWJlOTdlYTllYWY3NGY2ODRkNTcwZGRlNjE1MjU0OTA3MDY2ODc3YjczZTQwY2QzZCIsImlkIjoicmNwdF9icmFuY2gifSwidHlwZSI6InJlY2VpcHRfc3RhdGVtZW50In0.wMS6Jyvi5STTX7JDLz-Ia0CwBMDPKSmdvWhHk2Pai0v1Xm6QsGQyXSbq388Zlo2AAP2551r3iv5DrqnzYGxxAA"
+    },
+    {
+      "description": "A receipt that the agent signed with its own key, which the receipt's organization publishes.",
+      "ok": true,
+      "signer": {
+        "kind": "agent",
+        "id": "https://agents.harborpine.example/coding",
+        "display": "Coding agent"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "DcG9Wz59zwUoVe-lxh6vnz6mhhizogiC--dY0t9c1kM",
+            "kid": "harborpine-2026"
+          },
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "blJktrHAsuHC860ZS_UQ5U95uiIJO37J1VsWYd3e6-M",
+            "y": "63_Yz5VqOanG3gKE8VBcs_57imZsaeAN6QqIaVkrAl4",
+            "kid": "coding-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "agent",
+              "id": "https://agents.harborpine.example/coding"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/bundle-assured.json",
+        "pointer": "/8",
+        "position": 6
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImNvZGluZy0yMDI2IiwidHlwIjoiZW5uYStqd3MifQ.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjYsInByZXZpb3VzX2RpZ2VzdCI6InNoYTI1Njo0YmIyYzZhZTUxYmFiZGFkZmYzNDYxMGY1ZWIwZTkzZTU3NjQ2MmU5ZGFiOWVlNWFiZDhkZjRlNWZiMDZlZWExIiwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTZUMTI6MDA6MDBaIiwic2lnbmVkX2J5Ijp7ImRpc3BsYXkiOiJDb2RpbmcgYWdlbnQiLCJpZCI6Imh0dHBzOi8vYWdlbnRzLmhhcmJvcnBpbmUuZXhhbXBsZS9jb2RpbmciLCJraW5kIjoiYWdlbnQifSwic3ViamVjdCI6eyJkaWdlc3QiOiJzaGEyNTY6N2IyMDNhYzA3NGIwY2U5M2VhMWY5MGVhYTI0YmZiYmU2ZmZiMDE0ZmY2OTJlY2E0ZGNlZWZmNmE5ZDRiYjJjMCIsImlkIjoicmNwdF9wcmV2aWV3In0sInR5cGUiOiJyZWNlaXB0X3N0YXRlbWVudCJ9.btdQzyTGCj_y5l9p9UHhS0NXgebcxT8tdfZcVCz32SZvqvQuPE1u88VD_U50tyqWDMsqcTWWvlzGdOPE8alcLA"
+    },
+    {
+      "description": "A receipt signed with an organization's key that names the organization.",
+      "ok": true,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "w1EqMcBgfo6NsimGYyZVDK06dBtU9irnPLwIipaKiG4",
+            "y": "k36Yd9rLC9tuz_IS_Ult4JYyj_zL2tXt5fFBOgdYQV4",
+            "kid": "harborpine-named-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "organization",
+              "id": "harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/bundle-assured.json",
+        "pointer": "/8",
+        "position": 6
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImhhcmJvcnBpbmUtbmFtZWQtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjYsInByZXZpb3VzX2RpZ2VzdCI6InNoYTI1Njo0YmIyYzZhZTUxYmFiZGFkZmYzNDYxMGY1ZWIwZTkzZTU3NjQ2MmU5ZGFiOWVlNWFiZDhkZjRlNWZiMDZlZWExIiwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTZUMTI6MDA6MDBaIiwic2lnbmVkX2J5Ijp7ImlkIjoiaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6Im9yZ2FuaXphdGlvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1Njo3YjIwM2FjMDc0YjBjZTkzZWExZjkwZWFhMjRiZmJiZTZmZmIwMTRmZjY5MmVjYTRkY2VlZmY2YTlkNGJiMmMwIiwiaWQiOiJyY3B0X3ByZXZpZXcifSwidHlwZSI6InJlY2VpcHRfc3RhdGVtZW50In0.nC8ArzEaPr0PcoUfLQkJ0BjL4Ayhi00MDshRy2LomnupbcCscwlD_mtZADAQMP3B3R0080YTiK-rrRKIOTUnXw"
+    },
+    {
+      "description": "A revocation status its publisher signed.",
+      "ok": true,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "lBS-UuGdhYCIguKh4foojy0IJ3L3oiwNVlNeUVKn27Y",
+            "y": "EvHTglkdZ_97QYg8z7Gwps8Ns6cgYfuXUSQ7jwowax4",
+            "kid": "harborpine-2026"
+          }
+        ]
+      },
+      "about": {
+        "revocation_status": {
+          "binding": "auth_coding_agent",
+          "now": "2026-10-20T00:00:00Z"
+        }
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImhhcmJvcnBpbmUtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTE5VDIzOjU5OjMwWiIsInByb3RvY29sX3ZlcnNpb24iOiIwLjIiLCJyZWFzb24iOiJUaGUgcGlsb3QgZW5kZWQuIiwicmV2b2tlZF9hdCI6IjIwMjYtMTAtMThUMTY6MDA6MDBaIiwicmV2b2tlZF9ieSI6eyJkaXNwbGF5IjoiRGFuYSBXaGl0ZmllbGQiLCJpZCI6ImRhbmEud2hpdGZpZWxkIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sInN0YXR1cyI6InJldm9rZWQiLCJzdWJqZWN0Ijp7ImlkIjoiYXV0aF9jb2RpbmdfYWdlbnQifSwidHlwZSI6InJldm9jYXRpb25fc3RhdHVzIiwidmFsaWRfdW50aWwiOiIyMDI2LTEwLTIwVDAwOjAxOjAwWiJ9.4a0OxXvtL9QkqFMQmcYgqFMPTcDa5UH8cUlU_2RZFZVGWHBzJ93C9vnyGGQljEmaDacRHlgFEfcUb0eTaE7rpw"
+    },
+    {
+      "description": "The payload changed after it was signed.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJkZW5pZWQiLCJleHBpcmVzX2F0IjoiMjAyNi0xMC0xOVQxMDoxNTowMFoiLCJpZCI6ImFwcl9wcml5YV9icmFuZF9hcHByb3ZhbHMiLCJtZXRob2QiOiJpbnRlcmFjdGl2ZSJ9LCJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwic2lnbmVkX2J5Ijp7ImRpc3BsYXkiOiJQcml5YSBSYW1hbiIsImlkIjoicHJpeWEucmFtYW4iLCJpc3N1ZXIiOiJodHRwczovL2lkLmhhcmJvcnBpbmUuZXhhbXBsZSIsImtpbmQiOiJwZXJzb24ifSwic3ViamVjdCI6eyJkaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImlkIjoiYXV0aF9jb2RpbmdfYWdlbnQifSwidHlwZSI6ImFwcHJvdmFsX3N0YXRlbWVudCJ9.xyPS5sdkuPqkX0KclRdGZ2nKvbHrEvunMYbPpcxNSqFBgK0C1Aes7RaUH3qal8cO1HlKWcsU4gHhT-S9B0ygSQ"
+    },
+    {
+      "description": "The signature is another statement's.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.TmoLoo9UOIWSH5ob0zH2VIY_lYVJjU2O0tvcgcU1wwFb_4_ufmNCDytfhWr1E8iIdFJEPzOhhNAPESziwYtXwQ"
+    },
+    {
+      "description": "Two parts instead of three.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0"
+    },
+    {
+      "description": "A signature with base64 padding.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xyPS5sdkuPqkX0KclRdGZ2nKvbHrEvunMYbPpcxNSqFBgK0C1Aes7RaUH3qal8cO1HlKWcsU4gHhT-S9B0ygSQ=="
+    },
+    {
+      "description": "An empty signature.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0."
+    },
+    {
+      "description": "The algorithm none, with no signature.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJub25lIiwia2lkIjoicHJpeWEtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0."
+    },
+    {
+      "description": "The symmetric algorithm HS256, keyed with the text of the public key.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJIUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.-8tZCo74LfPTJSN_85KI3EGrmnQNsPexxIxQSYFMgIw"
+    },
+    {
+      "description": "An algorithm that is not allowed, over a good ES256 signature.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzM4NCIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xGxWooONuqcLUTdZf0hjgmWskNT6j0ULIlhdWRk2lJWfM13HWuZbgsptrxuXAzKiScJJODvjr1JyKlIVfeRIcg"
+    },
+    {
+      "description": "A typ that names another kind of JWS.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJKV1QifQ.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.GxRWFn6yktlBYYKy8SAAAk8JzmPLvUw9dkwLCNZUauhxhmnwkiOhcgdJFXkbmb8A91rlDajcz6xVH5aXbg1P-Q"
+    },
+    {
+      "description": "No typ.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYifQ.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xZ4ViPHE510ICMyPRORlF9qIzxYFiUFNxpw8OSIYn-xV1AypvCoEqS_Xz0EYk4ElIdq6RuRS766z1vMD0DMcmw"
+    },
+    {
+      "description": "No kid.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsInR5cCI6ImVubmErandzIn0.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.7-14lv-9yab9ipebfIF_sd-ZZVskldzCQMQvejwrMp7Vcz_ybVceLP9xJ5MW7DxhfmYhy4kTJqqfH9Y7lb_BeQ"
+    },
+    {
+      "description": "A kid the signer's key set does not hold.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjUiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.Hdq87U3fHsVNjq_PxGYqL2o_n0AuFeQCC-6drsR_CIn39sr3AAKnSiMZhN8A670To7weUQiJLjc2IHhy6GdaCQ"
+    },
+    {
+      "description": "A header with crit.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyIsImNyaXQiOlsiZXhwIl0sImV4cCI6MX0.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.fxHW-GlSUU48sr-SJwCgXZcDOrXR_Q9oioIECjKeAwhucNVzmpLeNCxB3je6jva_tqOO-6smA__DoreMSeVTug"
+    },
+    {
+      "description": "A header that carries its own key.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyIsImp3ayI6eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2IiwieCI6IkpQREN5WkRLUFhueWV4aHlReGE3R08weW5nWEFtdHBYME9hY0ZIT0tDTm8iLCJ5IjoiVHVfQXc3c3hhV0poREJvbXRxc2JGNGxZM0l5NHd1cDRYTVVIMnBGZnBpayIsImtpZCI6InByaXlhLTIwMjYiLCJidXNpbmVzc2FnZW50cHJvdG9jb2wub3JnL3ByaW5jaXBhbCI6eyJraW5kIjoicGVyc29uIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIn19fQ.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.OkgHvUGz-9F0rbSDl284okCaL-ZL_lafBBBmeHsIeE5zDx601Yri5yFAowxi-RZE-1PGubu25zI7NKxEJPrUMQ"
+    },
+    {
+      "description": "A header that says where to fetch the key.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyIsImprdSI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlL2tleXMuanNvbiJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.QwQStTc1CQHUwUkr_jJmV_bQSfMb6AJsj2riwYj17b9_x_2kp7KPe11QikV-3gBk-ZVbwiTx2BPpxqrws4DCDA"
+    },
+    {
+      "description": "A header that says where to fetch a certificate.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyIsIng1dSI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlL2NlcnQucGVtIn0.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.-xicaNGmBHnugATMKIM_NrODgKU7-3w6u96-pISwdi9VtREWXWtMzsH4ZzQsODRAuksN7yFWlFZ_VZA3DyouqA"
+    },
+    {
+      "description": "A header that carries a certificate.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyIsIng1YyI6WyJNSUlCIl19.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.BKIlMfYtr6ASb4w61WEzfKXNGJvgybAJxETjdTG9k02GjCV4uBGdOT5mtH7ROoIr8aBhK45dOLD8fu-iwHYRPQ"
+    },
+    {
+      "description": "A header with a repeated member.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJKV1QiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.h0js9vGjbU2WzHwGDj5mS_4DJvtNs5yAfWo9RMq9bgFeued8-wyId1Np6--TOlHktMcz7Sya8QxEryVz0sU1oQ"
+    },
+    {
+      "description": "A header that is not an object.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "W10.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.RiQX4MuTEhIguue_iXf1c5K357QZAORaZezTqso5T3G6ZcBXz0U2xsKFtNHObjoYqsjM8JxEql3Le9Fdys16_w"
+    },
+    {
+      "description": "Signed with another person's key under the same kid.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.DwaT2yN_EYVIuvSzY8k10G6k2dFH9wY9D6nx3xx14FzJ-VAVMAsufLGCzZbWY4YtLU9RJWeir39dWMKLvtpnng"
+    },
+    {
+      "description": "The algorithm EdDSA with an elliptic curve key.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFZERTQSIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xQF29mocpixrBnEc7a8MOy8kGO5yYPym5TOYcg1paqqaM81_-w8fmcGzh7S2RDgaKm57NuCtwaWoa7Di93FKtw"
+    },
+    {
+      "description": "A payload with a space, so it is not in its RFC 8785 form.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6IHsiYXBwcm92ZXIiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJhcHByb3Zlcl9yb2xlIjoicHJvZHVjdF9tYW5hZ2VyIiwiY292ZXJzIjp7ImJpbmRpbmdfZGlnZXN0Ijoic2hhMjU2OmEzMmEyODQ1OThlNWZjYmYyOTRjMzJhYzg2Yzg5YjU3NmJkOGYxZWRjODBjYmFhNDM2N2I3YzA3ODVkNjc3NzEiLCJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfX0sImRlY2lkZWRfYXQiOiIyMDI2LTEwLTEyVDEwOjE1OjAwWiIsImRlY2lzaW9uIjoiYXBwcm92ZWQiLCJleHBpcmVzX2F0IjoiMjAyNi0xMC0xOVQxMDoxNTowMFoiLCJpZCI6ImFwcl9wcml5YV9icmFuZF9hcHByb3ZhbHMiLCJtZXRob2QiOiJpbnRlcmFjdGl2ZSJ9LCJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwic2lnbmVkX2J5Ijp7ImRpc3BsYXkiOiJQcml5YSBSYW1hbiIsImlkIjoicHJpeWEucmFtYW4iLCJpc3N1ZXIiOiJodHRwczovL2lkLmhhcmJvcnBpbmUuZXhhbXBsZSIsImtpbmQiOiJwZXJzb24ifSwic3ViamVjdCI6eyJkaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImlkIjoiYXV0aF9jb2RpbmdfYWdlbnQifSwidHlwZSI6ImFwcHJvdmFsX3N0YXRlbWVudCJ9.BDUUVnD6yWdzyP9TLzpbDsJrrYRbKHKXhWe664el9xIO7ao9xYi43NbtSAyiSHLFxpCVnPn17o9XYD_Ww6oWZw"
+    },
+    {
+      "description": "A payload with its members out of order, so it is not in its RFC 8785 form.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwidHlwZSI6ImFwcHJvdmFsX3N0YXRlbWVudCIsInNpZ25lZF9ieSI6eyJraW5kIjoicGVyc29uIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwiZGlzcGxheSI6IlByaXlhIFJhbWFuIn0sInNpZ25lZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiY29udHJhY3QiOnsiaWQiOiJ3Y19icmFuZF9hcHByb3ZhbHMiLCJyZXZpc2lvbiI6MX0sInN1YmplY3QiOnsiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCIsImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIn0sImFwcHJvdmFsIjp7ImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsImFwcHJvdmVyIjp7ImtpbmQiOiJwZXJzb24iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJkaXNwbGF5IjoiUHJpeWEgUmFtYW4ifSwiYXBwcm92ZXJfcm9sZSI6InByb2R1Y3RfbWFuYWdlciIsImRlY2lzaW9uIjoiYXBwcm92ZWQiLCJkZWNpZGVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJleHBpcmVzX2F0IjoiMjAyNi0xMC0xOVQxMDoxNTowMFoiLCJjb3ZlcnMiOnsiY29udHJhY3QiOnsiaWQiOiJ3Y19icmFuZF9hcHByb3ZhbHMiLCJyZXZpc2lvbiI6MX0sImJpbmRpbmdfZGlnZXN0Ijoic2hhMjU2OmEzMmEyODQ1OThlNWZjYmYyOTRjMzJhYzg2Yzg5YjU3NmJkOGYxZWRjODBjYmFhNDM2N2I3YzA3ODVkNjc3NzEifSwibWV0aG9kIjoiaW50ZXJhY3RpdmUifX0.awylx-MdJwhLLTo0x2RxwHSvbxFBVCUt_f_F6yIAPmiv5T23SlUq0AfDqYaBGumZLyKR88yaV3_hY8KUQTA9rQ"
+    },
+    {
+      "description": "A payload with a member the statement does not define.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJub3RlIjoieCIsInByb3RvY29sX3ZlcnNpb24iOiIwLjIiLCJzaWduZWRfYXQiOiIyMDI2LTEwLTEyVDEwOjE1OjAwWiIsInNpZ25lZF9ieSI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sInN1YmplY3QiOnsiZGlnZXN0Ijoic2hhMjU2OmEzMmEyODQ1OThlNWZjYmYyOTRjMzJhYzg2Yzg5YjU3NmJkOGYxZWRjODBjYmFhNDM2N2I3YzA3ODVkNjc3NzEiLCJpZCI6ImF1dGhfY29kaW5nX2FnZW50In0sInR5cGUiOiJhcHByb3ZhbF9zdGF0ZW1lbnQifQ.b2CwCTQTPgaSODBSlAuFWOAXEutnQ3HYmSXz5sCJhxLRx7P6Xu2MCdj7wFBV_f5JWrR-EUqw70fv3pKRwStKpQ"
+    },
+    {
+      "description": "A payload in another protocol version.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4zIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.mZ8T933ykUeBVyJcL9ZFrbSV5WArH-fGvON3gnOXItfQLQCYU4gHpULzxdIsBNHIGlB7IXnEOXDdTrTBXuiZ2g"
+    },
+    {
+      "description": "An approval statement about another version of the binding.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjowMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.GKhEG4zXngV4XP2b5w9-S992tEUszzaVOqQYxGFogkwkvAlG4g34pA2LVJAku-l8qGvbVL--sEXw6pYnrRLNtQ"
+    },
+    {
+      "description": "An approval statement about another binding.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX290aGVyIn0sInR5cGUiOiJhcHByb3ZhbF9zdGF0ZW1lbnQifQ.BVRbkFXNhF83wVtu9fpX4Fps4JHbXPP6LF_pAQ_ueVRBuxNGz961byppt-jkJwKmoKrTudcoJ3ERuQBNlScIiw"
+    },
+    {
+      "description": "An approval statement about another contract revision.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjJ9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.uczIOGWCyDM-pGC1Wj4SSokS4JikZpWpR7J8F0UI0ugA2Ix5xrDwNJkBdjf6G8SpT9RXebFH7wPbTeifXONvIQ"
+    },
+    {
+      "description": "An approval statement whose decision is not the one the binding holds.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJkZW5pZWQiLCJleHBpcmVzX2F0IjoiMjAyNi0xMC0xOVQxMDoxNTowMFoiLCJpZCI6ImFwcl9wcml5YV9icmFuZF9hcHByb3ZhbHMiLCJtZXRob2QiOiJpbnRlcmFjdGl2ZSJ9LCJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwic2lnbmVkX2J5Ijp7ImRpc3BsYXkiOiJQcml5YSBSYW1hbiIsImlkIjoicHJpeWEucmFtYW4iLCJpc3N1ZXIiOiJodHRwczovL2lkLmhhcmJvcnBpbmUuZXhhbXBsZSIsImtpbmQiOiJwZXJzb24ifSwic3ViamVjdCI6eyJkaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImlkIjoiYXV0aF9jb2RpbmdfYWdlbnQifSwidHlwZSI6ImFwcHJvdmFsX3N0YXRlbWVudCJ9.a6c4sUImydu0EsMWJ7lUOCRy6_sm2vuuoFBdSVpjmBPpXB6h0SPYRzwi4sAYcEEnWI8zhKVAAVK8g2KO-YZ-bw"
+    },
+    {
+      "description": "Signed by someone who is neither the approver nor the grantor's organization.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "dana.whitfield",
+        "issuer": "https://id.harborpine.example",
+        "display": "Dana Whitfield"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "_fOJ4hNVQGjw_qEhVmCgYT2_jIVpcyicZL7dij1UF0M",
+            "y": "6XuEy_MOyT8_DdmQzAqhL7mKIdPS5VQF7w4TO5PERcg",
+            "kid": "dana-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "dana.whitfield",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImRhbmEtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IkRhbmEgV2hpdGZpZWxkIiwiaWQiOiJkYW5hLndoaXRmaWVsZCIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.kRPKSbZiWoduzFyGi-B-sT3LdKEmtFYfj4nnBd8j7vO2dcpqAueDR4u4uLMuwVQQscMbm_jI4Ixr21z9VyD3uA"
+    },
+    {
+      "description": "A statement that names another signer than the one whose keys verify it.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiaWQiOiJoYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoib3JnYW5pemF0aW9uIn0sInN1YmplY3QiOnsiZGlnZXN0Ijoic2hhMjU2OmEzMmEyODQ1OThlNWZjYmYyOTRjMzJhYzg2Yzg5YjU3NmJkOGYxZWRjODBjYmFhNDM2N2I3YzA3ODVkNjc3NzEiLCJpZCI6ImF1dGhfY29kaW5nX2FnZW50In0sInR5cGUiOiJhcHByb3ZhbF9zdGF0ZW1lbnQifQ.I1ciDXyjC2b7qXDMiadTjrSlL5ZQ3FtmrC6JAvIJ8RicZ7GZKFZ6_aqyNjNB-wG4Tjy0Mvr0oLPNaF9hGMZUlQ"
+    },
+    {
+      "description": "A receipt statement at another position in the chain.",
+      "ok": false,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "DcG9Wz59zwUoVe-lxh6vnz6mhhizogiC--dY0t9c1kM",
+            "kid": "harborpine-2026"
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/bundle-assured.json",
+        "pointer": "/8",
+        "position": 6
+      },
+      "jws": "eyJhbGciOiJFZERTQSIsImtpZCI6ImhhcmJvcnBpbmUtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjUsInByZXZpb3VzX2RpZ2VzdCI6InNoYTI1Njo0YmIyYzZhZTUxYmFiZGFkZmYzNDYxMGY1ZWIwZTkzZTU3NjQ2MmU5ZGFiOWVlNWFiZDhkZjRlNWZiMDZlZWExIiwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTZUMTI6MDA6MDBaIiwic2lnbmVkX2J5Ijp7ImlkIjoiaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6Im9yZ2FuaXphdGlvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1Njo3YjIwM2FjMDc0YjBjZTkzZWExZjkwZWFhMjRiZmJiZTZmZmIwMTRmZjY5MmVjYTRkY2VlZmY2YTlkNGJiMmMwIiwiaWQiOiJyY3B0X3ByZXZpZXcifSwidHlwZSI6InJlY2VpcHRfc3RhdGVtZW50In0.5wyCGr-KKdU4UHlX4alltdC40kSVPL7cpE-DOTesuQ8m-7wr-_5TxT4FongQYR3BsX5QAXoM5mzb0x4ecV2RBg"
+    },
+    {
+      "description": "A receipt statement that names another previous receipt.",
+      "ok": false,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "DcG9Wz59zwUoVe-lxh6vnz6mhhizogiC--dY0t9c1kM",
+            "kid": "harborpine-2026"
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/bundle-assured.json",
+        "pointer": "/8",
+        "position": 6
+      },
+      "jws": "eyJhbGciOiJFZERTQSIsImtpZCI6ImhhcmJvcnBpbmUtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjYsInByZXZpb3VzX2RpZ2VzdCI6InNoYTI1NjowMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwIiwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTZUMTI6MDA6MDBaIiwic2lnbmVkX2J5Ijp7ImlkIjoiaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6Im9yZ2FuaXphdGlvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1Njo3YjIwM2FjMDc0YjBjZTkzZWExZjkwZWFhMjRiZmJiZTZmZmIwMTRmZjY5MmVjYTRkY2VlZmY2YTlkNGJiMmMwIiwiaWQiOiJyY3B0X3ByZXZpZXcifSwidHlwZSI6InJlY2VpcHRfc3RhdGVtZW50In0.wj8NfDKIowunSSofvA7ZfTtP97cY4nz85i_KcsDSbq5S3Z-uzUVM70YrmCI71E5RW_CGNzH09Ec2urMSELAuAg"
+    },
+    {
+      "description": "A receipt statement about another receipt of the chain.",
+      "ok": false,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "DcG9Wz59zwUoVe-lxh6vnz6mhhizogiC--dY0t9c1kM",
+            "kid": "harborpine-2026"
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/bundle-assured.json",
+        "pointer": "/8",
+        "position": 6
+      },
+      "jws": "eyJhbGciOiJFZERTQSIsImtpZCI6ImhhcmJvcnBpbmUtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjEsInByb3RvY29sX3ZlcnNpb24iOiIwLjIiLCJzaWduZWRfYXQiOiIyMDI2LTEwLTE2VDEyOjAwOjAwWiIsInNpZ25lZF9ieSI6eyJpZCI6ImhhcmJvcnBpbmUuZXhhbXBsZSIsImtpbmQiOiJvcmdhbml6YXRpb24ifSwic3ViamVjdCI6eyJkaWdlc3QiOiJzaGEyNTY6ZmRhODMyYmFiMDI1NjczNWJlOTdlYTllYWY3NGY2ODRkNTcwZGRlNjE1MjU0OTA3MDY2ODc3YjczZTQwY2QzZCIsImlkIjoicmNwdF9icmFuY2gifSwidHlwZSI6InJlY2VpcHRfc3RhdGVtZW50In0.wMS6Jyvi5STTX7JDLz-Ia0CwBMDPKSmdvWhHk2Pai0v1Xm6QsGQyXSbq388Zlo2AAP2551r3iv5DrqnzYGxxAA"
+    },
+    {
+      "description": "A receipt statement after the first with no previous_digest.",
+      "ok": false,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "DcG9Wz59zwUoVe-lxh6vnz6mhhizogiC--dY0t9c1kM",
+            "kid": "harborpine-2026"
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/bundle-assured.json",
+        "pointer": "/8",
+        "position": 6
+      },
+      "jws": "eyJhbGciOiJFZERTQSIsImtpZCI6ImhhcmJvcnBpbmUtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjYsInByb3RvY29sX3ZlcnNpb24iOiIwLjIiLCJzaWduZWRfYXQiOiIyMDI2LTEwLTE2VDEyOjAwOjAwWiIsInNpZ25lZF9ieSI6eyJpZCI6ImhhcmJvcnBpbmUuZXhhbXBsZSIsImtpbmQiOiJvcmdhbml6YXRpb24ifSwic3ViamVjdCI6eyJkaWdlc3QiOiJzaGEyNTY6N2IyMDNhYzA3NGIwY2U5M2VhMWY5MGVhYTI0YmZiYmU2ZmZiMDE0ZmY2OTJlY2E0ZGNlZWZmNmE5ZDRiYjJjMCIsImlkIjoicmNwdF9wcmV2aWV3In0sInR5cGUiOiJyZWNlaXB0X3N0YXRlbWVudCJ9.xQCYlfbYxMey38EEhUzKImHgZMwYwCY26_InB4YBRQ7XpQiBiT3ALeFJ0ORHuv5dL5v5_xCKpaV8J4ekhxLmBg"
+    },
+    {
+      "description": "An approval statement in place of a receipt statement.",
+      "ok": false,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "DcG9Wz59zwUoVe-lxh6vnz6mhhizogiC--dY0t9c1kM",
+            "kid": "harborpine-2026"
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/bundle-assured.json",
+        "pointer": "/8",
+        "position": 6
+      },
+      "jws": "eyJhbGciOiJFZERTQSIsImtpZCI6ImhhcmJvcnBpbmUtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xNlQxMjowMDowMFoiLCJzaWduZWRfYnkiOnsiaWQiOiJoYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoib3JnYW5pemF0aW9uIn0sInN1YmplY3QiOnsiZGlnZXN0Ijoic2hhMjU2OmEzMmEyODQ1OThlNWZjYmYyOTRjMzJhYzg2Yzg5YjU3NmJkOGYxZWRjODBjYmFhNDM2N2I3YzA3ODVkNjc3NzEiLCJpZCI6ImF1dGhfY29kaW5nX2FnZW50In0sInR5cGUiOiJhcHByb3ZhbF9zdGF0ZW1lbnQifQ.7cRTpqYKxtuN06QufVdCEzTz2he0ebbaxq21vn1bFWO3Q_LRat-AlmZn90Eawd9Cl3ySHQeWS2BsQMV9CF6AAQ"
+    },
+    {
+      "description": "A receipt statement in place of an approval statement.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjYsInByZXZpb3VzX2RpZ2VzdCI6InNoYTI1Njo0YmIyYzZhZTUxYmFiZGFkZmYzNDYxMGY1ZWIwZTkzZTU3NjQ2MmU5ZGFiOWVlNWFiZDhkZjRlNWZiMDZlZWExIiwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTZUMTI6MDA6MDBaIiwic2lnbmVkX2J5Ijp7ImRpc3BsYXkiOiJQcml5YSBSYW1hbiIsImlkIjoicHJpeWEucmFtYW4iLCJpc3N1ZXIiOiJodHRwczovL2lkLmhhcmJvcnBpbmUuZXhhbXBsZSIsImtpbmQiOiJwZXJzb24ifSwic3ViamVjdCI6eyJkaWdlc3QiOiJzaGEyNTY6N2IyMDNhYzA3NGIwY2U5M2VhMWY5MGVhYTI0YmZiYmU2ZmZiMDE0ZmY2OTJlY2E0ZGNlZWZmNmE5ZDRiYjJjMCIsImlkIjoicmNwdF9wcmV2aWV3In0sInR5cGUiOiJyZWNlaXB0X3N0YXRlbWVudCJ9.VZf3xxv61NFDqRfCq5y1s7glnNaYD3Nx4Zysu9-9QITZR9lK3E2SyjyJDVz-n58sq7NiYsK4_bNRLmTBQFhYjQ"
+    },
+    {
+      "description": "A revocation status signed with a key its publisher did not publish.",
+      "ok": false,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "DcG9Wz59zwUoVe-lxh6vnz6mhhizogiC--dY0t9c1kM",
+            "kid": "harborpine-2026"
+          }
+        ]
+      },
+      "about": {
+        "revocation_status": {
+          "binding": "auth_coding_agent",
+          "now": "2026-10-20T00:00:00Z"
+        }
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImhhcmJvcnBpbmUtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTE5VDIzOjU5OjMwWiIsInByb3RvY29sX3ZlcnNpb24iOiIwLjIiLCJyZWFzb24iOiJUaGUgcGlsb3QgZW5kZWQuIiwicmV2b2tlZF9hdCI6IjIwMjYtMTAtMThUMTY6MDA6MDBaIiwicmV2b2tlZF9ieSI6eyJkaXNwbGF5IjoiRGFuYSBXaGl0ZmllbGQiLCJpZCI6ImRhbmEud2hpdGZpZWxkIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sInN0YXR1cyI6InJldm9rZWQiLCJzdWJqZWN0Ijp7ImlkIjoiYXV0aF9jb2RpbmdfYWdlbnQifSwidHlwZSI6InJldm9jYXRpb25fc3RhdHVzIiwidmFsaWRfdW50aWwiOiIyMDI2LTEwLTIwVDAwOjAxOjAwWiJ9.sbMTIjN_qmLU9R_yQRmes67OIHJ7KZ_SpJGf-q6RYAHW7g5cBRODrWjcC-pB_uzm1s4hPs49GXc39MPA0UeT3A"
+    },
+    {
+      "description": "A statement in place of a revocation status.",
+      "ok": false,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "lBS-UuGdhYCIguKh4foojy0IJ3L3oiwNVlNeUVKn27Y",
+            "y": "EvHTglkdZ_97QYg8z7Gwps8Ns6cgYfuXUSQ7jwowax4",
+            "kid": "harborpine-2026"
+          }
+        ]
+      },
+      "about": {
+        "revocation_status": {
+          "binding": "auth_coding_agent",
+          "now": "2026-10-20T00:00:00Z"
+        }
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImhhcmJvcnBpbmUtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjYsInByZXZpb3VzX2RpZ2VzdCI6InNoYTI1Njo0YmIyYzZhZTUxYmFiZGFkZmYzNDYxMGY1ZWIwZTkzZTU3NjQ2MmU5ZGFiOWVlNWFiZDhkZjRlNWZiMDZlZWExIiwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTZUMTI6MDA6MDBaIiwic2lnbmVkX2J5Ijp7ImlkIjoiaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6Im9yZ2FuaXphdGlvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1Njo3YjIwM2FjMDc0YjBjZTkzZWExZjkwZWFhMjRiZmJiZTZmZmIwMTRmZjY5MmVjYTRkY2VlZmY2YTlkNGJiMmMwIiwiaWQiOiJyY3B0X3ByZXZpZXcifSwidHlwZSI6InJlY2VpcHRfc3RhdGVtZW50In0.ejPLul30T-W3WTfNWltpIeo5uF7v3tEVtH8XfM7kjKY4zfsFW-9cccsmsppQNm-lktJR_Pqdb2NrVhhdI-en8A"
+    },
+    {
+      "description": "A person's statement, with a key that does not name the person it speaks for.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026"
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xyPS5sdkuPqkX0KclRdGZ2nKvbHrEvunMYbPpcxNSqFBgK0C1Aes7RaUH3qal8cO1HlKWcsU4gHhT-S9B0ygSQ"
+    },
+    {
+      "description": "A person's statement, with a key that names a person of that ID at another issuer.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.aster-foods.example",
+              "display": "Priya Raman"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xyPS5sdkuPqkX0KclRdGZ2nKvbHrEvunMYbPpcxNSqFBgK0C1Aes7RaUH3qal8cO1HlKWcsU4gHhT-S9B0ygSQ"
+    },
+    {
+      "description": "Another person of the same issuer signs in the approver's name, with their own key.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          },
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "_fOJ4hNVQGjw_qEhVmCgYT2_jIVpcyicZL7dij1UF0M",
+            "y": "6XuEy_MOyT8_DdmQzAqhL7mKIdPS5VQF7w4TO5PERcg",
+            "kid": "dana-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "dana.whitfield",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImRhbmEtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.275UMGuh7aZgUNl8vl4JU3SALL7M_Xv05Mfvzb09jEkYy745ZwYHTbxFscq_vr5wCC3U2dmjtUATzIiaZSF80Q"
+    },
+    {
+      "description": "A key that states its use, its operations and its algorithm, all of which allow it.",
+      "ok": true,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            },
+            "use": "sig",
+            "key_ops": ["verify"],
+            "alg": "ES256"
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xyPS5sdkuPqkX0KclRdGZ2nKvbHrEvunMYbPpcxNSqFBgK0C1Aes7RaUH3qal8cO1HlKWcsU4gHhT-S9B0ygSQ"
+    },
+    {
+      "description": "A key whose use is encryption.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            },
+            "use": "enc"
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xyPS5sdkuPqkX0KclRdGZ2nKvbHrEvunMYbPpcxNSqFBgK0C1Aes7RaUH3qal8cO1HlKWcsU4gHhT-S9B0ygSQ"
+    },
+    {
+      "description": "A key whose operations do not hold verify.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            },
+            "key_ops": ["sign"]
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xyPS5sdkuPqkX0KclRdGZ2nKvbHrEvunMYbPpcxNSqFBgK0C1Aes7RaUH3qal8cO1HlKWcsU4gHhT-S9B0ygSQ"
+    },
+    {
+      "description": "A key that states another algorithm than the header's.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            },
+            "alg": "ES384"
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xyPS5sdkuPqkX0KclRdGZ2nKvbHrEvunMYbPpcxNSqFBgK0C1Aes7RaUH3qal8cO1HlKWcsU4gHhT-S9B0ygSQ"
+    },
+    {
+      "description": "A key whose operations repeat verify, which RFC 7517 forbids.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            },
+            "key_ops": ["verify", "verify"]
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xyPS5sdkuPqkX0KclRdGZ2nKvbHrEvunMYbPpcxNSqFBgK0C1Aes7RaUH3qal8cO1HlKWcsU4gHhT-S9B0ygSQ"
+    },
+    {
+      "description": "A key whose principal holds more than its kind, id and issuer, which nobody compares.",
+      "ok": true,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example",
+              "display": "P. Raman",
+              "team": "Product"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xyPS5sdkuPqkX0KclRdGZ2nKvbHrEvunMYbPpcxNSqFBgK0C1Aes7RaUH3qal8cO1HlKWcsU4gHhT-S9B0ygSQ"
+    },
+    {
+      "description": "A key that states the algorithm Ed25519, another name for the EdDSA this draft allows.",
+      "ok": true,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "DcG9Wz59zwUoVe-lxh6vnz6mhhizogiC--dY0t9c1kM",
+            "kid": "harborpine-2026",
+            "alg": "Ed25519"
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/bundle-assured.json",
+        "pointer": "/8",
+        "position": 6
+      },
+      "jws": "eyJhbGciOiJFZERTQSIsImtpZCI6ImhhcmJvcnBpbmUtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjYsInByZXZpb3VzX2RpZ2VzdCI6InNoYTI1Njo0YmIyYzZhZTUxYmFiZGFkZmYzNDYxMGY1ZWIwZTkzZTU3NjQ2MmU5ZGFiOWVlNWFiZDhkZjRlNWZiMDZlZWExIiwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTZUMTI6MDA6MDBaIiwic2lnbmVkX2J5Ijp7ImlkIjoiaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6Im9yZ2FuaXphdGlvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1Njo3YjIwM2FjMDc0YjBjZTkzZWExZjkwZWFhMjRiZmJiZTZmZmIwMTRmZjY5MmVjYTRkY2VlZmY2YTlkNGJiMmMwIiwiaWQiOiJyY3B0X3ByZXZpZXcifSwidHlwZSI6InJlY2VpcHRfc3RhdGVtZW50In0.n2GgVfLvNECFMMvoglERY5KxAsljZ-DlpMeEqgB0vq4Mg9UAyqhuGeULRM4_MhIot7OFf4x8hHAXbqkmQ8nvBA"
+    },
+    {
+      "description": "An organization's statement, with a key whose principal is null, which speaks for nobody.",
+      "ok": false,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "DcG9Wz59zwUoVe-lxh6vnz6mhhizogiC--dY0t9c1kM",
+            "kid": "harborpine-2026",
+            "businessagentprotocol.org/principal": null
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/bundle-assured.json",
+        "pointer": "/8",
+        "position": 6
+      },
+      "jws": "eyJhbGciOiJFZERTQSIsImtpZCI6ImhhcmJvcnBpbmUtMjAyNiIsInR5cCI6ImVubmErandzIn0.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjYsInByZXZpb3VzX2RpZ2VzdCI6InNoYTI1Njo0YmIyYzZhZTUxYmFiZGFkZmYzNDYxMGY1ZWIwZTkzZTU3NjQ2MmU5ZGFiOWVlNWFiZDhkZjRlNWZiMDZlZWExIiwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTZUMTI6MDA6MDBaIiwic2lnbmVkX2J5Ijp7ImlkIjoiaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6Im9yZ2FuaXphdGlvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1Njo3YjIwM2FjMDc0YjBjZTkzZWExZjkwZWFhMjRiZmJiZTZmZmIwMTRmZjY5MmVjYTRkY2VlZmY2YTlkNGJiMmMwIiwiaWQiOiJyY3B0X3ByZXZpZXcifSwidHlwZSI6InJlY2VpcHRfc3RhdGVtZW50In0.n2GgVfLvNECFMMvoglERY5KxAsljZ-DlpMeEqgB0vq4Mg9UAyqhuGeULRM4_MhIot7OFf4x8hHAXbqkmQ8nvBA"
+    },
+    {
+      "description": "Two keys with the kid the header names.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          },
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "_fOJ4hNVQGjw_qEhVmCgYT2_jIVpcyicZL7dij1UF0M",
+            "y": "6XuEy_MOyT8_DdmQzAqhL7mKIdPS5VQF7w4TO5PERcg",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "dana.whitfield",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/authority-binding.json",
+        "pointer": "",
+        "approval": "apr_priya_brand_approvals"
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJhcHByb3ZhbCI6eyJhcHByb3ZlciI6eyJkaXNwbGF5IjoiUHJpeWEgUmFtYW4iLCJpZCI6InByaXlhLnJhbWFuIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sImFwcHJvdmVyX3JvbGUiOiJwcm9kdWN0X21hbmFnZXIiLCJjb3ZlcnMiOnsiYmluZGluZ19kaWdlc3QiOiJzaGEyNTY6YTMyYTI4NDU5OGU1ZmNiZjI5NGMzMmFjODZjODliNTc2YmQ4ZjFlZGM4MGNiYWE0MzY3YjdjMDc4NWQ2Nzc3MSIsImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9fSwiZGVjaWRlZF9hdCI6IjIwMjYtMTAtMTJUMTA6MTU6MDBaIiwiZGVjaXNpb24iOiJhcHByb3ZlZCIsImV4cGlyZXNfYXQiOiIyMDI2LTEwLTE5VDEwOjE1OjAwWiIsImlkIjoiYXByX3ByaXlhX2JyYW5kX2FwcHJvdmFscyIsIm1ldGhvZCI6ImludGVyYWN0aXZlIn0sImNvbnRyYWN0Ijp7ImlkIjoid2NfYnJhbmRfYXBwcm92YWxzIiwicmV2aXNpb24iOjF9LCJwcm90b2NvbF92ZXJzaW9uIjoiMC4yIiwic2lnbmVkX2F0IjoiMjAyNi0xMC0xMlQxMDoxNTowMFoiLCJzaWduZWRfYnkiOnsiZGlzcGxheSI6IlByaXlhIFJhbWFuIiwiaWQiOiJwcml5YS5yYW1hbiIsImlzc3VlciI6Imh0dHBzOi8vaWQuaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6InBlcnNvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1NjphMzJhMjg0NTk4ZTVmY2JmMjk0YzMyYWM4NmM4OWI1NzZiZDhmMWVkYzgwY2JhYTQzNjdiN2MwNzg1ZDY3NzcxIiwiaWQiOiJhdXRoX2NvZGluZ19hZ2VudCJ9LCJ0eXBlIjoiYXBwcm92YWxfc3RhdGVtZW50In0.xyPS5sdkuPqkX0KclRdGZ2nKvbHrEvunMYbPpcxNSqFBgK0C1Aes7RaUH3qal8cO1HlKWcsU4gHhT-S9B0ygSQ"
+    },
+    {
+      "description": "An agent signs a receipt in its organization's name, with a key the organization publishes for it.",
+      "ok": false,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "DcG9Wz59zwUoVe-lxh6vnz6mhhizogiC--dY0t9c1kM",
+            "kid": "harborpine-2026"
+          },
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "blJktrHAsuHC860ZS_UQ5U95uiIJO37J1VsWYd3e6-M",
+            "y": "63_Yz5VqOanG3gKE8VBcs_57imZsaeAN6QqIaVkrAl4",
+            "kid": "coding-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "agent",
+              "id": "https://agents.harborpine.example/coding"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/bundle-assured.json",
+        "pointer": "/8",
+        "position": 6
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImNvZGluZy0yMDI2IiwidHlwIjoiZW5uYStqd3MifQ.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjYsInByZXZpb3VzX2RpZ2VzdCI6InNoYTI1Njo0YmIyYzZhZTUxYmFiZGFkZmYzNDYxMGY1ZWIwZTkzZTU3NjQ2MmU5ZGFiOWVlNWFiZDhkZjRlNWZiMDZlZWExIiwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTZUMTI6MDA6MDBaIiwic2lnbmVkX2J5Ijp7ImlkIjoiaGFyYm9ycGluZS5leGFtcGxlIiwia2luZCI6Im9yZ2FuaXphdGlvbiJ9LCJzdWJqZWN0Ijp7ImRpZ2VzdCI6InNoYTI1Njo3YjIwM2FjMDc0YjBjZTkzZWExZjkwZWFhMjRiZmJiZTZmZmIwMTRmZjY5MmVjYTRkY2VlZmY2YTlkNGJiMmMwIiwiaWQiOiJyY3B0X3ByZXZpZXcifSwidHlwZSI6InJlY2VpcHRfc3RhdGVtZW50In0.2ysRJCgajAkG-OzkqbqJm8Fm79V_VK9to1DktmGNug-hftbk2b6rSQmjjIQTyYNKHSW0GZN8w4fMltPFTa3hGw"
+    },
+    {
+      "description": "An agent signs a revocation status, with a key the grantor's organization publishes for it.",
+      "ok": false,
+      "signer": {
+        "kind": "organization",
+        "id": "harborpine.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "lBS-UuGdhYCIguKh4foojy0IJ3L3oiwNVlNeUVKn27Y",
+            "y": "EvHTglkdZ_97QYg8z7Gwps8Ns6cgYfuXUSQ7jwowax4",
+            "kid": "harborpine-2026"
+          },
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "blJktrHAsuHC860ZS_UQ5U95uiIJO37J1VsWYd3e6-M",
+            "y": "63_Yz5VqOanG3gKE8VBcs_57imZsaeAN6QqIaVkrAl4",
+            "kid": "coding-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "agent",
+              "id": "https://agents.harborpine.example/coding"
+            }
+          }
+        ]
+      },
+      "about": {
+        "revocation_status": {
+          "binding": "auth_coding_agent",
+          "now": "2026-10-20T00:00:00Z"
+        }
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImNvZGluZy0yMDI2IiwidHlwIjoiZW5uYStqd3MifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTE5VDIzOjU5OjMwWiIsInByb3RvY29sX3ZlcnNpb24iOiIwLjIiLCJyZWFzb24iOiJUaGUgcGlsb3QgZW5kZWQuIiwicmV2b2tlZF9hdCI6IjIwMjYtMTAtMThUMTY6MDA6MDBaIiwicmV2b2tlZF9ieSI6eyJkaXNwbGF5IjoiRGFuYSBXaGl0ZmllbGQiLCJpZCI6ImRhbmEud2hpdGZpZWxkIiwiaXNzdWVyIjoiaHR0cHM6Ly9pZC5oYXJib3JwaW5lLmV4YW1wbGUiLCJraW5kIjoicGVyc29uIn0sInN0YXR1cyI6InJldm9rZWQiLCJzdWJqZWN0Ijp7ImlkIjoiYXV0aF9jb2RpbmdfYWdlbnQifSwidHlwZSI6InJldm9jYXRpb25fc3RhdHVzIiwidmFsaWRfdW50aWwiOiIyMDI2LTEwLTIwVDAwOjAxOjAwWiJ9.eFkRZDY3NcmG8KqkFbwCq7h0w-s1DZgeKeflqiqVzPXeH8B73LhDO2nCrLZrjo_zH2CQxXn2EGdjIKKVk2UNUg"
+    },
+    {
+      "description": "A receipt signed by another organization than the one in its scope.",
+      "ok": false,
+      "signer": {
+        "kind": "organization",
+        "id": "aster-foods.example"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "1L1KR4DGdQahqm_hZsdIqENSr-cRvOpw8L5Qbag8B9M",
+            "y": "UpSFsx-DGcthwo0Ro0A4lJCl7Mt1hro04Zy__rQCYz8",
+            "kid": "aster-foods-2026"
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/bundle-assured.json",
+        "pointer": "/8",
+        "position": 6
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImFzdGVyLWZvb2RzLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjYsInByZXZpb3VzX2RpZ2VzdCI6InNoYTI1Njo0YmIyYzZhZTUxYmFiZGFkZmYzNDYxMGY1ZWIwZTkzZTU3NjQ2MmU5ZGFiOWVlNWFiZDhkZjRlNWZiMDZlZWExIiwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTZUMTI6MDA6MDBaIiwic2lnbmVkX2J5Ijp7ImlkIjoiYXN0ZXItZm9vZHMuZXhhbXBsZSIsImtpbmQiOiJvcmdhbml6YXRpb24ifSwic3ViamVjdCI6eyJkaWdlc3QiOiJzaGEyNTY6N2IyMDNhYzA3NGIwY2U5M2VhMWY5MGVhYTI0YmZiYmU2ZmZiMDE0ZmY2OTJlY2E0ZGNlZWZmNmE5ZDRiYjJjMCIsImlkIjoicmNwdF9wcmV2aWV3In0sInR5cGUiOiJyZWNlaXB0X3N0YXRlbWVudCJ9.GaA2XZHlM5Yo9NX2QRRqyeP6eQ-5GlH8Whxa1C2nsyaNwCY3JsFb-iQv4X-_IQfgb2GZBQlP7J1FFov61T6k7w"
+    },
+    {
+      "description": "A receipt signed by a person who did not perform the action.",
+      "ok": false,
+      "signer": {
+        "kind": "person",
+        "id": "priya.raman",
+        "issuer": "https://id.harborpine.example",
+        "display": "Priya Raman"
+      },
+      "keys": {
+        "keys": [
+          {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "JPDCyZDKPXnyexhyQxa7GO0yngXAmtpX0OacFHOKCNo",
+            "y": "Tu_Aw7sxaWJhDBomtqsbF4lY3Iy4wup4XMUH2pFfpik",
+            "kid": "priya-2026",
+            "businessagentprotocol.org/principal": {
+              "kind": "person",
+              "id": "priya.raman",
+              "issuer": "https://id.harborpine.example"
+            }
+          }
+        ]
+      },
+      "about": {
+        "fixture": "valid/bundle-assured.json",
+        "pointer": "/8",
+        "position": 6
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InByaXlhLTIwMjYiLCJ0eXAiOiJlbm5hK2p3cyJ9.eyJjb250cmFjdCI6eyJpZCI6IndjX2JyYW5kX2FwcHJvdmFscyIsInJldmlzaW9uIjoxfSwicG9zaXRpb24iOjYsInByZXZpb3VzX2RpZ2VzdCI6InNoYTI1Njo0YmIyYzZhZTUxYmFiZGFkZmYzNDYxMGY1ZWIwZTkzZTU3NjQ2MmU5ZGFiOWVlNWFiZDhkZjRlNWZiMDZlZWExIiwicHJvdG9jb2xfdmVyc2lvbiI6IjAuMiIsInNpZ25lZF9hdCI6IjIwMjYtMTAtMTZUMTI6MDA6MDBaIiwic2lnbmVkX2J5Ijp7ImRpc3BsYXkiOiJQcml5YSBSYW1hbiIsImlkIjoicHJpeWEucmFtYW4iLCJpc3N1ZXIiOiJodHRwczovL2lkLmhhcmJvcnBpbmUuZXhhbXBsZSIsImtpbmQiOiJwZXJzb24ifSwic3ViamVjdCI6eyJkaWdlc3QiOiJzaGEyNTY6N2IyMDNhYzA3NGIwY2U5M2VhMWY5MGVhYTI0YmZiYmU2ZmZiMDE0ZmY2OTJlY2E0ZGNlZWZmNmE5ZDRiYjJjMCIsImlkIjoicmNwdF9wcmV2aWV3In0sInR5cGUiOiJyZWNlaXB0X3N0YXRlbWVudCJ9.-dVrGsD62wxgJ0OZRZ6VgF_d-Zc88Y1zepPYv0sg7itnON6lb5AT8eoioIIpT4xXsCmpHxYFVLTUixI5VMXhYg"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "description": "The binding, and the approval in it, name another contract's revision 5. The binding is reported at itself, and not again at each receipt that cites it.",
+  "section": "9.3",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/2/contract",
+      "value": {
+        "id": "wc_other",
+        "revision": 5
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/2/approvals/0/covers/contract",
+      "value": {
+        "id": "wc_other",
+        "revision": 5
+      }
+    }
+  ],
+  "reseal": "all",
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "reference_unresolved",
+      "path": "/2/contract"
+    }
+  ]
+}

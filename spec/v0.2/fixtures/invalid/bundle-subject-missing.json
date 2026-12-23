@@ -1,0 +1,21 @@
+{
+  "description": "The receipts record a commit, and the evaluation does not say what it judged.",
+  "section": "7.8",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "remove",
+      "path": "/9/subject"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "evidence_missing",
+      "path": "/9/subject"
+    }
+  ]
+}

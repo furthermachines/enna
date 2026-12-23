@@ -1,0 +1,48 @@
+{
+  "description": "A Poppy approval can only be the requester's own, so one in the name of the business's approver does not count.",
+  "section": "9.6",
+  "validate": "bundle",
+  "base": "bundle-exact-operation.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/0/extensions",
+      "value": {
+        "poppy": {
+          "version": "1",
+          "operation_id": "op_close",
+          "revision": "1",
+          "terms": {},
+          "expires_at": "2026-10-26T17:00:00Z"
+        }
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/1/approvals/0/method",
+      "value": "standing"
+    },
+    {
+      "op": "add",
+      "path": "/1/approvals/0/external",
+      "value": {
+        "operation_id": "op_close",
+        "revision": "1",
+        "approver": "agent"
+      }
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "approver_out_of_scope",
+      "path": "/1/approvals/0/approver"
+    },
+    {
+      "code": "approver_out_of_scope",
+      "path": "/2/authority"
+    }
+  ]
+}

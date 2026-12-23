@@ -1,0 +1,18 @@
+{
+  "description": "A person's judgment names the person.",
+  "section": "7.2",
+  "validate": "object",
+  "base": "evaluation-result.json",
+  "patch": [
+    {
+      "op": "remove",
+      "path": "/criteria/3/judged_by"
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/criteria/3/judged_by"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "description": "At Controlled, Priya's expired denial is no approval by someone else, so the requester's own approval is judged as the only one.",
+  "section": "9.6",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/2/approvals",
+      "value": [
+        {
+          "id": "apr_priya_denied",
+          "approver": {
+            "kind": "person",
+            "id": "priya.raman",
+            "issuer": "https://id.harborpine.example",
+            "display": "Priya Raman"
+          },
+          "approver_role": "product_manager",
+          "decision": "denied",
+          "decided_at": "2026-10-12T10:15:00Z",
+          "expires_at": "2026-10-13T00:00:00Z",
+          "covers": {
+            "contract": {
+              "id": "wc_brand_approvals",
+              "revision": 1
+            },
+            "binding_digest": "sha256:a32a284598e5fcbf294c32ac86c89b576bd8f1edc80cbaa4367b7c0785d67771"
+          },
+          "method": "interactive",
+          "assurance": "asserted"
+        },
+        {
+          "id": "apr_dana",
+          "approver": {
+            "kind": "person",
+            "id": "dana.whitfield",
+            "issuer": "https://id.harborpine.example",
+            "display": "Dana Whitfield"
+          },
+          "approver_role": "owner",
+          "decision": "approved",
+          "decided_at": "2026-10-12T10:15:00Z",
+          "expires_at": "2026-10-19T10:15:00Z",
+          "covers": {
+            "contract": {
+              "id": "wc_brand_approvals",
+              "revision": 1
+            },
+            "binding_digest": "sha256:a32a284598e5fcbf294c32ac86c89b576bd8f1edc80cbaa4367b7c0785d67771"
+          },
+          "method": "interactive",
+          "assurance": "asserted"
+        }
+      ]
+    }
+  ],
+  "reseal": "all",
+  "options": {
+    "now": "2026-10-20T00:00:00Z",
+    "level": "controlled"
+  },
+  "expected": [
+    {
+      "code": "separation_of_duties",
+      "path": "/2/grants/0"
+    },
+    {
+      "code": "separation_of_duties",
+      "path": "/2/grants/1"
+    },
+    {
+      "code": "separation_of_duties",
+      "path": "/2/grants/2"
+    },
+    {
+      "code": "separation_of_duties",
+      "path": "/2/grants/3"
+    },
+    {
+      "code": "separation_of_duties",
+      "path": "/2/grants/4"
+    },
+    {
+      "code": "separation_of_duties",
+      "path": "/2/grants/5"
+    }
+  ]
+}

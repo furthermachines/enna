@@ -1,0 +1,19 @@
+{
+  "description": "A URL whose host holds a percent-encoded character, which RFC 3986 allows and this draft does not.",
+  "section": "2.14",
+  "validate": "object",
+  "base": "work-contract.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/owner/issuer",
+      "value": "https://a%41.example/"
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/owner/issuer"
+    }
+  ]
+}

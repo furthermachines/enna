@@ -1,0 +1,29 @@
+{
+  "description": "What the approver saw does not verify who approved.",
+  "section": "5.3",
+  "validate": "object",
+  "base": "authority-binding.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/approvals/0/assurance",
+      "value": "verified"
+    },
+    {
+      "op": "add",
+      "path": "/approvals/0/evidence",
+      "value": [
+        {
+          "kind": "shown_to_approver",
+          "ref": "https://harborpine.example/approvals/priya/shown.html"
+        }
+      ]
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/approvals/0/evidence"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "description": "An approval the person gave is not a standing one.",
+  "section": "5.3",
+  "validate": "object",
+  "base": "authority-binding-poppy.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/approvals/0/method",
+      "value": "standing"
+    }
+  ],
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/approvals/0/method"
+    }
+  ]
+}

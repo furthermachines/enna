@@ -1,0 +1,22 @@
+{
+  "description": "The evaluation judged a commit that no cited receipt records.",
+  "section": "7.8",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/9/subject/0/digest",
+      "value": "sha1:0000000000000000000000000000000000000000"
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "evidence_missing",
+      "path": "/9/subject"
+    }
+  ]
+}

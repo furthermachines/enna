@@ -1,0 +1,27 @@
+{
+  "description": "At Controlled, the agent that did the work judged a criterion and does not say so.",
+  "section": "9.16",
+  "validate": "bundle",
+  "base": "bundle-brand-approvals.json",
+  "patch": [
+    {
+      "op": "add",
+      "path": "/9/criteria/0/judged_by",
+      "value": {
+        "kind": "agent",
+        "id": "https://agents.harborpine.example/coding",
+        "display": "Coding agent"
+      }
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z",
+    "level": "controlled"
+  },
+  "expected": [
+    {
+      "code": "schema_violation",
+      "path": "/9/criteria/0/limitations"
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+[
+  {
+    "protocol_version": "0.2",
+    "type": "work_contract",
+    "id": "wc_kestrel_access",
+    "revision": 1,
+    "revision_author": {
+      "kind": "person",
+      "id": "theo.okafor",
+      "issuer": "https://id.harborpine.example",
+      "display": "Theo Okafor"
+    },
+    "created_at": "2026-10-18T09:00:00Z",
+    "scope": {
+      "organization": "harborpine.example",
+      "workspace": "kestrel-media"
+    },
+    "owner": {
+      "kind": "person",
+      "id": "theo.okafor",
+      "issuer": "https://id.harborpine.example",
+      "display": "Theo Okafor"
+    },
+    "objective": {
+      "outcome": "The Kestrel Media admin can use the workspace they paid for."
+    },
+    "criteria": [
+      {
+        "id": "AC-1",
+        "statement": "The admin can sign in to the sandbox workspace.",
+        "required": true,
+        "method": "automated_check"
+      }
+    ],
+    "limits": {
+      "cost": {
+        "currency": "USD",
+        "amount": "0.00"
+      },
+      "risk": {
+        "max_level": "low"
+      }
+    },
+    "summary": "Restore access to the Kestrel Media workspace on the paid plan by re-running provisioning. No charge.",
+    "requester": {
+      "kind": "person",
+      "id": "u_8f3a2c91",
+      "issuer": "https://pa.example/agent"
+    },
+    "extensions": {
+      "poppy": {
+        "version": "1",
+        "operation_id": "op_kestrel_restore",
+        "revision": "1792515600-k3Jd9Qx2mW8v",
+        "terms": {
+          "workspace": "kestrel-media",
+          "charge": {
+            "currency": "USD",
+            "amount": "0.00"
+          }
+        },
+        "expires_at": "2026-10-20T17:00:00Z",
+        "account": "acct_kestrel_admin"
+      }
+    }
+  },
+  {
+    "protocol_version": "0.2",
+    "type": "authority_binding",
+    "id": "auth_support_kestrel",
+    "revision": 1,
+    "revision_author": {
+      "kind": "person",
+      "id": "theo.okafor",
+      "issuer": "https://id.harborpine.example",
+      "display": "Theo Okafor"
+    },
+    "created_at": "2026-10-18T14:31:00Z",
+    "scope": {
+      "organization": "harborpine.example",
+      "workspace": "kestrel-media"
+    },
+    "contract": {
+      "id": "wc_kestrel_access",
+      "revision": 1
+    },
+    "grantor": {
+      "organization": "harborpine.example",
+      "person": {
+        "kind": "person",
+        "id": "theo.okafor",
+        "issuer": "https://id.harborpine.example",
+        "display": "Theo Okafor"
+      }
+    },
+    "grantee": {
+      "kind": "agent",
+      "id": "https://agents.harborpine.example/support",
+      "display": "Support agent"
+    },
+    "grants": [
+      {
+        "action": "harborpine.example/provisioning.retry",
+        "resource": {
+          "type": "workspace",
+          "id": "kestrel-media",
+          "scope": {
+            "organization": "harborpine.example",
+            "workspace": "kestrel-media"
+          }
+        },
+        "limits": {
+          "count": 1
+        }
+      }
+    ],
+    "approvals": [
+      {
+        "id": "apr_kestrel_user",
+        "approver": {
+          "kind": "person",
+          "id": "u_8f3a2c91",
+          "issuer": "https://pa.example/agent"
+        },
+        "approver_role": "requester",
+        "decision": "approved",
+        "decided_at": "2026-10-18T14:30:00Z",
+        "expires_at": "2026-10-20T17:00:00Z",
+        "covers": {
+          "contract": {
+            "id": "wc_kestrel_access",
+            "revision": 1
+          },
+          "binding_digest": "sha256:f53f68cec77791f66d7baef003a33b514c887d4a6e88b650ba8e30224324d58c"
+        },
+        "method": "poppy_approval",
+        "assurance": "asserted",
+        "external": {
+          "operation_id": "op_kestrel_restore",
+          "revision": "1792515600-k3Jd9Qx2mW8v",
+          "approver": "user",
+          "approved_at": "2026-10-18T14:30:00Z"
+        }
+      },
+      {
+        "id": "apr_theo_kestrel",
+        "approver": {
+          "kind": "person",
+          "id": "theo.okafor",
+          "issuer": "https://id.harborpine.example",
+          "display": "Theo Okafor"
+        },
+        "approver_role": "owner",
+        "decision": "approved",
+        "decided_at": "2026-10-18T14:31:00Z",
+        "expires_at": "2026-10-20T17:00:00Z",
+        "covers": {
+          "contract": {
+            "id": "wc_kestrel_access",
+            "revision": 1
+          },
+          "binding_digest": "sha256:f53f68cec77791f66d7baef003a33b514c887d4a6e88b650ba8e30224324d58c"
+        },
+        "method": "interactive",
+        "assurance": "asserted"
+      }
+    ],
+    "valid_from": "2026-10-18T14:30:00Z",
+    "expires_at": "2026-10-20T17:00:00Z",
+    "revocation": {
+      "status_ref": "https://id.harborpine.example/enna/status/auth_support_kestrel"
+    },
+    "credential_refs": [
+      {
+        "kind": "poppy_account",
+        "ref": "acct_kestrel_admin"
+      }
+    ]
+  },
+  {
+    "protocol_version": "0.2",
+    "type": "work_contract",
+    "id": "wc_kestrel_access",
+    "revision": 2,
+    "revision_author": {
+      "kind": "person",
+      "id": "theo.okafor",
+      "issuer": "https://id.harborpine.example",
+      "display": "Theo Okafor"
+    },
+    "created_at": "2026-10-18T15:00:00Z",
+    "scope": {
+      "organization": "harborpine.example",
+      "workspace": "kestrel-media"
+    },
+    "owner": {
+      "kind": "person",
+      "id": "theo.okafor",
+      "issuer": "https://id.harborpine.example",
+      "display": "Theo Okafor"
+    },
+    "objective": {
+      "outcome": "The Kestrel Media admin can use the workspace they paid for."
+    },
+    "criteria": [
+      {
+        "id": "AC-1",
+        "statement": "The admin can sign in to the sandbox workspace.",
+        "required": true,
+        "method": "automated_check"
+      },
+      {
+        "id": "AC-2",
+        "statement": "Provisioning reports no other account in the state this one was in.",
+        "required": true,
+        "method": "automated_check"
+      }
+    ],
+    "limits": {
+      "cost": {
+        "currency": "USD",
+        "amount": "0.00"
+      },
+      "risk": {
+        "max_level": "low"
+      }
+    },
+    "summary": "Restore access to the Kestrel Media workspace on the paid plan by re-running provisioning. No charge.",
+    "requester": {
+      "kind": "person",
+      "id": "u_8f3a2c91",
+      "issuer": "https://pa.example/agent"
+    },
+    "extensions": {
+      "poppy": {
+        "version": "1",
+        "operation_id": "op_kestrel_restore",
+        "revision": "1792515600-k3Jd9Qx2mW8v",
+        "terms": {
+          "workspace": "kestrel-media",
+          "charge": {
+            "currency": "USD",
+            "amount": "0.00"
+          }
+        },
+        "expires_at": "2026-10-20T17:00:00Z",
+        "account": "acct_kestrel_admin"
+      }
+    },
+    "change_summary": "One more check of our own before we close the request."
+  },
+  {
+    "protocol_version": "0.2",
+    "type": "authority_binding",
+    "id": "auth_support_kestrel",
+    "revision": 2,
+    "revision_author": {
+      "kind": "person",
+      "id": "theo.okafor",
+      "issuer": "https://id.harborpine.example",
+      "display": "Theo Okafor"
+    },
+    "created_at": "2026-10-18T15:01:00Z",
+    "scope": {
+      "organization": "harborpine.example",
+      "workspace": "kestrel-media"
+    },
+    "contract": {
+      "id": "wc_kestrel_access",
+      "revision": 2
+    },
+    "grantor": {
+      "organization": "harborpine.example",
+      "person": {
+        "kind": "person",
+        "id": "theo.okafor",
+        "issuer": "https://id.harborpine.example",
+        "display": "Theo Okafor"
+      }
+    },
+    "grantee": {
+      "kind": "agent",
+      "id": "https://agents.harborpine.example/support",
+      "display": "Support agent"
+    },
+    "grants": [
+      {
+        "action": "harborpine.example/provisioning.retry",
+        "resource": {
+          "type": "workspace",
+          "id": "kestrel-media",
+          "scope": {
+            "organization": "harborpine.example",
+            "workspace": "kestrel-media"
+          }
+        },
+        "limits": {
+          "count": 1
+        }
+      }
+    ],
+    "approvals": [
+      {
+        "id": "apr_kestrel_user_revision_2",
+        "approver": {
+          "kind": "person",
+          "id": "u_8f3a2c91",
+          "issuer": "https://pa.example/agent"
+        },
+        "approver_role": "requester",
+        "decision": "approved",
+        "decided_at": "2026-10-18T14:30:00Z",
+        "expires_at": "2026-10-20T17:00:00Z",
+        "covers": {
+          "contract": {
+            "id": "wc_kestrel_access",
+            "revision": 2
+          },
+          "binding_digest": "sha256:f839dd8b9cfb3e6a1f7d5466c7c190d88884c2e838e673696f52bbe449db27b2"
+        },
+        "method": "poppy_approval",
+        "assurance": "asserted",
+        "external": {
+          "operation_id": "op_kestrel_restore",
+          "revision": "1792515600-k3Jd9Qx2mW8v",
+          "approver": "user",
+          "approved_at": "2026-10-18T14:30:00Z"
+        }
+      },
+      {
+        "id": "apr_theo_kestrel_revision_2",
+        "approver": {
+          "kind": "person",
+          "id": "theo.okafor",
+          "issuer": "https://id.harborpine.example",
+          "display": "Theo Okafor"
+        },
+        "approver_role": "owner",
+        "decision": "approved",
+        "decided_at": "2026-10-18T15:01:00Z",
+        "expires_at": "2026-10-20T17:00:00Z",
+        "covers": {
+          "contract": {
+            "id": "wc_kestrel_access",
+            "revision": 2
+          },
+          "binding_digest": "sha256:f839dd8b9cfb3e6a1f7d5466c7c190d88884c2e838e673696f52bbe449db27b2"
+        },
+        "method": "interactive",
+        "assurance": "asserted"
+      }
+    ],
+    "valid_from": "2026-10-18T14:30:00Z",
+    "expires_at": "2026-10-20T17:00:00Z",
+    "revocation": {
+      "status_ref": "https://id.harborpine.example/enna/status/auth_support_kestrel"
+    },
+    "credential_refs": [
+      {
+        "kind": "poppy_account",
+        "ref": "acct_kestrel_admin"
+      }
+    ],
+    "change_summary": "Bound to contract revision 2."
+  },
+  {
+    "protocol_version": "0.2",
+    "type": "execution_receipt",
+    "id": "rcpt_kestrel_retry",
+    "created_at": "2026-10-18T15:03:00Z",
+    "scope": {
+      "organization": "harborpine.example",
+      "workspace": "kestrel-media"
+    },
+    "contract": {
+      "id": "wc_kestrel_access",
+      "revision": 2
+    },
+    "authority": {
+      "id": "auth_support_kestrel",
+      "revision": 2
+    },
+    "action": {
+      "name": "harborpine.example/provisioning.retry",
+      "resource": {
+        "type": "workspace",
+        "id": "kestrel-media",
+        "scope": {
+          "organization": "harborpine.example",
+          "workspace": "kestrel-media"
+        }
+      },
+      "requested_at": "2026-10-18T15:02:00Z",
+      "idempotency_key": "op_kestrel_restore",
+      "payload_digest": "sha256:cca0b47da2514fca342817626eff615d765539cc8142f4024f5af1ab596a8ee0"
+    },
+    "actor": {
+      "principal": {
+        "kind": "agent",
+        "id": "https://agents.harborpine.example/support",
+        "display": "Support agent"
+      },
+      "performed_by": "agent",
+      "runtime": {
+        "name": "fixture-runtime",
+        "version": "0.1.0"
+      }
+    },
+    "decision": {
+      "result": "permit",
+      "reasons": [],
+      "evaluated_at": "2026-10-18T15:02:01Z",
+      "policy_ref": "harborpine-agent-work@1"
+    },
+    "outcome": {
+      "status": "succeeded",
+      "summary": "Provisioning ran again and finished."
+    },
+    "started_at": "2026-10-18T15:02:02Z",
+    "finished_at": "2026-10-18T15:03:00Z",
+    "effects": [
+      {
+        "description": "Access to workspace kestrel-media restored."
+      }
+    ],
+    "trace": {
+      "transport": {
+        "poppy_operation_id": "op_kestrel_restore"
+      }
+    },
+    "integrity": {
+      "canonicalization": "rfc8785",
+      "attestation": {
+        "kind": "none"
+      },
+      "digest": "sha256:82d2128c464d50cb4472e671886149bd81a3182a7a0cf85564f51faf8a4c0f6a"
+    }
+  }
+]

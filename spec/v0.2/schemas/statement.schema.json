@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://businessagentprotocol.org/spec/v0.2/schemas/statement.schema.json",
+  "title": "Signed statement",
+  "description": "The payload of a signature over an approval or a receipt, in its RFC 8785 form. The key that verifies it comes from the signer, never from the statement.",
+  "type": "object",
+  "required": ["type"],
+  "properties": { "type": { "enum": ["approval_statement", "receipt_statement"] } },
+  "if": { "required": ["type"], "properties": { "type": { "const": "approval_statement" } } },
+  "then": { "$ref": "#/$defs/approval_statement" },
+  "else": { "$ref": "#/$defs/receipt_statement" },
+  "$defs": {
+    "approval_statement": {
+      "type": "object",
+      "required": [
+        "protocol_version",
+        "type",
+        "signed_by",
+        "signed_at",
+        "contract",
+        "subject",
+        "approval"
+      ],
+      "properties": {
+        "protocol_version": { "$ref": "common.schema.json#/$defs/protocol_version" },
+        "type": true,
+        "signed_by": { "$ref": "common.schema.json#/$defs/principal" },
+        "signed_at": { "$ref": "common.schema.json#/$defs/timestamp" },
+        "contract": { "$ref": "common.schema.json#/$defs/contract_ref" },
+        "subject": {
+          "type": "object",
+          "required": ["id", "digest"],
+          "properties": {
+            "id": { "$ref": "common.schema.json#/$defs/authority_binding_id" },
+            "digest": { "$ref": "common.schema.json#/$defs/digest" }
+          },
+          "additionalProperties": false
+        },
+        "approval": {
+          "description": "The approval as the binding holds it, without its evidence and assurance.",
+          "$ref": "authority-binding.schema.json#/$defs/approval_claims"
+        }
+      },
+      "additionalProperties": false
+    },
+    "receipt_statement": {
+      "type": "object",
+      "required": [
+        "protocol_version",
+        "type",
+        "signed_by",
+        "signed_at",
+        "contract",
+        "subject",
+        "position"
+      ],
+      "properties": {
+        "protocol_version": { "$ref": "common.schema.json#/$defs/protocol_version" },
+        "type": true,
+        "signed_by": { "$ref": "common.schema.json#/$defs/principal" },
+        "signed_at": { "$ref": "common.schema.json#/$defs/timestamp" },
+        "contract": { "$ref": "common.schema.json#/$defs/contract_ref" },
+        "subject": {
+          "type": "object",
+          "required": ["id", "digest"],
+          "properties": {
+            "id": { "$ref": "common.schema.json#/$defs/execution_receipt_id" },
+            "digest": { "$ref": "common.schema.json#/$defs/digest" }
+          },
+          "additionalProperties": false
+        },
+        "position": {
+          "description": "1 for the contract's first receipt, counted along its chain.",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "previous_digest": { "$ref": "common.schema.json#/$defs/digest" }
+      },
+      "additionalProperties": false,
+      "if": { "required": ["position"], "properties": { "position": { "const": 1 } } },
+      "then": { "properties": { "previous_digest": false } },
+      "else": { "required": ["previous_digest"] }
+    }
+  }
+}

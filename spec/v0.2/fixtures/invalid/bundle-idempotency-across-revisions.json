@@ -1,0 +1,28 @@
+{
+  "description": "An action of the second contract revision takes effect again under a key of the first.",
+  "section": "9.11",
+  "validate": "bundle",
+  "base": "bundle-work-across-revisions.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/12/action/idempotency_key",
+      "value": "brand-approvals-ci-1"
+    },
+    {
+      "op": "replace",
+      "path": "/12/action/payload_digest",
+      "value": "sha256:f877baea3633b43df2d10f966e172cf53d9e38dc1a1f7396a1d4bf41c0f2371d"
+    }
+  ],
+  "reseal": "receipts",
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "idempotency_conflict",
+      "path": "/12/action/idempotency_key"
+    }
+  ]
+}

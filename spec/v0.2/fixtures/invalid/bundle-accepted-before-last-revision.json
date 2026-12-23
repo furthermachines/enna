@@ -1,0 +1,27 @@
+{
+  "description": "The owner accepts work under a contract revision that a later one replaced.",
+  "section": "9.13",
+  "validate": "bundle",
+  "base": "bundle-accepted-after-revision.json",
+  "patch": [
+    {
+      "op": "replace",
+      "path": "/10/contract/revision",
+      "value": 1
+    },
+    {
+      "op": "replace",
+      "path": "/11/contract/revision",
+      "value": 1
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "illegal_transition",
+      "path": "/11/acceptance/decision"
+    }
+  ]
+}

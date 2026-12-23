@@ -1,0 +1,136 @@
+{
+  "description": "Revision 2 of the only evaluation moves to contract revision 2 and is rejected there. It is still an evaluation of contract revision 1, so contract revision 3 follows a revision that nobody rejected.",
+  "section": "9.17",
+  "validate": "bundle",
+  "base": "bundle-candidates.json",
+  "patch": [
+    {
+      "op": "remove",
+      "path": "/4"
+    },
+    {
+      "op": "remove",
+      "path": "/3"
+    },
+    {
+      "op": "replace",
+      "path": "/2/contract/revision",
+      "value": 2
+    },
+    {
+      "op": "add",
+      "path": "/-",
+      "value": {
+        "protocol_version": "0.2",
+        "type": "work_contract",
+        "id": "wc_incident_notice",
+        "revision": 2,
+        "revision_author": {
+          "kind": "person",
+          "id": "priya.raman",
+          "issuer": "https://id.harborpine.example",
+          "display": "Priya Raman"
+        },
+        "created_at": "2026-10-19T12:30:00Z",
+        "scope": {
+          "organization": "harborpine.example",
+          "workspace": "internal",
+          "project": "status-page"
+        },
+        "summary": "Write the public notice for the 18 October outage.",
+        "objective": {
+          "outcome": "Clients know what failed, for how long, and what they need to do."
+        },
+        "owner": {
+          "kind": "person",
+          "id": "priya.raman",
+          "issuer": "https://id.harborpine.example",
+          "display": "Priya Raman"
+        },
+        "requester": {
+          "kind": "person",
+          "id": "priya.raman",
+          "issuer": "https://id.harborpine.example",
+          "display": "Priya Raman"
+        },
+        "criteria": [
+          {
+            "id": "AC-1",
+            "statement": "The notice has at most 120 words.",
+            "required": true,
+            "method": "automated_check"
+          },
+          {
+            "id": "AC-2",
+            "statement": "Every statement in the notice is supported by the incident report.",
+            "required": true,
+            "method": "model_assessment"
+          }
+        ],
+        "change_summary": "Probe."
+      }
+    },
+    {
+      "op": "add",
+      "path": "/-",
+      "value": {
+        "protocol_version": "0.2",
+        "type": "work_contract",
+        "id": "wc_incident_notice",
+        "revision": 3,
+        "revision_author": {
+          "kind": "person",
+          "id": "priya.raman",
+          "issuer": "https://id.harborpine.example",
+          "display": "Priya Raman"
+        },
+        "created_at": "2026-10-19T14:00:00Z",
+        "scope": {
+          "organization": "harborpine.example",
+          "workspace": "internal",
+          "project": "status-page"
+        },
+        "summary": "Write the public notice for the 18 October outage.",
+        "objective": {
+          "outcome": "Clients know what failed, for how long, and what they need to do."
+        },
+        "owner": {
+          "kind": "person",
+          "id": "priya.raman",
+          "issuer": "https://id.harborpine.example",
+          "display": "Priya Raman"
+        },
+        "requester": {
+          "kind": "person",
+          "id": "priya.raman",
+          "issuer": "https://id.harborpine.example",
+          "display": "Priya Raman"
+        },
+        "criteria": [
+          {
+            "id": "AC-1",
+            "statement": "The notice has at most 120 words.",
+            "required": true,
+            "method": "automated_check"
+          },
+          {
+            "id": "AC-2",
+            "statement": "Every statement in the notice is supported by the incident report.",
+            "required": true,
+            "method": "model_assessment"
+          }
+        ],
+        "change_summary": "Probe."
+      }
+    }
+  ],
+  "options": {
+    "now": "2026-10-20T00:00:00Z"
+  },
+  "expected": [
+    {
+      "code": "revision_mismatch",
+      "path": "/2/contract"
+    }
+  ]
+}

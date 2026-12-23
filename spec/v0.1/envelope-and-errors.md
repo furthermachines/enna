@@ -13,7 +13,7 @@ An envelope (`envelope`) carries one or more Enna objects from one party to anot
 
 | Member | Type | Required | Meaning |
 | --- | --- | --- | --- |
-| `protocol_version` | `"0.1"` | Yes | The version of this draft. |
+| `protocol_version` | `"0.1"` | Yes | The version of this specification. |
 | `type` | `"envelope"` | Yes | |
 | `id` | identifier (`env_`) | Yes | |
 | `sent_at` | timestamp | Yes | When the envelope was sent. |
@@ -241,7 +241,7 @@ Rules for details:
 - `message` is for people. It is not stable, and a Consumer MUST NOT parse it or depend on its wording.
 - A Consumer that emits an error response SHOULD report each (code, path) pair once, and SHOULD sort the details by `path`, then by `code`, comparing strings by UTF-16 code units. The reference implementation always does both, so that the same input gives the same error list everywhere. Paths sort as strings, so `/10/action` comes before `/2/grants/0`.
 
-This draft defines no HTTP endpoints, so it maps no error to an HTTP status code. Errors of the transport stay with the transport: PAP's `WWW-Authenticate` challenges with OAuth error codes (RFC 9449 for DPoP, RFC 6750 for Bearer at MCP), MCP's own authorization errors, A2A's errors. A party that limits request rates answers HTTP 429 with `Retry-After`, as PAP 0.1 does; [section 11.4](execution-semantics.md) states how long the caller waits.
+This specification defines no HTTP endpoints, so it maps no error to an HTTP status code. Errors of the transport stay with the transport: PAP's `WWW-Authenticate` challenges with OAuth error codes (RFC 9449 for DPoP, RFC 6750 for Bearer at MCP), MCP's own authorization errors, A2A's errors. A party that limits request rates answers HTTP 429 with `Retry-After`, as PAP 0.1 does; [section 11.4](execution-semantics.md) states how long the caller waits.
 
 A misspelled member:
 
@@ -259,7 +259,7 @@ A misspelled member:
 }
 ```
 
-A document from a later draft:
+A document from a later version:
 
 ```json
 {
@@ -319,7 +319,7 @@ An Enforcement point refusing a read in a workspace no grant names:
 
 ## 8.4 Error catalog
 
-Detail codes are flat snake_case words from one catalog. A code is stable within 0.x and is never reused for another meaning. A later draft may add codes. The schemas list the catalog in `common.schema.json` (`error_code`), and execution receipts use the same codes as decision reasons ([section 6.3](execution-receipt.md)).
+Detail codes are flat snake_case words from one catalog. A code is stable within 0.x and is never reused for another meaning. A later version may add codes. The schemas list the catalog in `common.schema.json` (`error_code`), and execution receipts use the same codes as decision reasons ([section 6.3](execution-receipt.md)).
 
 In the "Raised at" column, `<i>` is an object's index in a record, `<k>` and `<j>` are indexes within a list, and paths without `<i>` belong to a single object or document.
 

@@ -44,8 +44,8 @@ This specification is written independently of Poppy's authors and implies no af
 ## 1.4 Status of this document
 
 - This is version 0.2 of the specification, released 2026-12-22. It is open for discussion, contributions and implementation experiments. Versions before 1.0 may change incompatibly, in any part.
-- Version 0.2 is incompatible with version 0.1: a document of one is refused by a Consumer that supports only the other ([section 2.14](conventions.md)). [Version 0.1](https://businessagentprotocol.org/spec/v0.1/) stays at its own address, unchanged.
-- Each published version stays at its own address. From 0.2 on, the text published at a versioned address never changes in a way that affects an implementer. A fix that does is a new version. One exception is on record: on 2026-12-23, the day after it was released, version 0.2 was reissued with the word "draft" replaced and one member of the conformance kit's files renamed (the document history below says which).
+- Version 0.2 is incompatible with version 0.1: a document of one is refused by a Consumer that supports only the other ([section 2.14](conventions.md)). [Version 0.1](https://businessagentprotocol.org/spec/v0.1/) stays at its own address.
+- Each published version stays at its own address. From 0.2 on, the text published at a versioned address never changes in a way that affects an implementer. A fix that does is a new version. One exception is on record: on 2026-12-23, the day after it was released, version 0.2 was reissued with the word "draft" replaced and one member of the conformance kit's files renamed (the document history below says which). Version 0.1 was reissued the same day, in the same way.
 - The specification is founder-led. Further Machines started it and intends to implement it. The protocol is vendor-neutral: implementing it needs nothing from Further Machines, and no product is required to use it. The repository's `GOVERNANCE.md` describes how decisions are made.
 - No standards body has reviewed or ratified it. The discovery document's path is not registered with IANA. Nothing is certified against it, and no adoption is claimed. The only implementation this specification knows of is the reference implementation, in the project's private build repository.
 - This text is licensed under CC BY 4.0, and the schemas, the fixtures and the code under the Apache License 2.0; see `LICENSING.md` in the repository. The names Enna and Business Agent Protocol are not licensed.
@@ -54,9 +54,9 @@ This specification is written independently of Poppy's authors and implies no af
 
 | Version | Date | Change |
 | --- | --- | --- |
-| 0.1 | 2026-10-10, revised 2026-10-11 | First version. Its own history is in its [section 1.4](https://businessagentprotocol.org/spec/v0.1/overview/). |
+| 0.1 | 2026-10-10, revised 2026-10-11, reissued 2026-12-23 | First version. Its own history is in its [section 1.4](https://businessagentprotocol.org/spec/v0.1/overview/). |
 | 0.2 | 2026-12-22 | Second version, incompatible with 0.1. The list below gives every rule that changed. |
-| 0.2 | 2026-12-22, reissued 2026-12-23 | The word "draft" is replaced throughout, and in the conformance kit's vector, catalog and manifest files the member `draft` is renamed `version`. No rule changed, no schema validates differently, and no fixture's verdict changed. |
+| 0.2 | 2026-12-22, reissued 2026-12-23 | The word "draft" is replaced throughout, and in the conformance kit's vector, catalog and manifest files the member `draft` is renamed `version`. No rule changed, no schema validates differently, and no fixture's verdict changed. Version 0.1 was reissued the same day, in the same way, and this section was amended to say so. |
 
 What changed from 0.1 to 0.2, by section:
 

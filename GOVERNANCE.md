@@ -25,7 +25,7 @@ The owner's decisions so far include: the name, Enna; working with the Personal 
 
 - Versions are numbered 0.x. Before 1.0, any version may change incompatibly with the one before; the specification's status section and `CHANGELOG.md` say what changed.
 - Error codes are stable within 0.x and never reused for another meaning.
-- From 0.2 on, the text published at a versioned address never changes in a way that affects an implementer. A fix that does is a new version, and earlier versions stay at their own addresses. One exception is on record: on 2026-12-23, the day after it was released, version 0.2 was reissued with the word "draft" replaced and the member `draft` of the conformance kit's vector, catalog and manifest files renamed `version` (`CHANGELOG.md`). No rule changed, no schema validates differently, and no fixture's verdict changed.
+- From 0.2 on, the text published at a versioned address never changes in a way that affects an implementer. A fix that does is a new version, and earlier versions stay at their own addresses. One exception is on record: on 2026-12-23, the day after it was released, version 0.2 was reissued with the word "draft" replaced and the member `draft` of the conformance kit's vector, catalog and manifest files renamed `version` (`CHANGELOG.md`). No rule changed, no schema validates differently, and no fixture's verdict changed. Version 0.1 was reissued the same day, in the same way.
 - After 1.0, a minor version may only add optional members (section 2.14 of the specification). What makes a version 1.0 is not decided.
 
 ## How governance could evolve

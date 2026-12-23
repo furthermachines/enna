@@ -53,9 +53,9 @@ Criteria and their evaluation judge whether the work was done well. Whether it a
 
 ## 3.4 What the contract enforces, and what it only records
 
-- **Constraints** are statements, recorded for every party to read. This draft does not enforce them. An Enforcement point enforces a constraint only as far as it is expressed in an authority binding: an action no grant covers cannot happen, a workspace no grant names cannot be reached, and a limit caps use. A Producer SHOULD express every constraint that can be enforced in the authority binding as well, for example by granting nothing in a workspace the work must not touch.
+- **Constraints** are statements, recorded for every party to read. This specification does not enforce them. An Enforcement point enforces a constraint only as far as it is expressed in an authority binding: an action no grant covers cannot happen, a workspace no grant names cannot be reached, and a limit caps use. A Producer SHOULD express every constraint that can be enforced in the authority binding as well, for example by granting nothing in a workspace the work must not touch.
 - **`limits.cost`** is enforced across the whole contract: a new revision does not reset the budget. The cumulative cost of the contract's receipts, in every revision, may not pass the current revision's limit, and no grant may allow more than it. The record check sees one revision and adds up that revision's receipts ([section 9.9](invariants.md)); the Enforcement point, which sees every revision, counts the earlier ones too before each action ([section 11.1](execution-semantics.md)).
-- **`limits.risk.max_level`** is recorded for approvers to weigh. This draft assigns no risk level to individual actions, so nothing checks it.
+- **`limits.risk.max_level`** is recorded for approvers to weigh. This specification assigns no risk level to individual actions, so nothing checks it.
 - **`deadline_at`** is recorded. A contract does not expire on its own; authority and approvals expire instead ([section 5](authority-binding.md)).
 - **`outputs`** list what the work is meant to produce. A profile may define their kinds, such as `pull_request` and `preview_url` ([section 14](software-delivery-profile.md)).
 
@@ -81,7 +81,7 @@ The core extension `pap` links a contract revision to an operation of the PAP 0.
 | `critical` | `false` | No | If present, it is `false`. |
 | `operation_id` | string, 1 to 256 characters | Yes | The PAP operation this contract revision mirrors. PAP sets no length limit; an operation whose identifier is longer than 256 characters cannot be mapped to a contract. |
 | `revision` | integer, at least 1 | Yes | The PAP operation revision this contract revision mirrors. |
-| `terms` | object | No | The operation's terms as PAP carries them. This draft does not define their members. |
+| `terms` | object | No | The operation's terms as PAP carries them. This specification does not define their members. |
 | `expires_at` | timestamp | No | The last moment the PAP operation's revision can be confirmed, converted to UTC. |
 | `user_approval_required` | boolean | No | Whether PAP requires the User's own approval of this revision, rather than a standing permission. |
 | `url` | URI | No | A page at the business that shows the operation. |

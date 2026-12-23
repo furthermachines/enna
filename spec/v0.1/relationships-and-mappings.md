@@ -435,7 +435,7 @@ The receipt rolls up into the operation's final state and result:
 
 ### Limits of the PAP mapping
 
-- PAP is itself a draft. The mapping is pinned to PAP 0.1 and its operations extension version 1 as read on 2026-10-10, and will need review when PAP changes. PAP's pages are not versioned; the text at their URLs may change without notice. The digests in [section 18.1](references.md) identify the text this draft relies on.
+- PAP is a draft. The mapping is pinned to PAP 0.1 and its operations extension version 1 as read on 2026-10-10, and will need review when PAP changes. PAP's pages are not versioned; the text at their URLs may change without notice. The digests in [section 18.1](references.md) identify the text this specification relies on.
 - A PAP confirmation states that the agent says the User approved; PAP 0.1 says it does not prove that the User saw or approved anything. Enna therefore records it as `asserted`, and at the Assured level a confirmation alone does not authorize an effect ([section 13.2](conformance.md)).
 - Enna's text is original. It adapts no PAP text, so neither of the project's repositories carries a NOTICE for PAP. It names PAP only to describe what it builds on, uses none of PAP's logo or site design, and implies no affiliation.
 
@@ -504,7 +504,7 @@ A2A supplies agent discovery and task, message and artifact exchange; Enna propo
 Sources: RFC 8707 (Resource Indicators for OAuth 2.0, Proposed Standard, February 2020) and RFC 9396 (OAuth 2.0 Rich Authorization Requests, Proposed Standard, May 2023), checked 2026-10-10. Status: **proposed**. Referring to these building blocks is not a complete authorization design; it shows where Enna's records meet them.
 
 - **Audience (RFC 8707).** A grant's resource is a business resource, not a token audience. When an Enforcement point obtains a token to reach a service, it SHOULD request it with `resource` naming that service, so the token works there and nowhere else. MCP requires its clients to send `resource`, naming the MCP server, in every authorization and token request.
-- **Grants as authorization details (RFC 9396).** A grant can be requested as one `authorization_details` entry of a type this draft proposes, `https://businessagentprotocol.org/spec/v0.1/grant`: `actions` holds the action name, `identifier` the resource `id`, and the type-specific members `resource_type`, `scope`, `limits` and `conditions` hold the rest. RFC 9396 requires an authorization server to reject unknown types and unknown members, which fits Enna's closed objects, and its payment example writes amounts as strings, as Enna does.
+- **Grants as authorization details (RFC 9396).** A grant can be requested as one `authorization_details` entry of a type this specification proposes, `https://businessagentprotocol.org/spec/v0.1/grant`: `actions` holds the action name, `identifier` the resource `id`, and the type-specific members `resource_type`, `scope`, `limits` and `conditions` hold the rest. RFC 9396 requires an authorization server to reject unknown types and unknown members, which fits Enna's closed objects, and its payment example writes amounts as strings, as Enna does.
 
 ```jsonc
 {
@@ -574,11 +574,11 @@ Sources: the in-toto Attestation Framework v1 (repository release v1.2.0 of 2026
 
 A receipt's `integrity.attestation` is the hook for a signature by the runtime's workload identity ([section 6.6](execution-receipt.md)):
 
-- **in-toto (`in_toto`).** The receipt is attested by an in-toto Statement whose `subject` lists the receipt's artifacts by digest, whose `predicateType` is a type this draft proposes, `https://businessagentprotocol.org/spec/v0.1/receipt`, and whose `predicate` names the receipt and its `integrity.digest`. The Statement is signed in a DSSE envelope, and `attestation.ref` says where the envelope is. DSSE signs the payload bytes and deliberately avoids depending on canonicalization, while the receipt digest uses RFC 8785; the predicate's copy of the receipt digest ties the two together.
+- **in-toto (`in_toto`).** The receipt is attested by an in-toto Statement whose `subject` lists the receipt's artifacts by digest, whose `predicateType` is a type this specification proposes, `https://businessagentprotocol.org/spec/v0.1/receipt`, and whose `predicate` names the receipt and its `integrity.digest`. The Statement is signed in a DSSE envelope, and `attestation.ref` says where the envelope is. DSSE signs the payload bytes and deliberately avoids depending on canonicalization, while the receipt digest uses RFC 8785; the predicate's copy of the receipt digest ties the two together.
 - **JWS (`jws`).** A JWS over the receipt's canonical form, signed with a key whose `kid` is published at the `receipts.jwks_uri` of the organization's `enna.json` ([section 12.3](discovery.md)); `attestation.ref` says where the JWS is.
 - In the software-delivery profile, a Producer MAY attach SLSA provenance for the build to a `build` artifact.
 
-This draft defines neither the exact signed payload nor a verification procedure; both are open ([section 17.3](non-goals-and-open-questions.md)). An attestation proves who signed a receipt, relative to a trusted key. Like a digest, it does not prove that the action was authorized or that the receipt is true.
+This specification defines neither the exact signed payload nor a verification procedure; both are open ([section 17.3](non-goals-and-open-questions.md)). An attestation proves who signed a receipt, relative to a trusted key. Like a digest, it does not prove that the action was authorized or that the receipt is true.
 
 ```jsonc
 {

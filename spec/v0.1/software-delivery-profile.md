@@ -7,7 +7,7 @@ status: normative
 
 # Software-delivery profile
 
-The profile `software-delivery/0.1` adds the vocabulary and rules of software delivery to the core: branches, commits, pull requests, CI runs, preview and production deploys, and feature flags. Software delivery is the first domain this draft profiles, not the limit of its scope; work in other domains uses the core with actions named under the organization's domain ([section 14.6](software-delivery-profile.md)). The profile's schema is `profiles/software-delivery-0.1.schema.json`.
+The profile `software-delivery/0.1` adds the vocabulary and rules of software delivery to the core: branches, commits, pull requests, CI runs, preview and production deploys, and feature flags. Software delivery is the first domain this specification profiles, not the limit of its scope; work in other domains uses the core with actions named under the organization's domain ([section 14.6](software-delivery-profile.md)). The profile's schema is `profiles/software-delivery-0.1.schema.json`.
 
 ## 14.1 Applying the profile
 

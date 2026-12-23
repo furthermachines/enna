@@ -18,7 +18,7 @@ Conformance has two dimensions. A **class** says what an implementation is: it p
 | Enforcement point | Gates and performs actions under authority, and issues receipts. | It is a Producer of receipts. It applies the gate of [section 11.1](execution-semantics.md) before every action and refuses before any side effect, keeps the idempotency rules of [section 11.2](execution-semantics.md) and the unknown-outcome rules of [section 11.3](execution-semantics.md), and follows the lifecycle of [section 10](lifecycle.md). |
 | Evaluator | Judges criteria and issues evaluation results. | It is a Producer of evaluation results. It derives the technical result ([section 7.4](evaluation-result.md)), backs every `pass` and `fail` with evidence, keeps execution, technical result, acceptance and business impact apart, and records acceptance only as a later revision, after execution, from the owner, an acceptor the contract names, or the owner's delegate ([section 7.5](evaluation-result.md)). |
 
-**Conformance fixtures.** The conformance fixtures define expected outcomes, and are published with this draft under `/spec/v0.1/fixtures/`: `valid/` holds documents that pass, with the check and the inputs to validate each under (`valid/index.json`), and `invalid/` holds cases, each built from a valid document or given as exact text or bytes, with the exact list of (code, path) pairs expected. The [conformance kit](conformance-kit.md) defines the case format and how to run the cases, and lists them with the test vectors, the catalogs and the manifest published beside them. A Consumer that claims conformance MUST accept every valid fixture, and reject every invalid one, of the kinds it validates (objects, envelopes, records and discovery documents), reporting at least every expected (code, path) pair; it SHOULD report exactly the expected list.
+**Conformance fixtures.** The conformance fixtures define expected outcomes, and are published with this specification under `/spec/v0.1/fixtures/`: `valid/` holds documents that pass, with the check and the inputs to validate each under (`valid/index.json`), and `invalid/` holds cases, each built from a valid document or given as exact text or bytes, with the exact list of (code, path) pairs expected. The [conformance kit](conformance-kit.md) defines the case format and how to run the cases, and lists them with the test vectors, the catalogs and the manifest published beside them. A Consumer that claims conformance MUST accept every valid fixture, and reject every invalid one, of the kinds it validates (objects, envelopes, records and discovery documents), reporting at least every expected (code, path) pair; it SHOULD report exactly the expected list.
 
 ## 13.2 Assurance levels
 
@@ -78,11 +78,11 @@ An organization may run different work at different levels. The `level` in its d
 
 ## 13.5 Conformance checklist
 
-The [conformance checklist](conformance-checklist.md) lists every requirement of this draft by class and level, with the section that states it, for implementers to assess themselves against.
+The [conformance checklist](conformance-checklist.md) lists every requirement of this specification by class and level, with the section that states it, for implementers to assess themselves against.
 
 ## 13.6 What the reference implementation claims
 
-The reference implementation, in the project's private build repository, claims the **Producer, Consumer, Enforcement point and Evaluator** classes at the **Essential** level, with the profile `software-delivery/0.1`, for its own draft contract. To make that claim, it MUST:
+The reference implementation, in the project's private build repository, claims the **Producer, Consumer, Enforcement point and Evaluator** classes at the **Essential** level, with the profile `software-delivery/0.1`, for its own demonstration contract. To make that claim, it MUST:
 
 1. emit only objects that pass `validateObject`, and records that pass `validateBundle` at the level it runs at, `controlled` by default. The one exception is a record that the `tampered_receipt` fault corrupts on purpose, after sealing, to show that verification catches it;
 2. accept every valid conformance fixture and reject every invalid one with exactly the expected (code, path) list (its conformance tests);

@@ -242,7 +242,7 @@ While an outcome is unknown, the contract stays `executing` ([section 10.3](life
 
 - An action that made some changes and then failed has the outcome `failed`. Its `effects` list each change that was made, and its `summary` describes every change, partial ones included.
 - When some actions of a contract succeed and others fail, the contract still reaches `execution_complete` once every outcome is known. The evaluation reports `execution.status` `partial`, and the owner decides at acceptance what the partial result is worth ([section 7.3](evaluation-result.md)).
-- This draft defines no automatic compensation. Undoing a change is a new action, with its own grant, approval and receipt.
+- This specification defines no automatic compensation. Undoing a change is a new action, with its own grant, approval and receipt.
 
 ## 11.6 Cancellation
 
@@ -299,7 +299,7 @@ JSON cannot enforce anything. An Enforcement point enforces before an action; a 
 | Receipt integrity | Nobody: it is computed, not enforced | Receipt `integrity` | The record check ([9.14](invariants.md)), against a trusted anchor |
 | Constraints, risk level, deadline | Nobody, unless expressed as grants and limits | Contract | Nobody |
 | Disclosure, classification, residency, retention | The systems that hold the context, at the Assured level | Manifest | Nobody |
-| That an action happened as described | Nobody | Receipt | Attestation and audit, outside this draft |
+| That an action happened as described | Nobody | Receipt | Attestation and audit, outside this specification |
 
 ## 11.12 Durability and the limits of the promise
 

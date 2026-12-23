@@ -1,13 +1,13 @@
 ---
 title: References
-description: The normative and informative references of draft 0.1, each with the version cited and the date it was checked.
+description: The normative and informative references of version 0.1, each with the version cited and the date it was checked.
 order: 18
 status: normative
 ---
 
 # References
 
-Each reference gives the version this draft cites. A date in the Checked column is the day the source was read for this draft. "Not rechecked" marks long-stable references cited by number without being read again for this draft.
+Each reference gives the version this specification cites. A date in the Checked column is the day the source was read for this specification. "Not rechecked" marks long-stable references cited by number without being read again for this specification.
 
 ## 18.1 Normative references
 
@@ -42,7 +42,7 @@ PAP publishes no versioned URLs, changelog or archive, so its pages are identifi
 | personalagentprotocol.org/docs/guides.md | 22462 | `303076649b8c301b802d0031e4007d598e66f4a3d1c15355d12d9f6ba715cb3e` |
 | personalagentprotocol.org/docs/overview.md | 3383 | `2467c0efefae4f3e5d23be207a1ffa81813a2d4c28098c23c793d9b9bb5d9242` |
 
-This draft restates the PAP rules it applies outside the bridge, such as the publication rules of [section 12.2](discovery.md) and the operation semantics of [section 11](execution-semantics.md). The bridge of [section 15.1](relationships-and-mappings.md) depends on PAP's own text, and PAP is a normative reference for it alone.
+This specification restates the PAP rules it applies outside the bridge, such as the publication rules of [section 12.2](discovery.md) and the operation semantics of [section 11](execution-semantics.md). The bridge of [section 15.1](relationships-and-mappings.md) depends on PAP's own text, and PAP is a normative reference for it alone.
 
 ## 18.2 Informative references
 

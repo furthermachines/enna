@@ -1,6 +1,6 @@
 ---
 title: Security and privacy
-description: The security principles of the draft, its threat model for business agent work with what Enna requires and what it leaves to others, and its rules on secrets and privacy.
+description: The security principles of the specification, its threat model for business agent work with what Enna requires and what it leaves to others, and its rules on secrets and privacy.
 order: 16
 status: normative
 ---
@@ -23,7 +23,7 @@ The parties are organizations, the people who own, request, approve and accept w
 
 The attacker may be an outsider, a misbehaving or manipulated agent, a compromised tool or data source, a dishonest insider, or a counterparty. Enna assumes that transports authenticate their parties, that identity providers and policy decision points work as specified, and that the Enforcement point itself is trusted by the organization that runs it. It does not defend against a compromised Enforcement point, except by making its records checkable afterwards and, at the Assured level, attributable through attestation.
 
-| Threat | What this draft requires | What remains, and who handles it |
+| Threat | What this specification requires | What remains, and who handles it |
 | --- | --- | --- |
 | An agent or a model writes itself a binding or an approval | Authority comes from the Enforcement point's own state, the live status and provider credentials, never from a document an agent presents. At the Assured level, approvals are verified. | At the Essential and Controlled levels, approvals are asserted: the record is only as trustworthy as the system that issued it. |
 | An old approval is reused for a changed contract or a changed binding | Approvals bind the contract revision and the binding digest, which covers the whole binding but its approvals and revision bookkeeping ([section 5.3](authority-binding.md)); a change makes them stale. Approvals can expire and be revoked by `id`. | A binding revision that only records approvals keeps earlier approvals current, by design. |
@@ -43,7 +43,7 @@ The attacker may be an outsider, a misbehaving or manipulated agent, a compromis
 | An old or unknown version, or an unknown extension, slips through | Unsupported versions are refused first; critical extensions are refused when unsupported, and every extension of a binding counts as critical; objects are closed ([section 2](conventions.md)). | |
 | Timestamps are manipulated | Time is an explicit input; records that describe the future are refused; windows exclude their end ([section 2.7](conventions.md)). | A producer controls its own timestamps; attestation adds a signer's statement, not a trusted clock. |
 | Revocation arrives late | The live status is checked before every effect at the Controlled level and above ([section 11.1](execution-semantics.md)). | An Enforcement point that caches the status widens the window in which revoked authority still works; it SHOULD keep that window short and say how long it is in its conformance statement. |
-| A huge or deeply nested document exhausts a validator | Strict decoding and early refusal; PAP's guides suggest bounding discovery documents to about 100 KB. | This draft sets no size limit for objects or arrays; a Consumer SHOULD set its own and refuse larger documents ([section 17.3](non-goals-and-open-questions.md)). |
+| A huge or deeply nested document exhausts a validator | Strict decoding and early refusal; PAP's guides suggest bounding discovery documents to about 100 KB. | This specification sets no size limit for objects or arrays; a Consumer SHOULD set its own and refuse larger documents ([section 17.3](non-goals-and-open-questions.md)). |
 | A conformance claim is overstated | Claims are self-declared, with a statement; no certification exists ([section 13.4](conformance.md)). | Readers must judge the statement. |
 
 ## 16.3 Secrets

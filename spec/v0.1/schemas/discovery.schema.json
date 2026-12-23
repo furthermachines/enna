@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://businessagentprotocol.org/spec/v0.1/schemas/discovery.schema.json",
   "title": "Enna discovery document",
-  "description": "Served at /.well-known/enna.json, a proposed draft convention not registered with IANA. Publication follows the Personal Agent Protocol 0.1 rules. Nothing sensitive belongs here.",
+  "description": "Served at /.well-known/enna.json, a proposed convention not registered with IANA. Publication follows the Personal Agent Protocol 0.1 rules. Nothing sensitive belongs here.",
   "type": "object",
   "required": ["protocol_version", "organization"],
   "properties": {

@@ -75,7 +75,7 @@ Rules the schema enforces:
 
 - An approval whose `method` is `pap_confirmation` carries `external` and has `assurance` `asserted`. PAP 0.1 states that a confirmation rests on trust and does not prove the User saw the terms, so it cannot be recorded as verified.
 - An approval whose `method` is not `pap_confirmation` has no `external`.
-- An approval whose `assurance` is `verified` carries `evidence`. This draft does not define the format of that evidence or how to verify it ([section 17.3](non-goals-and-open-questions.md)); `evidence` points to it.
+- An approval whose `assurance` is `verified` carries `evidence`. This specification does not define the format of that evidence or how to verify it ([section 17.3](non-goals-and-open-questions.md)); `evidence` points to it.
 
 ### The binding digest
 
@@ -109,7 +109,7 @@ At the Controlled level and above, separation of duties also applies: above a de
 - An effect may start only inside the binding's window: `valid_from <= t < expires_at` ([section 2.7](conventions.md)). Outside it, the record shows `authority_expired`. A binding whose `expires_at` is not later than its `valid_from` authorizes nothing.
 - A binding's revocation status lives outside the binding, at `revocation.status_ref`. Nothing in the object says whether it is revoked, and a Consumer MUST NOT treat the absence of such a statement as evidence that it is not revoked. The live status is checked at the Enforcement point ([section 11.1](execution-semantics.md)).
 - A revocation names either a binding, which revokes all of its revisions and every binding delegated from it ([5.6](authority-binding.md)), or an approval by its `id`. It takes effect at its `revoked_at`.
-- This draft does not define the format of the status that `status_ref` points to ([section 17.3](non-goals-and-open-questions.md)). In the reference implementation, the live status is an input to the check: a list of revoked identifiers with the time of each revocation.
+- This specification does not define the format of the status that `status_ref` points to ([section 17.3](non-goals-and-open-questions.md)). In the reference implementation, the live status is an input to the check: a list of revoked identifiers with the time of each revocation.
 
 ## 5.6 Delegation
 

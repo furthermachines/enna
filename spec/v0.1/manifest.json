@@ -1,58 +1,58 @@
 {
-  "draft": "0.1",
+  "version": "0.1",
   "files": [
     {
       "path": "/spec/v0.1/authority-binding.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "f4414ea07dd0f81463095db7e0cd3a627ec67d2477413f07ae4fa9ac9786779b",
+      "sha256": "625ab5cadac9db258de2fa2bfc5263e44439fa28f207ffbcde1c9b20c009c6f1",
       "license": "CC-BY-4.0"
     },
     {
       "path": "/spec/v0.1/catalogs/error-codes.json",
       "media_type": "application/json",
-      "sha256": "166b81acf4bec78b93627595d1a068133faced74a1b0e63408c4c3f1037e208b",
+      "sha256": "345595866ce4896546373831ffe342e9b5ba22a4b2e6da4c7e4690f0d8cc51ab",
       "license": "Apache-2.0"
     },
     {
       "path": "/spec/v0.1/catalogs/extensions.json",
       "media_type": "application/json",
-      "sha256": "9e759475e36581ae674ae1b16e14938a6486bf48d1ec9a39554b0ce5a2c12650",
+      "sha256": "08532e4151250a9e2887e0848f0d5a6fd6495853078b507fa7f9dbd3341b334b",
       "license": "Apache-2.0"
     },
     {
       "path": "/spec/v0.1/catalogs/identifiers.json",
       "media_type": "application/json",
-      "sha256": "ea66f690f17e9dfbe02af8cf9e73ff02fe755275b8c7e54cd4178bc024f6f978",
+      "sha256": "0346991753eb85e465278552879d4babf7b8f2e2054398e7862d14d224c3c172",
       "license": "Apache-2.0"
     },
     {
       "path": "/spec/v0.1/catalogs/lifecycle.json",
       "media_type": "application/json",
-      "sha256": "c76d93872a06d77ea1932a467ef69f2ed27ae70df2b0af99db35cc9aafaa5f37",
+      "sha256": "1431c80635cb71323955162d9fc12cce85f167edf6e42165c27e4a0ee5e0423a",
       "license": "Apache-2.0"
     },
     {
       "path": "/spec/v0.1/catalogs/profiles.json",
       "media_type": "application/json",
-      "sha256": "f040a5dae6530ad724b32b23bace8f269730958ad81fe3c21e6cd9799137e653",
+      "sha256": "55ace95bc49ae39b5f45dcedab8732d41a44b7ba1b6a6add5fe3b2dc31b8ee45",
       "license": "Apache-2.0"
     },
     {
       "path": "/spec/v0.1/conformance-checklist.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "fbbfd96249c7862dd5716fa274561d9b80060d38079d0e00b7c71f449dc9ae44",
+      "sha256": "d5a1c978a66ba3552add46b7cffa11e5e16855ee5c6e38c2d6d2ad20618a3a4b",
       "license": "CC-BY-4.0"
     },
     {
       "path": "/spec/v0.1/conformance-kit.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "23ba749c76ff1729213dee7e51c67e1ec7211b28c766590f71239eef109c5e9a",
+      "sha256": "f073d95999d7cb18f0d59493ec89b8146c882e7bfbef538c586c5be25d0c8dbe",
       "license": "CC-BY-4.0"
     },
     {
       "path": "/spec/v0.1/conformance.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "ade8b988b817573175b288cbb08dbb2bccb6594b36db926f93e76522a1c1f6be",
+      "sha256": "8df1d4358d91f9a0954ccea2070ccd7516e73693c7fc1a9177c4a1db6990f5b8",
       "license": "CC-BY-4.0"
     },
     {
@@ -64,19 +64,19 @@
     {
       "path": "/spec/v0.1/conventions.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "fd15ddf742fa0b855d57f836bf748256ca5c2d579c661fb58ee54db91bb3acf8",
+      "sha256": "c8a15322dc90e0d82602fddff292ed1951344810dc5124550422905a52181d58",
       "license": "CC-BY-4.0"
     },
     {
       "path": "/spec/v0.1/discovery.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "f69d14b485a41996f7633882acc693c70344e84f69a4ea9818503ec9dea09241",
+      "sha256": "1e46e6df095dc9331ba80319911d7e8d9832ce76ddc53ada8a78257212d7fd56",
       "license": "CC-BY-4.0"
     },
     {
       "path": "/spec/v0.1/envelope-and-errors.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "7786401200ae2599b38af07798858965114476ba4fd36689d2c180adecd2dd40",
+      "sha256": "fa62d186596633b760b44e92b43fb4c90475b8763204049ac28cbd8c391cbe7d",
       "license": "CC-BY-4.0"
     },
     {
@@ -88,13 +88,13 @@
     {
       "path": "/spec/v0.1/execution-receipt.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "9b69377d946e300ef6074220f015bc010a9393868c6865f2f316ea8e6f736d4e",
+      "sha256": "08932229bc62d0ac6670a47b95a65e7ece6fd4e614f71b1d7f24a17436cc607e",
       "license": "CC-BY-4.0"
     },
     {
       "path": "/spec/v0.1/execution-semantics.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "9ef93a0a3b5a9ed90900568208bf552604fda2b5fd47a60fad31e3f89b38719a",
+      "sha256": "4000d41fe7aebc8e1cf177d2fe0cc1cfd2e49892076db093c47feb237e1a2fc9",
       "license": "CC-BY-4.0"
     },
     {
@@ -1954,7 +1954,7 @@
     {
       "path": "/spec/v0.1/fixtures/valid/discovery-spec-site.json",
       "media_type": "application/json",
-      "sha256": "1c8c875aebc99b4c45b491d1fa0fd6f5fa5a0ad0871c9f931b46bfd9ec640c67",
+      "sha256": "9a4935252b8dfbc8c13c866f93feda0f0294cd1642cdd5370817792293e3b283",
       "license": "Apache-2.0"
     },
     {
@@ -2014,13 +2014,13 @@
     {
       "path": "/spec/v0.1/fixtures/vectors/canonicalization.json",
       "media_type": "application/json",
-      "sha256": "2ca1d09c67a386d967dddd9b97e7e014b09af2caed71111a916ad865243f620c",
+      "sha256": "18ac0a9b6b28748a3daf91854aec0a1aac3dc6ffada6b1cded961659b214ec45",
       "license": "Apache-2.0"
     },
     {
       "path": "/spec/v0.1/fixtures/vectors/digests.json",
       "media_type": "application/json",
-      "sha256": "7072eeb1ccf6a2b96a25a0421b63198c7e5ab9e7875587552e5eb9f240feeea1",
+      "sha256": "11917a2d75df7c28f2d856b466d046100a8568cf7d83907d878e60faa273d8f4",
       "license": "Apache-2.0"
     },
     {
@@ -2032,31 +2032,31 @@
     {
       "path": "/spec/v0.1/lifecycle.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "c542f55c8744c281bded67003541af9a8c397c905b96526dbe1f61e4a82c3628",
+      "sha256": "338e45bd4e584f21a9f14aa9fe4db9f9ae17cfbba20c64a22a53e2e5c2f02275",
       "license": "CC-BY-4.0"
     },
     {
       "path": "/spec/v0.1/non-goals-and-open-questions.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "3c84a09909553a7c2eea529962b2536a1146340fffbe530523dc6c9b8d1f699f",
+      "sha256": "55cf1db963d863929de9b90068ec522a320850abe66bc83781c75efeabc0cbbd",
       "license": "CC-BY-4.0"
     },
     {
       "path": "/spec/v0.1/overview.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "a799464a5737c72aad3cc3d06c148a8fc913cdc2604d77432ef0fe6294461a77",
+      "sha256": "5dd16a6bcb2d75c6a2ef35689a6590fcfda8f891f1b857e76550d6086f968d36",
       "license": "CC-BY-4.0"
     },
     {
       "path": "/spec/v0.1/references.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "8df39b3fbfd8dd31fe9a36b1b0c855a11f07d2f0be3357c25df7e5359b073930",
+      "sha256": "072c337917a06581cc9c48010ba54e9c88b9e958273b37a122a91a82e9f1f812",
       "license": "CC-BY-4.0"
     },
     {
       "path": "/spec/v0.1/relationships-and-mappings.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "7e3338ce9d8fcdd4f210c01a7c1d9053239904e3a7b9560943b77ec2c7bf451a",
+      "sha256": "260477e3d113e2e84e13bb63ae7190bdaf521f7eaf0cb7f906252a5901b75ca3",
       "license": "CC-BY-4.0"
     },
     {
@@ -2080,7 +2080,7 @@
     {
       "path": "/spec/v0.1/schemas/discovery.schema.json",
       "media_type": "application/schema+json",
-      "sha256": "a6ac8e5bbff696b8a7504cb00f8770cd9c4a59b891066c09c40b3243c41c84fc",
+      "sha256": "b52886a23b859eb470dad7952728143fc3988812d1b71defa8c0b33fcdef81b9",
       "license": "Apache-2.0"
     },
     {
@@ -2122,19 +2122,19 @@
     {
       "path": "/spec/v0.1/security.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "4737abc0e3032b8061fc50eb984541ec886312090e57f480bd4788e5e7d22540",
+      "sha256": "31037580f4ff38e4087f8dbee7f62bc06d6de24039733df79a0768b9e2c288cc",
       "license": "CC-BY-4.0"
     },
     {
       "path": "/spec/v0.1/software-delivery-profile.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "8f9aeda3a84adfdbcf88d277528f331e2ee6d67e1e235a4db8321acfbba937b1",
+      "sha256": "e4d9756ac3478d599f7baf328820a97ea184c836c0f86b8d8d3fb4db62414f0a",
       "license": "CC-BY-4.0"
     },
     {
       "path": "/spec/v0.1/work-contract.md",
       "media_type": "text/markdown; charset=utf-8",
-      "sha256": "e2e22bb58fb800e98a557a9c69e08fbf401398894c7c6164630dae1fba1351cd",
+      "sha256": "44128a3f1987a9e52733ee90974bc9371d727af0f5235ce5f71efbe0d0faa61a",
       "license": "CC-BY-4.0"
     }
   ]

@@ -42,7 +42,7 @@ There is no failed state. A failed action is a receipt outcome, and a failed cri
 | `complete_evaluation` | The Evaluator issues its evaluation, with acceptance `pending`. | An evaluation result |
 | `accept` | The owner, an acceptor or the owner's delegate accepts. | An evaluation revision whose acceptance is `accepted` |
 | `revise` | A new revision of the contract is issued. | The new contract revision |
-| `cancel` | The work is withdrawn. Who may withdraw it is the organization's decision; this draft does not define it. | |
+| `cancel` | The work is withdrawn. Who may withdraw it is the organization's decision; this specification does not define it. | |
 | `block` | The work stops for a business reason, which must be given. | Usually a receipt denied for that reason |
 | `resume` | The cause of a block was removed without a new approval, for example by refreshing stale context. | For example, a new manifest revision |
 
@@ -98,7 +98,7 @@ A transport failure is never a block. A timeout, a lost connection, an HTTP 429 
 
 ## 10.5 Where the state lives
 
-No object in 0.1 has a member that holds the lifecycle state. The state is kept by whichever system manages the contract, and is reported to other parties through their transports, as an A2A task state or a PAP operation state. The objects are the evidence for each transition, as the table in [10.2](lifecycle.md) shows. Whether a later draft should add a state member or a record of transitions is an open question ([section 17.3](non-goals-and-open-questions.md)).
+No object in 0.1 has a member that holds the lifecycle state. The state is kept by whichever system manages the contract, and is reported to other parties through their transports, as an A2A task state or a PAP operation state. The objects are the evidence for each transition, as the table in [10.2](lifecycle.md) shows. Whether a later version should add a state member or a record of transitions is an open question ([section 17.3](non-goals-and-open-questions.md)).
 
 ## 10.6 Mapping to A2A 1.0 task states
 

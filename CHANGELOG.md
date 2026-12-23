@@ -2,6 +2,22 @@
 
 Every change to the specification, its schemas, the reference implementation and the site is listed here. Before 1.0, any version may change incompatibly with the one before.
 
+## 0.1: reissued without the word "draft", 2026-12-23
+
+Version 0.1 is superseded, and it stays at `/spec/v0.1/`. It was reissued in place the same day as version 0.2, so that no page of the site and no file of the public repository calls Enna a draft:
+
+- **Wording.** "Draft" is replaced wherever it described Enna, version 0.1 or its status. Its section 1.4 states the status as "version 0.1 of the specification, dated 2026-10-10 and revised 2026-10-11, for discussion and implementation experiments", where it said "a proposal for discussion", and its first sentence says "a vendor-neutral specification", where it said "a draft, vendor-neutral standard". The first draft of the Personal Agent Protocol, which 0.1 was built on, Internet-Draft names and the verb keep the word.
+- **One member renamed.** In the conformance kit's vector, catalog and manifest files of 0.1, the member `draft` is now `version`, with the same value, as in 0.2.
+- **Nothing else.** No rule changed, no schema validates differently, and no fixture's verdict changed. 26 of the 356 files changed, and the manifest's hashes changed with them. Section 1.4 of 0.1 records the reissue, and section 1.4 of 0.2 and `GOVERNANCE.md` no longer call 0.1 unchanged.
+- **Public repository.** The reissue of both versions is tagged `v0.2.2`.
+
+## Site: files for agents and search engines, 2026-12-23
+
+No change to the specification or its files.
+
+- **For agents.** The site serves `/llms.txt`, an index of the site in the llms.txt format; `/llms-full.txt`, the whole of version 0.2 in one file; and `/AGENTS.md`, instructions for coding agents that read, implement or check Enna. `llms-full.txt`, and the lists of sections and files in `llms.txt`, are generated from the specification's own files. `AGENTS.md` is also at the root of the public repository. The footer links `llms.txt` and `AGENTS.md`, and `/agents.md` redirects to the latter.
+- **For search and answer engines.** Every page names `/llms.txt` in its head. The home page, each section of version 0.2 and each post describe themselves as structured data (schema.org, as JSON-LD). Each page of version 0.1 says in its description that version 0.2 supersedes it, so no two pages share a description. Version 0.1 stays at its address and out of search results: its files are served with `X-Robots-Tag: noindex`, and the sitemap lists the current version only.
+
 ## 0.2: reissued without the word "draft", 2026-12-23
 
 Version 0.2 is a released specification, open for discussion and contributions, and its text now says so. The day after it was released, it was reissued in place, at the same addresses:
@@ -10,7 +26,7 @@ Version 0.2 is a released specification, open for discussion and contributions, 
 - **One member renamed.** In the conformance kit's vector, catalog and manifest files, the member `draft` is now `version`, with the same value. A harness that read `draft` from those files reads `version` instead.
 - **Nothing else.** No rule changed, no schema validates differently, and no fixture's verdict changed. The manifest's hashes changed with the files.
 - **The promise, and this exception.** From 0.2 on, published text does not change in a way that affects an implementer. The renamed member is such a change, made the day after the release and recorded here, in section 1.4's document history and in `GOVERNANCE.md`. Later fixes of that kind get a new version.
-- **Version 0.1** is not touched. It stays at `/spec/v0.1/` as it was published.
+- **Version 0.1** was reissued the same day, in the same way; the entry above records it.
 
 Also:
 
@@ -20,7 +36,7 @@ Also:
 
 ## 0.2: second version, 2026-12-22
 
-Version 0.2 is incompatible with 0.1, which stays at `/spec/v0.1/`, unchanged. Section 1.4 of the specification lists every rule that changed, section by section. In short:
+Version 0.2 is incompatible with 0.1, which stays at `/spec/v0.1/`. Section 1.4 of the specification lists every rule that changed, section by section. In short:
 
 - **The record.** A record holds one contract with all its revisions, and one receipt chain runs across them. A work contract and an evaluation result are enough to conform; actions may be recorded in other formats and cited (`action_records`).
 - **Judging.** Each criterion says who or what judged it (`judged_by`). A model's judgment has a method of its own, `model_assessment`, and names the model. `subject` names what was judged. An acceptance decision is final.

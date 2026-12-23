@@ -1,6 +1,6 @@
 ---
 title: Non-goals, limitations, open questions and alternatives
-description: What Enna does not attempt, the known limitations of draft 0.1 and its reference implementation, the questions it leaves open, and the alternatives it considered.
+description: What Enna does not attempt, the known limitations of version 0.1 and its reference implementation, the questions it leaves open, and the alternatives it considered.
 order: 17
 status: informative
 ---
@@ -25,7 +25,7 @@ Enna does not promise exactly-once execution ([section 11.12](execution-semantic
 
 ## 17.2 Limitations
 
-Of the draft:
+Of the specification:
 
 - Records describe and bind; only implementations enforce. Everything an Enforcement point does not check is a claim.
 - A digest shows a record is unchanged only against a digest the reader already trusts, an edited record can be resealed, and the reference implementation's receipts are unsigned.
@@ -49,7 +49,7 @@ Of the reference implementation:
 
 ## 17.3 Open questions
 
-Each question is open for discussion; none is decided by this draft.
+Each question is open for discussion; none is decided by this specification.
 
 | # | Question | Where it arises |
 | --- | --- | --- |
@@ -75,11 +75,11 @@ Each question is open for discussion; none is decided by this draft.
 | 21 | What happens to the PAP bridge when a later PAP version changes its operation semantics, given that PAP's pages are not versioned? | [15.1](relationships-and-mappings.md), [18.1](references.md) |
 | 23 | Should a record check verify an Evaluator's independence beyond seeing that a limitation is stated, for example by naming the actor whose work it judged? | [7.7](evaluation-result.md), [9.16](invariants.md) |
 
-Questions 13, on the names this draft mints under `businessagentprotocol.org`, and 22, on publishing the conformance fixtures, were answered on 2026-10-11, by decision 5 of the repository's `GOVERNANCE.md`, which confirms the project's control of that domain, and by the [conformance kit](conformance-kit.md); the other questions keep their numbers.
+Questions 13, on the names this specification mints under `businessagentprotocol.org`, and 22, on publishing the conformance fixtures, were answered on 2026-10-11, by decision 5 of the repository's `GOVERNANCE.md`, which confirms the project's control of that domain, and by the [conformance kit](conformance-kit.md); the other questions keep their numbers.
 
 ## 17.4 Alternatives considered
 
-| Alternative | Why this draft chose otherwise |
+| Alternative | Why this specification chose otherwise |
 | --- | --- |
 | Add Enna's members to `poppy.json` instead of publishing `enna.json` | `poppy.json` describes a company to personal agents and follows PAP's versioning. A separate document, linked both ways, lets each evolve on its own while one fetcher can read both ([section 12](discovery.md)). |
 | Use A2A's task states as the business lifecycle | Task states describe a transport exchange; approval, acceptance and business blocks have no task state of their own. Enna keeps its own lifecycle and maps it, saying where the match is approximate ([section 10.6](lifecycle.md)). |

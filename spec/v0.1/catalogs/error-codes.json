@@ -1,5 +1,5 @@
 {
-  "draft": "0.1",
+  "version": "0.1",
   "defined_in": {
     "section": "8.4",
     "url": "https://businessagentprotocol.org/spec/v0.1/envelope-and-errors/"

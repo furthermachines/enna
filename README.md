@@ -19,8 +19,9 @@ Enna is a founder-led specification started by [Further Machines](https://furthe
 | `spec/v0.2/fixtures/` | The conformance fixtures, in `valid/` and `invalid/`, and the test vectors for canonical forms, digests and signatures, in `vectors/` |
 | `spec/v0.2/catalogs/` | The specification's tables in JSON: the error codes, the lifecycle, the identifiers, the profiles and the extensions |
 | `spec/v0.2/manifest.json` | Every other file under `spec/v0.2/`, with its SHA-256, media type and license |
-| `spec/v0.1/` | The first version, unchanged since 2026-10-12, laid out the same way. Version 0.2 supersedes it |
+| `spec/v0.1/` | The first version, laid out the same way. Version 0.2 supersedes it |
 | [`CHANGELOG.md`](CHANGELOG.md) | Every change to the specification, its schemas, the reference implementation and the site |
+| [`AGENTS.md`](AGENTS.md) | Instructions for coding agents that read, implement or check Enna. The site serves the same file |
 
 The schemas, fixtures, vectors and catalogs are the specification's machine-readable parts. The conformance kit's section, [`spec/v0.2/conformance-kit.md`](spec/v0.2/conformance-kit.md), says how to use them: what each file holds, how to run the fixtures against an implementation in any language, and how to check a download against the manifest.
 

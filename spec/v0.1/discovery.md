@@ -7,11 +7,11 @@ status: normative
 
 # Discovery document
 
-An organization that does agent work under this draft can say so in one public document: who it is, which of its agents accept work and through which transports, which issuer vouches for it, which approvals and delegation it supports, what it claims about its conformance, and where its PAP discovery document is. Its schema is `discovery.schema.json`.
+An organization that does agent work under this specification can say so in one public document: who it is, which of its agents accept work and through which transports, which issuer vouches for it, which approvals and delegation it supports, what it claims about its conformance, and where its PAP discovery document is. Its schema is `discovery.schema.json`.
 
 ## 12.1 Status of the path
 
-`/.well-known/enna.json` is a convention proposed by this draft. It is **not registered with IANA**. RFC 8615 requires that a new well-known URI be registered, under the Specification Required policy with expert review; registration is a later step, to be attempted once this draft is mature enough for wide review. The registry's published guidance (its repository's README, last updated 2026-04-01, checked 2026-10-10) says that specifications hosted on single-purpose websites or repositories are not eligible unless they show significant deployment or community support, so registration is not assured.
+`/.well-known/enna.json` is a convention proposed by this specification. It is **not registered with IANA**. RFC 8615 requires that a new well-known URI be registered, under the Specification Required policy with expert review; registration is a later step, to be attempted once this specification is mature enough for wide review. The registry's published guidance (its repository's README, last updated 2026-04-01, checked 2026-10-10) says that specifications hosted on single-purpose websites or repositories are not eligible unless they show significant deployment or community support, so registration is not assured.
 
 Using this path claims no recognition, no registered namespace and no interoperability. It is distinct from the paths of other protocols: A2A 1.0 publishes agent cards at `/.well-known/agent-card.json`, which is registered; PAP 0.1 publishes `/.well-known/poppy.json`, which was not in the registry on 2026-10-10 (registry last updated 2026-10-07).
 
@@ -29,7 +29,7 @@ These rules adopt PAP 0.1's rules and guides for publishing `poppy.json`, compar
 
 | Member | Type | Required | Meaning |
 | --- | --- | --- | --- |
-| `protocol_version` | `"0.1"` | Yes | The version of this draft. |
+| `protocol_version` | `"0.1"` | Yes | The version of this specification. |
 | `description` | text, 1 to 500 characters | No | What this document covers, in plain words: for example, which part of the organization it speaks for, or that it publishes a specification and runs no agents. It is for people and tools to read; nothing is decided from it. |
 | `organization` | object | Yes | `name` and `domain` (a domain, [section 2.10](conventions.md)), required; `legal_name`, `jurisdiction` (a two-letter country code, optionally followed by a hyphen and a subdivision code of up to three characters, such as `GB` or `US-DE`) and `registration_ids` (each with a `scheme` token and a `value`), optional. |
 | `auth` | object | When `agents` is present | `issuer`: the HTTPS URL of the OAuth authorization server that vouches for the organization ([12.4](discovery.md)). |
@@ -55,11 +55,11 @@ The document is closed: a Consumer MUST reject a member the schema does not defi
 
 ## 12.4 The issuer cross-check
 
-A domain must not be able to claim another organization's issuer and collect what is meant for it. PAP 0.1 prevents this with a `poppy_domains` member in the issuer's metadata; this draft mirrors it with `enna_domains`:
+A domain must not be able to claim another organization's issuer and collect what is meant for it. PAP 0.1 prevents this with a `poppy_domains` member in the issuer's metadata; this specification mirrors it with `enna_domains`:
 
 - When `auth` is present and a Consumer relies on it, the Consumer MUST fetch the issuer's OAuth authorization server metadata (RFC 8414) and check that its `issuer` equals `auth.issuer` exactly and that its `enna_domains`, an array of domains, contains `organization.domain` exactly. Otherwise it reports `issuer_mismatch` at `/auth/issuer`, and MUST NOT trust that issuer for this domain.
 - An issuer lists in `enna_domains` every domain whose `enna.json` names it. One issuer can serve both protocols, listing the same domains in `poppy_domains` and `enna_domains`.
-- `enna_domains` is a metadata member proposed by this draft. It is not registered in IANA's OAuth Authorization Server Metadata registry.
+- `enna_domains` is a metadata member proposed by this specification. It is not registered in IANA's OAuth Authorization Server Metadata registry.
 
 ```jsonc
 {
@@ -90,7 +90,7 @@ A Consumer that has fetched both MUST check the link:
 | `poppy.json`'s `businessagentprotocol.org/enna` entry has a `url` that equals `https://{host}/.well-known/enna.json`, where `{host}` is the requested host without one leading `www.`, alone or after `www.`. The scheme and the host compare without regard to ASCII case, and everything else exactly, with no URL parser involved, so a port (`:443` included), userinfo, a trailing dot on the host, another path, a query or a fragment fails. | `reference_unresolved` at `/pap/poppy_json` |
 | That entry's `version` is `"0.1"`. | `unsupported_version` at `/pap/poppy_json` |
 
-PAP requires extensions it does not define to be named after a domain their definer controls. This draft uses its canonical domain, `businessagentprotocol.org`, for that purpose, and the project controls that domain (decision 5 of the repository's `GOVERNANCE.md`).
+PAP requires extensions it does not define to be named after a domain their definer controls. This specification uses its canonical domain, `businessagentprotocol.org`, for that purpose, and the project controls that domain (decision 5 of the repository's `GOVERNANCE.md`).
 
 Harbor & Pine's `poppy.json`, with the link to its `enna.json`:
 
@@ -218,7 +218,7 @@ The specification's own site serves a discovery document about itself. It publis
 ```json
 {
   "protocol_version": "0.1",
-  "description": "Publishes the Enna specification, draft 0.1. Runs no agents and claims no conformance.",
+  "description": "Publishes the Enna specification, version 0.1. Runs no agents and claims no conformance.",
   "organization": {
     "name": "Enna: the Business Agent Protocol",
     "domain": "businessagentprotocol.org"
